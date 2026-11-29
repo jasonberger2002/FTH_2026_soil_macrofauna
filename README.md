@@ -1,7 +1,7 @@
 # [FTH_2026_soil_macrofauna](https://jasonberger2002.github.io/FTH_2026_soil_macrofauna/)
 *(click above to access the rendered HTML website of the article)*
 
-#### Students: Jason BERGER; Nina FARAH; Juliette KIFFER; Nelle KONCZAK
+#### Students: Nelle KONCZAK; Juliette KIFFER; Nina FARAH; Jason BERGER
 
 #### Project supervisors: Vincent FREYCON; Raphaël MARICHAL; Ariane MIRABEL
 
@@ -36,12 +36,12 @@
 
 ### Software used:
 - data analysis and presentation: [R](https://www.r-project.org/) v. 4.6.1 and [R Studio](https://docs.posit.co/ide/desktop-pro/2026.09.0/) v. 2026.09.0; report and statistical analysis document created using [Quarto](https://quarto.org/?utm_source=chatgpt.com) v. 1.10.18
-- citation management: [zotero](https://www.zotero.org/) v. 10.0.8 with [Better BibTeX plug-in](https://retorque.re/zotero-better-bibtex/) v. 9.0.77
+- citation management: [zotero](https://www.zotero.org/) v. 10.0.8 with [Better BibTeX plug-in](https://retorque.re/zotero-better-bibtex/) v. 9.0.77 for automatic citation keys and updating bib file
 - geographical data management and presentation: [QGIS](https://www.qgis.org/project/overview/) v. 3.40
 - R packages: complete list of packages in file package_citations.txt
 
 ### Comments:
-All input excel files contain a meta tab, please refer to those tabs for variable definitions.
+All input excel files contain a meta tab, please refer to those tabs for variable definitions. Variable names may vary slightly from the manuscript (French vs. English abbrevations)
 
 #### Directory article:
 
