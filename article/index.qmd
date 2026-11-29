@@ -456,7 +456,7 @@ depth delimited by a partially transformed loamy saprolite
 Soil distribution and drainage vary strongly in Paracou, influenced by
 the topographic gradient, as has been shown by prior mappings
 [@Soucemarianadin2004; @Weigel2006; @Roelens2007]. According to
-@Soucemarinanadin2004, Plot 1 comprised of 45 % Superficial Lateral
+@Soucemarianadin2004, Plot 1 comprised of 45 % Superficial Lateral
 Drainage (SLD), 35 % Surface Hydromorphy (SH), 15 % Downhill System
 (DhS), and 5 % Deep Vertical Drainage/altered phase (Alt/DVD).
 Meanwhile, soils of P15 are comprised of 60 % SLD, 20 % DhS, 15 % SH and
