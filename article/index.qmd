@@ -129,7 +129,7 @@ packages_required <- c(
   "tidyverse", 
   "gt",
   # Necessary packages
-  "vegan", "permute", "kableExtra",
+  "vegan", "permute", "kableExtra", "patchwork",
   "ggrepel", "dplyr", "readxl", "glmmTMB",
   "DHARMa", "car", "emmeans", "gt", "ggnewscale"
 )
@@ -1844,7 +1844,10 @@ plot_pcoa <- function(a, b) {
     theme(!!!gg_fontsize(0.5))
 }
 
-p <- (plot_pcoa(1, 2) + plot_pcoa(1, 3)) +
+p1 <- plot_pcoa(1, 2)
+p2 <- plot_pcoa(1, 3)
+
+p <- (p1 | p2) +
   plot_layout(guides = "collect") &
   theme(legend.position = "right")
 ```
