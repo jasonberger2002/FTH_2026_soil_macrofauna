@@ -507,7 +507,7 @@ pseudo-logarithmic scale. Each box represents 10 samples (2 plots x 5
 monoliths).
 :::
 
-```{=html}
+
 <!-- %%% Community composition changed more between layers than between soil
 types (@fig-comp). In the litter, no Lumbricina were found in either
 soil type. Alt/DVD soils were home to a bigger proportion of Isoptera
@@ -554,14 +554,13 @@ are 95 % confidence ellipses for each soil type. Arrows show the taxa
 best represented on the first two axes. Their colour indicates the
 squared cosine (cos²) (values close to 1 mean a good representation of
 the taxon by these two axes). Only taxa with cos² \> 0.1 are presented.
-
+-->
 
 ## GLMM
 
 Effects of soil type and layer were tested on global, ant, termite and
 earthworm abundances. All retained models described below are listed in
-@tbl-models.-->
-```
+@tbl-models.
 
 ### Global Abundance
 
