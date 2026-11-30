@@ -245,14 +245,16 @@ gg_fontsize <- function(s = 1) {
 ```
 
 # Introduction
+
 <!-- %%% Timothy: sentence on macrofauna abundance signpost sentence at the beginning -->
+
 Tropical rainforests cover a small portion of the Earth’s land surface
 but house a disproportionately large portion of the world’s
 biodiversity, both above and below ground [@Chen2023; @Hu2022;
 @Myers2000]. This biodiversity includes trees but also soil organisms,
-including microbial communities and edaphic fauna, all of which
-play a significant role in ecosystem functioning [@Bever2010;
-@Robinson2024; @VanLangenhove2021].
+including microbial communities and edaphic fauna, all of which play a
+significant role in ecosystem functioning [@Bever2010; @Robinson2024;
+@VanLangenhove2021].
 
 <!-- Soil macrofauna distribution in tropical rainforests -->
 
@@ -264,27 +266,30 @@ structure and physicochemical properties [@Vasconcellos2013;
 @Ferrin2026; @Lavelle1992; @Collison2013; @Lavelle2022;
 @Loranger-Merciris2007; @Ramos2025].
 
+```{=html}
 <!-- Relationships between soil texture and macrofauna 
 %%%moi j'aurai mis aussi l'exemple avec la répartition des espèces selon
 granulo en riparian forest car c'est al seule étude sur ca mais bon à
 voir si ya la place...-->
+```
 
-Soil texture accounts for 3.9% of the variation
-in soil macrofaunal community structure at the global scale
-[@Lavelle2022]. Macrofauna is also distributed according to size within soil pores + further reading is needed on the texture and preferences of
-macrofauna in general [@Velazco2023]. The few studies carried out in
-tropical environments highlight a decline in the abundance of macrofauna
-from the litter layer down to deeper soil layers, with the highest
-abundance occurring between 0 and 10 cm due to a higher supply of
-organic matter at this depth [@Fragoso1992; @Ronchi2022; @Castro2025].
-Soil moisture also influences community composition. In the central Amazon, ant abundance and diversity
-decrease where the water table remains close to the soil surface for
-prolonged periods [@Baccaro2013]. Similarly, termite assemblages in
-French Guianan primary forests vary along moisture gradients, with swamp
-and lowland forests harbouring distinct communities from well-drained
-forests [@Bourguignon2010]. However, biotic interactions also play a
-role: ants' predation on termites leads to a
-niche differentiation between the two species [@Tuma2020].
+Soil texture accounts for 3.9% of the variation in soil macrofaunal
+community structure at the global scale [@Lavelle2022]. Macrofauna is
+also distributed according to size within soil pores + further reading
+is needed on the texture and preferences of macrofauna in general
+[@Velazco2023]. The few studies carried out in tropical environments
+highlight a decline in the abundance of macrofauna from the litter layer
+down to deeper soil layers, with the highest abundance occurring between
+0 and 10 cm due to a higher supply of organic matter at this depth
+[@Fragoso1992; @Ronchi2022; @Castro2025]. Soil moisture also influences
+community composition. In the central Amazon, ant abundance and
+diversity decrease where the water table remains close to the soil
+surface for prolonged periods [@Baccaro2013]. Similarly, termite
+assemblages in French Guianan primary forests vary along moisture
+gradients, with swamp and lowland forests harbouring distinct
+communities from well-drained forests [@Bourguignon2010]. However,
+biotic interactions also play a role: ants' predation on termites leads
+to a niche differentiation between the two species [@Tuma2020].
 
 <!-- Soil bioengineers and their effects on soil properties -->
 
@@ -293,17 +298,18 @@ aggregate structure, porosity and hydraulic conductivity. Soil
 bioengineers are organisms that physically and chemically modify their
 environment through resource acquisition and habitat construction. Ants,
 termites and earthworms act as: bioturbators, redistributing soil
-particles and creating galleries; aggregate modifiers, through
-processes such as earthworm cast production; and mineral
-transformers [@Bottinelli2015]. In Amazonian terra firme forests, ants
-and termites account for approximately one-third of soil animal biomass
+particles and creating galleries; aggregate modifiers, through processes
+such as earthworm cast production; and mineral transformers
+[@Bottinelli2015]. In Amazonian terra firme forests, ants and termites
+account for approximately one-third of soil animal biomass
 [@Fittkau1973]. Their engineering activities can substantially modify
 soil properties [@Lavelle1992; @Bottinelli2015]. Gallery or nest
-construction by ants, earthworms and termites increases macroporosity, and enhances hydraulic conductivity and habitat heterogeneity in the soil
-[@Lavelle1992; @Marichal2014; @Cheik2019; @Pham2023; @Capowiez2024].
-Earthworms also modify aggregate-size distributions in topsoil and
-redistribute plant debris towards deeper soil horizons through
-bioturbation [@Zhukova2022].
+construction by ants, earthworms and termites increases macroporosity,
+and enhances hydraulic conductivity and habitat heterogeneity in the
+soil [@Lavelle1992; @Marichal2014; @Cheik2019; @Pham2023;
+@Capowiez2024]. Earthworms also modify aggregate-size distributions in
+topsoil and redistribute plant debris towards deeper soil horizons
+through bioturbation [@Zhukova2022].
 
 More than 100 termite species have been recorded in French Guiana
 [@Bourguignon2010], highlighting the high diversity of soil engineers in
@@ -317,12 +323,13 @@ coexistence. We therefore hypothesise that soil type and ressources
 provided contributes to the spatial differentiation of macrofaunal taxa
 and may help explain their coexistence. We hypothesize that there is a
 
-Although tropical forest ecosystems harbor the greatest abundance and diversity
-of soil organisms [@Lavelle2022] and
-French Guiana is recognised for its high diversity of soil engineers
-[@Bourguignon2010], the spatial distribution of soil macrofauna in
-undisturbed rainforests is underdocumented.
+Although tropical forest ecosystems harbor the greatest abundance and
+diversity of soil organisms [@Lavelle2022] and French Guiana is
+recognised for its high diversity of soil engineers [@Bourguignon2010],
+the spatial distribution of soil macrofauna in undisturbed rainforests
+is underdocumented.
 
+```{=html}
 <!-- We hypothesize that there is a
 relationship between the soil texture and the composition and abundance
 of soil communities [@Lavelle2022; @Zhukova2022] ; a well-drained soil
@@ -346,6 +353,7 @@ mixed models (GLMM), and the communities are compared using Permanova.
 We first consider the total taxa, then analyse the bioengineers
 (termites, ants and earthworms) separately.
 termites, we are expecting niche differentiation between the both[@Tuma2020]. -->
+```
 
 Juju : According to the principle of competitive exclusion, stable
 coexistence requires niche differentiation when species compete for
@@ -360,7 +368,7 @@ with ants being over-represented in the litter layer and termites and
 earthworms in the 0–10 cm layer. [@Fragoso1992; @Ronchi2022 ;
 Castro2024]. A well-drained soil with high infiltration rates will show
 more abundances, particularly in earthworm, ants and termite, due to
-their roles as bioturbations [@Bourgignon2010; @Zhukova2022; @Cheik2019;
+their roles as bioturbations [@Bourguignon2010; @Zhukova2022; @Cheik2019;
 @Bottinelli2015]. To this end, the TSBF protocol is used for free
 lateral drainage and vertical drainage at three depth levels at two
 sites in Paracou. Identification is carried out at the taxonomic family
@@ -370,17 +378,50 @@ compared using the Permanova method. We first examine the set of taxa as
 a whole, then analyse the bio-engineers (termites, ants and earthworms)
 separately.
 
-Juju : According to the principle of competitive exclusion, stable coexistence requires niche differentiation when species compete for limited resources [@Hardin1960; @Chesson2000]: differences in soil properties can promote distinct ecological niches among taxa. We therefore hypothesise that soil type and its layers contribute to the spatial differentiation of macrofauna taxa, owing to a varied soil texture that generates different resources and physico-chemical properties. Based on their diet and the environmental filter created by soil depth, we generally expect maximum abundance in the 0–10 cm layer, with ants being over-represented in the litter layer and termites and earthworms in the 0–10 cm layer. [@Fragoso1992; @Ronchi2022 ; Castro2024]. A well-drained soil with high infiltration rates will show more abundances, particularly in earthworm, ants and termite, due to their roles as bioturbations [@Bourguignon2010; @Zhukova2022; @Cheik2019; @Bottinelli2015]. To this end, the TSBF protocol is used for free lateral drainage and vertical drainage at three depth levels at two sites in Paracou. Identification is carried out at the taxonomic family level. The data are analysed using principal component analysis (PCA) and generalised linear mixed models (GLMM), and the communities are compared using the Permanova method. We first examine the set of taxa as a whole, then analyse the bio-engineers (termites, ants and earthworms) separately.
+Juju : According to the principle of competitive exclusion, stable
+coexistence requires niche differentiation when species compete for
+limited resources [@Hardin1960; @Chesson2000]: differences in soil
+properties can promote distinct ecological niches among taxa. We
+therefore hypothesise that soil type and its layers contribute to the
+spatial differentiation of macrofauna taxa, owing to a varied soil
+texture that generates different resources and physico-chemical
+properties. Based on their diet and the environmental filter created by
+soil depth, we generally expect maximum abundance in the 0–10 cm layer,
+with ants being over-represented in the litter layer and termites and
+earthworms in the 0–10 cm layer. [@Fragoso1992; @Ronchi2022 ;
+Castro2024]. A well-drained soil with high infiltration rates will show
+more abundances, particularly in earthworm, ants and termite, due to
+their roles as bioturbations [@Bourguignon2010; @Zhukova2022;
+@Cheik2019; @Bottinelli2015]. To this end, the TSBF protocol is used for
+free lateral drainage and vertical drainage at three depth levels at two
+sites in Paracou. Identification is carried out at the taxonomic family
+level. The data are analysed using principal component analysis (PCA)
+and generalised linear mixed models (GLMM), and the communities are
+compared using the Permanova method. We first examine the set of taxa as
+a whole, then analyse the bio-engineers (termites, ants and earthworms)
+separately.
 
-This study aims therefore to investigate whether soil macrofaunal abundance and
-community composition differ between soils with different drainage types and among soil layers
-in the undisturbed tropical rainforest of Paracou, French Guiana, paying particular attention to ecosystem-engineering taxa.
+This study aims therefore to investigate whether soil macrofaunal
+abundance and community composition differ between soils with different
+drainage types and among soil layers in the undisturbed tropical
+rainforest of Paracou, French Guiana, paying particular attention to
+ecosystem-engineering taxa.
 
+```{=html}
 <!-- According to the principle of competitive exclusion, stable
 coexistence requires niche differentiation when species compete for limited resources [@Hardin1960; @Chesson2000]: differences in soil properties can promote distinct ecological niches among taxa. We therefore hypothesise that soil type and its layers contribute to the spatial differentiation of macrofauna taxa, owing to a varied soil texture that generates different resources and physico-chemical properties. Based on their diet and the environmental filter created by soil depth, we generally expect maximum abundance in the 0–10 cm layer,
 with ants being over-represented in the litter layer and termites and earthworms in the 0–10 cm layer. [@Fragoso1992; @Ronchi2022; @Castro2025]. A well-drained soil with high infiltration rates will show more abundances, particularly in earthworm, ants and termite, due to their roles as bioturbators [@Bourguignon2010; @Zhukova2022; @Cheik2019; @Bottinelli2015]. -->
+```
 
-Following niche partitioning theory [@Hardin1960; @Chesson2000], differences in soil properties can generate distinct niches among taxa. We therefore hypothesise that (1) macrofaunal abundance is highest in the 0-10 cm layer, with ants concentrated in the litter layer and termites and earthworms in the 0-10 cm layer [@Fragoso1992; @Ronchi2022; @Castro2025]; (2) abundance is higher in well-drained soil types (Alt/DVD), particularly for ants, termites and earthworms, and community composition differs from poorly drained soils (SLD) [@Bourguignon2010; @Zhukova2022; @Cheik2019; @Bottinelli2015].
+Following niche partitioning theory [@Hardin1960; @Chesson2000],
+differences in soil properties can generate distinct niches among taxa.
+We therefore hypothesise that (1) macrofaunal abundance is highest in
+the 0-10 cm layer, with ants concentrated in the litter layer and
+termites and earthworms in the 0-10 cm layer [@Fragoso1992; @Ronchi2022;
+@Castro2025]; (2) abundance is higher in well-drained soil types
+(Alt/DVD), particularly for ants, termites and earthworms, and community
+composition differs from poorly drained soils (SLD) [@Bourguignon2010;
+@Zhukova2022; @Cheik2019; @Bottinelli2015].
 
 # Material and Methods
 
@@ -388,32 +429,57 @@ Following niche partitioning theory [@Hardin1960; @Chesson2000], differences in 
 
 ### Geographic Location
 
-This study was conducted at the
-Paracou Research Station (5°16′38″N, 52°55′38″W), in Amazonian primary tropical forest. The average air
+This study was conducted at the Paracou Research Station (5°16′38″N,
+52°55′38″W), in Amazonian primary tropical forest. The average air
 temperature is 25.7 °C ± 0.1 °C (from 2004 to 2014). Average annual
 rainfall is 3,102 mm ± 70 mm, with heavy rains during the wet season
 from December to July (between 300 and 500 mm per month) and a long dry
-season from mid-August to mid-November (\< 100 mm per month). A permanent forest dynamic experiment was established at Paracou in 1984.
+season from mid-August to mid-November (\< 100 mm per month). A
+permanent forest dynamic experiment was established at Paracou in 1984.
 The site comprises 15 plots measuring 250 × 250 m² (6.25 ha) and one
 plot measuring 500 × 500 m² (25 ha). Our experiment was carried-out in
 two of the unlogged control plots: Plot 1 (P1), installed in 1984, and
-Plot 15 (P15) installed in 1990 [@Gourlet-Fleury2004]. The geological substratum of Paracou consists primarily of Precambrian schists intruded by pegmatite veins, belonging to the metamorphic Bonidoro Series [@Choubert1974]. The site exhibits a relatively low elevation (5 to 50 m a.s.l.), dissected by deep drainage gullies flowing into the Sinnamary River [@Gourlet-Fleury2004].
+Plot 15 (P15) installed in 1990 [@Gourlet-Fleury2004]. The geological
+substratum of Paracou consists primarily of Precambrian schists intruded
+by pegmatite veins, belonging to the metamorphic Bonidoro Series
+[@Choubert1974]. The site exhibits a relatively low elevation (5 to 50 m
+a.s.l.), dissected by deep drainage gullies flowing into the Sinnamary
+River [@Gourlet-Fleury2004].
 
 ### Soil Characteristics of Paracou
 
-The predominant soils are nutrient-poor Acrisols (sesquioxide, kaolinite and gibbsite) [@FAO1998; @Driessen2001], characterized by a shallow depth delimited by a partially transformed loamy saprolite
+The predominant soils are nutrient-poor Acrisols (sesquioxide, kaolinite
+and gibbsite) [@FAO1998; @Driessen2001], characterized by a shallow
+depth delimited by a partially transformed loamy saprolite
 [@Gourlet-Fleury2004].
 
-Soil distribution and drainage vary strongly in Paracou, influenced by the topographic gradient, as has been shown by prior mappings [@Soucemarianadin2004; @Weigel2006;@Roelens2007]. According to @Soucemarinanadin2004, Plot 1 comprised of 45 % Superficial Lateral
+Soil distribution and drainage vary strongly in Paracou, influenced by
+the topographic gradient, as has been shown by prior mappings
+[@Soucemarianadin2004; @Weigel2006; @Roelens2007]. According to
+@Soucemarianadin2004, Plot 1 comprised of 45 % Superficial Lateral
 Drainage (SLD), 35 % Surface Hydromorphy (SH), 15 % Downhill System
-(DhS), and 5 % Deep Vertical Drainage/altered phase (Alt/DVD). Meanwhile, soils of P15 are comprised of 60 % SLD, 20 % DhS, 15 % SH and 5 % Alt/DVD.
+(DhS), and 5 % Deep Vertical Drainage/altered phase (Alt/DVD).
+Meanwhile, soils of P15 are comprised of 60 % SLD, 20 % DhS, 15 % SH and
+5 % Alt/DVD.
 
-This study focuses on two soil types present at Paracou, namely soils with Superficial Lateral Drainage (SLD) and Deep Vertical Drainage/altered phase (Alt/DVD).
-Alt/DVD are a type of well-drained soils (hypoferralic acrisols) located on flat hilltops or plateaus and feature a thick ferralitic cover that lets rainwater percolate freely and deeply. The altered phase (Alt) begins where red, muscovite-rich alloterite appears above 1.2 m depth,signaling initial soil thinning [@Sabatier1997]. Plateau soils contain higher levels of carbon, nitrogen, and aluminum [@Allie2015], support greater root biomass and soil respiration [@Epron2006], and host nearly half of the local tree species in Paracou [@Allie2015].
+This study focuses on two soil types present at Paracou, namely soils
+with Superficial Lateral Drainage (SLD) and Deep Vertical
+Drainage/altered phase (Alt/DVD). Alt/DVD are a type of well-drained
+soils (hypoferralic acrisols) located on flat hilltops or plateaus and
+feature a thick ferralitic cover that lets rainwater percolate freely
+and deeply. The altered phase (Alt) begins where red, muscovite-rich
+alloterite appears above 1.2 m depth,signaling initial soil thinning
+[@Sabatier1997]. Plateau soils contain higher levels of carbon,
+nitrogen, and aluminum [@Allie2015], support greater root biomass and
+soil respiration [@Epron2006], and host nearly half of the local tree
+species in Paracou [@Allie2015].
 
 Superficial Lateral Drainage soils (SLD) are found on mid-slopes, these
 soils reflect a more advanced thinning and compaction of the ferralitic
-cover. Because deep percolation is blocked, water flows laterally and near the surface [@Sabatier1997]. Compared to plateau soils, these slope soils have higher bulk density and surface moisture, but lower organic carbon, root biomass, and soil respiration [@Epron2006].
+cover. Because deep percolation is blocked, water flows laterally and
+near the surface [@Sabatier1997]. Compared to plateau soils, these slope
+soils have higher bulk density and surface moisture, but lower organic
+carbon, root biomass, and soil respiration [@Epron2006].
 
 ## Sampling and Identification
 
@@ -433,59 +499,65 @@ Five macrofauna samples were collected in each soil type (Alt/DVD and
 SLD) per plot (P1 and P15) using the Tropical Soil Biology and Fertility
 (TSBF) method by @Anderson1994.
 
-Alt/DVD (hilltop) samples were arranged in a standard cross-pattern, whereas SLD (mid-slope) samples were aligned along a transect following the slope to account for the topography. All sampling points were spaced at least 10 m apart to reduce spatial dependence of macrofauna samples (see [Appendix](#sec-appendix) @fig-map for spatial representation).
+Alt/DVD (hilltop) samples were arranged in a standard cross-pattern,
+whereas SLD (mid-slope) samples were aligned along a transect following
+the slope to account for the topography. All sampling points were spaced
+at least 10 m apart to reduce spatial dependence of macrofauna samples
+(see [Appendix](#sec-appendix) @fig-map for spatial representation).
 
-A 25 × 25 × 10 cm metal frame
-was placed on the ground at for each sample . First,
-the litter (L) was quickly removed, to avoid fauna escape, and
-collected in a labeled bag. Next, the frame was pressed 10 cm deep into
-the soil to isolate a soil block (called a monolith). This process was performed twice to
-collect the soil layers of 0 to 10 cm (10) and 10 to 20 cm (20) depth
-which were also collected in separate bags.
+A 25 × 25 × 10 cm metal frame was placed on the ground at for each
+sample . First, the litter (L) was quickly removed, to avoid fauna
+escape, and collected in a labeled bag. Next, the frame was pressed 10
+cm deep into the soil to isolate a soil block (called a monolith). This
+process was performed twice to collect the soil layers of 0 to 10 cm
+(10) and 10 to 20 cm (20) depth which were also collected in separate
+bags.
 
 ### Sample Sorting and Identification
 
-Samples were manually sorted at the field station and litter samples (L) processed first to avoid macrofauna escaping. Soil was sorted by
+Samples were manually sorted at the field station and litter samples (L)
+processed first to avoid macrofauna escaping. Soil was sorted by
 transferring around 200 g of substrate into a container. Each portion
-was observed for an average of 2 minutes. Macrofauna was
-collected using a brush and stored in 90 % ethanol, separated according
-to monolith and layer of soil. Subsequently, the organisms were
-identified on a coarse taxonomic level (refer to the data file in
-@sec-supp for details), with ants (Formicidae) and termites (Isoptera)
-treated separately from other Hymenoptera and Blattodea.
+was observed for an average of 2 minutes. Macrofauna was collected using
+a brush and stored in 90 % ethanol, separated according to monolith and
+layer of soil. Subsequently, the organisms were identified on a coarse
+taxonomic level (refer to the data file in @sec-supp for details), with
+ants (Formicidae) and termites (Isoptera) treated separately from other
+Hymenoptera and Blattodea.
 
-In total, 60 samples were collected (2 plots x 2 soils x 5 monoliths x 3 layers)
-and 27 groups of macrofauna were identified and 
-unidentified individuals grouped as "indet", yielding a total of 2187 individuals.
+In total, 60 samples were collected (2 plots x 2 soils x 5 monoliths x 3
+layers) and 27 groups of macrofauna were identified and unidentified
+individuals grouped as "indet", yielding a total of 2187 individuals.
 
 ## Statistical analysis
 
-All analyses was performed using R version 4.6.1 [@RCoreTeam2026]. Plotting
-and data processing relied largely on the tidyverse package
+All analyses was performed using R version 4.6.1 [@RCoreTeam2026].
+Plotting and data processing relied largely on the tidyverse package
 [@Wickham2019; @Wickham2023]. A complete list of citations with all R
 packages used is available in @sec-supp.
 
 ### Explorative Analysis
 
 Counts were converted to densities (individuals per m²) in proportion
-the surface of a monolith (25 × 25 cm = 0.0625 m²). Since densities were very uneven, with many
-low values and a few very high ones, the figures use a
-pseudo-logarithmic scale, which keeps zero values on the axis. Box plots
-of abundances of the different taxa by layers and type of soil were
-realized as well as Principal Component Analysis (PCA) with Hellinger
-transformation.
+the surface of a monolith (25 × 25 cm = 0.0625 m²). Since densities were
+very uneven, with many low values and a few very high ones, the figures
+use a pseudo-logarithmic scale, which keeps zero values on the axis. Box
+plots of abundances of the different taxa by layers and type of soil
+were realized as well as Principal Component Analysis (PCA) with
+Hellinger transformation.
 
 ### Abundances (Generalized Linear Mixed Models)
 
-Models were fitted to raw counts per monolith layer. Because all samples covered the same area (0.0625 m²), no offset was required. Effects of soil drainage type and soil layers on abundances were
-analyzed using Generalized Linear Mixed Models (GLMMs), fitted with the
-glmmTMB package [@Brooks2017; @Brooks2026]. To account spatial
-structure, monoliths were included as a random effect. Since count data
-was treated, Poisson and negative binomial (NB2) were tested. Model
-selection relied on Akaike's Information Criterion (AIC),
-Likelihood-ratio testing (LRT) and model diagnostics using DHARMa
-residuals [@Hartig2026]. Refer to @sec-supp for detailed model selection
-and diagnostic plots.
+Models were fitted to raw counts per monolith layer. Because all samples
+covered the same area (0.0625 m²), no offset was required. Effects of
+soil drainage type and soil layers on abundances were analyzed using
+Generalized Linear Mixed Models (GLMMs), fitted with the glmmTMB package
+[@Brooks2017; @Brooks2026]. To account spatial structure, monoliths were
+included as a random effect. Since count data was treated, Poisson and
+negative binomial (NB2) were tested. Model selection relied on Akaike's
+Information Criterion (AIC), Likelihood-ratio testing (LRT) and model
+diagnostics using DHARMa residuals [@Hartig2026]. Refer to @sec-supp for
+detailed model selection and diagnostic plots.
 
 Type II Wald $\chi^2$ tests from the package car [@Fox2019; @Fox2026]
 were used to evaluate overall predictor effects. Estimated marginal
@@ -513,9 +585,12 @@ between monoliths. P-values were adjusted for multiple comparisons using
 the Bonferroni correction.
 
 For visualizing community composition variation patterns, Principal
-Coordinates Analysis (PCoA) was used with the same distance matrix. Cailliez correction for negative eigenvalues was applied.
+Coordinates Analysis (PCoA) was used with the same distance matrix.
+Cailliez correction for negative eigenvalues was applied.
 
-To fit taxa significantly associated with the ordination, envfit from the vegan package [@Oksanen2026] was used. P-values were adjusted applying Benjamini-Hochberg correction to control False Discovery Rate.
+To fit taxa significantly associated with the ordination, envfit from
+the vegan package [@Oksanen2026] was used. P-values were adjusted
+applying Benjamini-Hochberg correction to control False Discovery Rate.
 
 ## Spatial Representation
 
@@ -603,6 +678,7 @@ pseudo-logarithmic scale. Each box represents 10 samples (2 plots x 5
 monoliths).
 :::
 
+```{=html}
 <!-- %%% Community composition changed more between layers than between soil
 types (@fig-comp). In the litter, no Lumbricina were found in either
 soil type. Alt/DVD soils were home to a bigger proportion of Isoptera
@@ -656,6 +732,7 @@ the taxon by these two axes). Only taxa with cos² \> 0.1 are presented.
 Effects of soil type and layer were tested on global, ant, termite and
 earthworm abundances. All retained models described below are listed in
 @tbl-models.-->
+```
 
 ### Global Abundance
 
@@ -991,8 +1068,8 @@ in layer 20 (41.23 times; all $p \leq 0.0073$).
 Type II Wald $\chi^2$ tests indicated a significant effect of soil layer
 on earthworm abundance ($\chi^2$ = 12.69, df = 2, p = 0.0018),whereas
 soil type had no significant effect ($\chi^2$ = 0.35, df = 1, p =
-0.557). Pairwise comparisons showed significantly higher earthworm abundance in layer 10 compared to
-layer 20 (2.31 times higher). As no
+0.557). Pairwise comparisons showed significantly higher earthworm
+abundance in layer 10 compared to layer 20 (2.31 times higher). As no
 earthworms were recorded in layer L, no pairwise comparisons were made
 between the litter and layers 10 and 20. The Estimated random-effect
 variance for monoliths was 0.510 (SD = 0.714).
@@ -1548,30 +1625,132 @@ p <- ggplot(pcoa_df_perm, aes(PCoA1, PCoA2, color = layer)) +
 #| include: true
 plot(p)
 ```
+
+First two components of the Bray-Curtis PCoA representing 26.1% of the
+variation in macrofaunal community composition. Convex hulls indicate
+soil layers. Taxa singificantly associated (after BH correction) with
+the first two ordination axes are presented (arrows).
 :::
 
 # Discussion
 
-%%% TEXT - no differences in densities or community composition for soil
-types (argue about same vegetation cover etc.) - clear differences in
-both for layers (connect to literature knowledge)
+This study asked whether soil macrofauna at Paracou is structured by soil
+water conditions (drainage) and/or by resource availability (depth
+and organic matter). Our results point to depth rather than drainage.
+Soil layer structured both abundance and community composition, whereas
+Alt/DVD and SLD soils did not differ in total abundance and community
+composition.
 
-en gros : Nos identifications montrent une dominance des bio ingénieurs du sol dans nos relevés (chiffre). Ils ne se répartissent pas selon le type de sol, donc pas d’effet sur le drainage, mais plutot selon leur capacité à prendre les ressources ? + toutes les études montrent que c'est le couvert végétal et qualité litière qui influence le plus [@Lavelle2022, @Collison2013;@Loranger-Merciris2007] alors faudrai à l'avenir se focus sur couvert végé + régime.
+Ants (46%), termites (39%) and earthworms (4%) made up 89% of all
+individuals, so our abundance results mostly reflect these taxa. Layer
+also explained 16.3% of the variation in community composition
+(PERMANOVA), and all three layers differed from each other.
 
-This initial study of the macrofauna of Paracou enables us to confirm the great richness of its soils ??? ask Raph
+**Nelle H1 text**
 
-Contrary to our expectations, the type of water drainage and particle size distribution did not explain the specific distribution of our taxa in the soils of Paracou. The results show the same trends for taxa in general and when bioengineers are considered in isolation. We therefore do not confirm the findings of [@Lavelle2022]: soil texture does not influence the abundance of taxa in the soils of Paracou. In our study, only the soil layer determines this difference in abundance (figure), and as expected, the 0–10 cm layer is the most abundant (chiffres), both generally and for bioengineers (chiffres). Thus, the hypotheses of environmental filters and resource-based distribution appear more plausible. Indeed, studies showing differentiation between soil layers highlight a distribution based on dietary regimes and ecological strategies, rather than on soil texture. For example, earthworms are classified as epigeic, inhabiting the litter layer; endogeic, living within mineral soil horizons; and anecic, constructing deep burrows whilst feeding at the soil surface [@Bouche1977]. Depending on their diet, ants are more abundant in the litter layer, whilst termites and worms are more prevalent at a depth of 0–10 cm [@Ronchi2022; @Castro2025].
+Our second hypothesis was that abundance would be highest in the 0-10 cm
+layer. This was supported. Abundance there was about seven times higher
+than in the litter and six times higher than at 10-20 cm, and the same
+layer effect was found for ants, termites and earthworms. This agrees
+with other tropical studies, which also found the highest abundance at
+0-10 cm [@Castro2025] and a decrease in biological activity with depth
+[@Ronchi2022]. The usual explanation is that organic matter is more
+available in the topsoil and that environmental constraints, such as
+soil compaction, increase with depth. We did not measure organic matter
+or compaction, so our results are consistent with this explanation but
+do not test it.
 
+Earthworms were absent from the litter and were more abundant at 0-10 cm
+than at 10-20 cm, as in other tropical studies [@Fragoso1992].
+Earthworms can be classified as epigeic, endogeic or anecic
+[@Bouche1977]. This matters because endogeic earthworms promote
+macroaggregation [@Lavelle1992], and body traits can be linked to the
+effect of earthworms on soil, including water infiltration [@Pham2023].
+We did not identify our earthworms to ecological category, so we cannot
+say how strong their impact is. The layer where they live, combined with
+a morphological analysis, would allow this. Identification to species
+would also show whether interspecific competition limits the coexistence
+of earthworm species [@Goulpeau2025].
+
+Ants did not follow the expectation based on Castro et al. (2025), of
+being more abundant in the litter. They were five times more abundant at
+0-10 cm. Formicidae is a very large group, and ants differ in their
+ecology and functional roles [@Baccaro2013], so merging them may hide
+different depth preferences. Ants also live in colonies. A monolith that
+hits a nest can contain hundreds of individuals: the three richest
+samples held 57% of all ants. Counts per layer may therefore reflect
+where nests happened to be, more than where the ants forage.
+
+Termites were also most abundant at 0-10 cm, as in Castro et al. (2025),
+and were almost absent below. Termite communities are known to be linked
+to clay content [@Azevedo2021] and to moisture gradients
+[@Bourguignon2010]. In French Guiana, Bourguignon et al. (2010) found
+that termite species are distributed along a moisture gradient and
+according to their feeding regime, with more xylophagous species in
+drier lowland forests and more humivores in swamp forests. We could not
+see such patterns because all termites were grouped as Isoptera. The
+same limits as for ants apply: nests may inflate counts (the three
+richest samples held 51% of all termites), and we need finer
+identification. Spatial patterns of soil animal communities correlate
+with the ecomorphic features of the animals [@Zhukova2022], so grouping
+taxa by function and diet would be more informative than the coarse
+taxonomic groups used here.
+
+This study has several limitations. The sample is small: 10 monoliths
+per soil type and layer, taken in two plots, so soil type is replicated
+at only two sites. Variation among samples was large, and the lack of a
+significant effect should not be read as proof that no difference
+exists, only that we could not detect one. We grouped animals into
+coarse taxonomic groups, which can hide differences between species.
+Diversity in French Guiana is considerable for earthworms (up to 1,700
+estimated species), ants and termites [@Bourguignon2010; @Franco2019;
+@Maggia2021; @Goulpeau2025], so a response of individual species or
+functional groups could be invisible at our resolution. TSBF with hand
+sorting captures only part of the specific richness, notably missing
+cocoons and juveniles [@Maggia2021], and it underestimates small, fast
+or imobile animals. All sampling took place in one season. We measured
+no environmental variable at the monolith scale, such as moisture,
+organic matter or compaction, so the mechanisms behind our hypothesis
+were not tested directly.
+
+We focused on ants, termites and earthworms because they were the most
+abundant in our study, and they all three classify as bioengineers
+[@Bottinelli2015]. It means that they have a large impact on their
+environment. Their galleries, nests and bioturbation increase
+macroporosity and therefore hydraulic conductivity [@Bottinelli2015;
+@Cheik2019; @Pham2023]. Our data do not support a difference in the
+abundance of these groups between drainage types. This should be taken
+with caution, since abundance does not tell us about activity. Their
+ecological category and activity would need to be studied in more detail
+to get a more precise picture. Resources probably matter too. Litter
+quality affects soil functions [@Collison2013], and ground hexapod
+communities in tropical forests are linked to soil
+micronutrients\[@Ferrin2026). We measured neither litter or soil
+nutrients.
+
+Future work should first increase the number of plots and monoliths and
+sample in both the wet and dry seasons. Measuring moisture, organic
+matter, compaction, litter quantity and quality, and vegetation cover at
+each monolith would allow the drainage and resource explanations to be
+tested directly [@Collison2013; @Ferrin2026]. Finer identification, with
+termite species, ant genera and functional groups of earthworms
+[@Bouche1977; @Capowiez2024], as well as their diets, would show whether
+the groups we merged respond differently to drainage and depth.
 
 # Conclusion
 
-%%% TEXT
-Il faut se focus sur couvert végé + régime si on veit étudier la macrofaune à Paracou. Le TSBF bien mais attention on perd bcp. 
-On a clairement pas assez d'échantillon. 
-
-# Acknowledgements
-
-%%% TEXT
+In the forest of Paracou, soil macrofauna is structured by depth, not by
+drainage type. Ants, termites and earthworms make up 89% of individuals
+and concentrate in the first 10 cm of soil, where abundance is six to
+seven times higher than in the litter or the 10-20 cm layer. Alt/DVD and
+SLD soils do not differ in abundance or community composition at the
+taxonomic resolution of this study. This does not show that drainage is
+irrelevant, only that it was not the main driver here. Studies of
+macrofauna at Paracou should focus on vegetation cover, litter and the
+ecological roles of the taxa, with finer identification. The TSBF method
+is a good standard but loses a lot of information, and our sample size
+was too small to detect weak effects. A larger sample is needed before
+concluding on the role of drainage.Acknowledgements
 
 # Supplementary Material {#sec-supp}
 
@@ -1583,6 +1762,7 @@ the Quarto file used to produce this article, is available from
 # References {.unnumbered}
 
 ::: {#refs}
+:::
 
 <!-- dissolve column structure, reset page and figure counters, create new counter with prefix A for Appendix section -->
 
@@ -1601,7 +1781,7 @@ the Quarto file used to produce this article, is available from
 \setcounter{table}{0}
 
 # Appendix {#sec-appendix .unnumbered}
-:::
+
 ::: {#fig-map fig-env="figure" fig-pos="H"}
 ```{r}
 #| label: map FIGURE
