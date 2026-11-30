@@ -491,6 +491,7 @@ fig_pca <- ggplot(
 
 fig_pca
 ```
+Mostly structured by Formicidae, Isoptera and Lumbricina_oligochaetes. More than 50% captured by the two dimensions. Nevertheless, the soil types are not well distinguished.
 
 Mostly structured by Formicidae, Isoptera and Lumbricina_oligochaetes.
 More than 50% captured by the two dimensions.
