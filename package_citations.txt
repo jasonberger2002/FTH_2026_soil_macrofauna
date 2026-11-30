@@ -93,6 +93,12 @@ Research in R.” In Stodden V, Leisch F, Peng RD (eds.),
 _Implementing Reproducible Computational Research_. Chapman and
 Hall/CRC. ISBN 978-1466561595.
 
+## patchwork
+Pedersen T (2025). _patchwork: The Composer of Plots_.
+doi:10.32614/CRAN.package.patchwork
+<https://doi.org/10.32614/CRAN.package.patchwork>. R package
+version 1.3.2, <https://CRAN.R-project.org/package=patchwork>.
+
 ## permute
 Simpson G (2026). _permute: Functions for Generating Restricted
 Permutations of Data_. doi:10.32614/CRAN.package.permute
