@@ -124,8 +124,8 @@ layer_colors <- c(
 )
 
 soil_colors <- c(
-  "Alt/DVD" = "#D9C77A", 
-  "SLD" = "#A57A33"
+  "alt" = "#D9C77A", 
+  "dls" = "#A57A33"
 )
 
 taxon_colors <- c(
@@ -318,6 +318,16 @@ pca <- prcomp(
 # Percentage of variance explained
 variance_pca <- 100 * pca$sdev^2 / sum(pca$sdev^2)
 
+# Screeplot
+plot(
+  variance_pca,
+  type = "b",
+  xlab = "PCA Dimensions",
+  ylab = "Variance Explained (%)",
+)
+
+
+
 # Scores and metadata
 scores_pca <- as.data.frame(pca$x[, 1:2]) %>%
   mutate(
@@ -481,6 +491,10 @@ fig_pca <- ggplot(
 
 fig_pca
 ```
+
+Mostly structured by Formicidae, Isoptera and Lumbricina_oligochaetes.
+More than 50% captured by the two dimensions.
+Nevertheless, the soil types are not well distinguished.
 
 ## GLMM with abundances
 
@@ -1022,7 +1036,21 @@ Significant differences were observed between L and 10 (F = 6.05, R² = 0.141, a
 #| label: calculation and plot for PCoA
 
 # PCoA on Bray-Curtis, 3 axes (same distance matrix as PERMANOVA)
-pcoa_layer <- cmdscale(dist_layer, k = 3, eig = TRUE, add = TRUE)
+pcoa_layer <- cmdscale(dist_layer, k = 10, eig = TRUE, add = TRUE)
+
+# percentage of variance explained by dimension
+variance_percent <- pcoa_layer$eig / sum(pcoa_layer$eig[pcoa_layer$eig > 0]) * 100
+
+# Screeplot
+plot(
+  variance_percent,
+  type = "b",
+  xlab = "PCoA Dimensions",
+  ylab = "Variance Explained (%)",
+)
+
+# => 3 dimensions retained for visualization
+
 
 eig <- pcoa_layer$eig
 positive_eig <- eig[eig > 0]
@@ -1118,10 +1146,9 @@ taxa_results %>%
   arrange(R2)
 ```
 
-First three axes contain 35.2% of the
-corrected total variance (15.8% for PCoA1, 10.3% for PCoA2 and 9.1% for PCoA3)
-The ordination showed partial separation of communities among soil layers.
-Samples from layers L and 20 exhibited substantial overlap, whereas samples from layer 10 were more distinctly shifted towards the right of the ordination for PCoA1 vs PCoA2. PCoA2 vs PCoA3 distinguished the layers quite well, even though overlap remains.
+First three axes contain 35.2% of the corrected total variance (15.8% for PCoA1, 10.3% for PCoA2 and 9.1% for PCoA3) The ordination showed partial separation of communities among soil layers.
+Samples from layers L and 20 exhibited substantial overlap, whereas samples from layer 10 were more distinctly shifted towards the right of the ordination for PCoA1 vs PCoA2.
+PCoA2 vs PCoA3 distinguished the layers quite well, even though overlap remains.
 
 The envfit analysis identified four taxa significantly correlated with the ordination (first three dimensions): Isoptera (R² = 0.541, adjusted p = 0.0009), Chilopoda (R² = 0.220, adjusted p = 0.00093), Opiliones (R² = 0.156, adjusted p = 0.01330) and Lumbricina_oligochaetes (R² = 0.387, adjusted p = 0.00093).
 Isoptera showed the strongest correlation with the ordination (highest R²).
