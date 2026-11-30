@@ -1757,18 +1757,20 @@ the taxon by these two axes). Only taxa with cos² \> 0.1 are presented.
 
 ```{r}
 #| label: calculation and plot for PCoA
-# calculate PCoA, using bray like in PERMANOVA
-dist_layer <- vegdist(comm, method = "bray")
-pcoa_layer <- cmdscale(
-  dist_layer, k = 2, eig = TRUE, add = TRUE
-) # set k for number of dimensions +> k =2 two dimensional representation
 
-# sample scores
+# rebuild the filtered community matrix used in PERMANOVA
+comm_pcoa <- as.matrix(df_perm[, community_cols])
+storage.mode(comm_pcoa) <- "numeric"
+
+dist_layer <- vegdist(comm_pcoa, method = "bray")
+pcoa_layer <- cmdscale(dist_layer, k = 2, eig = TRUE, add = TRUE)
+
 pcoa_df_perm <- data.frame(
   PCoA1 = pcoa_layer$points[, 1],
   PCoA2 = pcoa_layer$points[, 2],
   layer = factor(df_perm$layer, levels = c("L", "10", "20"))
 )
+
 
 # calculate hulls around samples
 hull_df_perm <- pcoa_df_perm %>%
@@ -1778,7 +1780,7 @@ hull_df_perm <- pcoa_df_perm %>%
 # fit taxon abundances to the PCoA (using same permutation scheme as in PERMANOVA)
 fit <- envfit(
   pcoa_layer$points,
-  comm,
+  comm_pcoa,
   permutations = perm_layer
 )
 
