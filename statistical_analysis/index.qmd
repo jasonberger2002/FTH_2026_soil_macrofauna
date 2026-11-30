@@ -491,7 +491,10 @@ fig_pca <- ggplot(
 
 fig_pca
 ```
-Mostly structured by Formicidae, Isoptera and Lumbricina_oligochaetes. More than 50% captured by the two dimensions. Nevertheless, the soil types are not well distinguished.
+
+Mostly structured by Formicidae, Isoptera and Lumbricina_oligochaetes.
+More than 50% captured by the two dimensions.
+Nevertheless, the soil types are not well distinguished.
 
 Mostly structured by Formicidae, Isoptera and Lumbricina_oligochaetes.
 More than 50% captured by the two dimensions.
@@ -1126,6 +1129,9 @@ plot_pcoa <- function(a, b) {
       x = sprintf("PCoA%d (%.1f%%)", a, pct[a]),
       y = sprintf("PCoA%d (%.1f%%)", b, pct[b]),
       colour = "Layer", fill = "Layer"
+    ) +
+    scale_y_continuous(
+      breaks = scales::breaks_width(0.2)
     ) +
     theme_bw()
 }

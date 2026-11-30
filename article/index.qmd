@@ -1840,6 +1840,9 @@ plot_pcoa <- function(a, b) {
       y = sprintf("PCoA%d (%.1f%%)", b, pct[b]),
       colour = "Layer", fill = "Layer"
     ) +
+    scale_y_continuous(
+  breaks = scales::breaks_width(0.2)
+) +
     theme_bw() +
     theme(!!!gg_fontsize(0.5))
 }
