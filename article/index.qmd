@@ -1540,7 +1540,7 @@ Formicidae and Isoptera were well represented on these two axes (high
 cos², which measures how well a taxon is represented by the axes), while
 Lumbricina were less well represented (lower cos²).
 
-Alt/DVD and SLD samples were not separated on these two axes. The two
+Alt/DVD and SLD samples were not separated on these two axes, even though they captured 51.8% of variation. The two
 ellipses overlapped almost completely, and samples of both soil types
 were found across the whole plot. We did not see a clear structure by
 soil layer either. Samples from the litter, the 0-10 cm layer and the
