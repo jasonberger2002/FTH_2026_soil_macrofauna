@@ -1,5 +1,5 @@
 ---
-title: "Effects of soil layers and drainage types on macrofaunal community composition and density"
+title: "Effects of soil layers and drainage types on macrofaunal community composition and density in Paracou, French Guiana"
 # Output formats
 format:
   stylisharticle-pdf:
@@ -129,7 +129,7 @@ packages_required <- c(
   "tidyverse", 
   "gt",
   # Necessary packages
-  "vegan", "permute", "kableExtra",
+  "vegan", "permute", "kableExtra", "patchwork",
   "ggrepel", "dplyr", "readxl", "glmmTMB",
   "DHARMa", "car", "emmeans", "gt", "ggnewscale"
 )
@@ -264,6 +264,7 @@ Therefore, drawing on the existing soil data, we aim to address the
 knowledge gap regarding the taxonomic diversity of soil communities and
 the factors governing their distribution at Paracou.
 
+<<<<<<< HEAD
 High soil biodiversity is explained by the considerable spatial and
 temporal heterogeneity of habitats and the wide diversity of available
 resources [@Giller1996]. Soil properties influence the distribution of
@@ -329,6 +330,11 @@ earthworms. To this end, the TSBF protocol is used to identify taxonomic
 families across soil layers and soil types. The data are analysed using
 principal component analysis (PCA) and generalised linear mixed models
 (GLMMs), and community composition is compared using PERMANOVA.
+=======
+At the local scale, soil communities are also distributed along a vertical gradient, depending on their ability to colonize the environment [@Lavelle1984]. The few studies conducted in tropical environments highlight a decline in macrofauna abundance from the litter layer to deeper soil layers, with the highest abundance occurring between 0 and 10 cm, due to a greater supply of organic matter at this depth and the presence of physical barriers [@Fragoso1992; @Ronchi2022; @Castro2025]. Depending on their diet and the environmental filter created by soil depth, ants are over-represented in the litter layer, whereas termites and earthworms are more abundant in the 0–10 cm layer [@Fragoso1992; @Ronchi2022; @Castro2025]. The composition of soil communities across soil layers also reflects interspecific competition, which limits the number of earthworm species coexisting locally [@Goulpeau2025], as well as predation by ants on termites [@Tuma2020], at both the soil-layer and soil-type scales.
+
+At Paracou, we aim to investigate the factors governing community distribution in two soil types described by Freycon et al. (2003). The freely vertically drained soil (Alt/DVL) has deep rooting, with 66% of root biomass occurring in the 0–20 cm layer, associated with high porosity and very high infiltration capacity (400 cm/h at the surface and 2.4 cm/h at a depth of 2 m). The soil with shallow lateral drainage (DLS) has a shallower rooting system, associated with a compact clayey horizon at 80–100 cm depth, which has low infiltration capacity (0.12 cm/h), lacks large pores and is unfavourable to root development. Through this study, we therefore aim to address the knowledge gap regarding the taxonomic diversity of soil fauna at Paracou and to determine whether soil properties can explain the specific distribution of taxa within these soils. We hypothesise that (1a) soil type explains differences in abundance, with better-drained and more porous soil (DVL) supporting a higher abundance of soil macrofauna [@Velazco2023], and (1b) that community composition differs between soil types, in accordance with the theory of niche differentiation and habitat heterogeneity [@Giller1996]. We also hypothesise that soil macrofauna at Paracou are distributed across soil layers: (2a) abundance is expected to be higher in the 0–10 cm layer due to a greater availability of organic resources and environmental barriers [@Ronchi2022; @Castro2025], and (2b) community composition is expected to differ with soil depth due to interspecific competition [@Tuma2020; @Goulpeau2025], as well as differences in the ability of taxa to colonise the environment [@Lavelle1984]. More specifically, we expect the litter layer to be dominated by ants, and the deeper soil layers by termites and earthworms.
+>>>>>>> 498e8a3ca12d0bbd9f27a7aace5b7699b21c0aed
 
 # Material and Methods
 
@@ -585,61 +591,10 @@ pseudo-logarithmic scale. Each box represents 10 samples (2 plots x 5
 monoliths).
 :::
 
-```{=html}
-<!-- %%% Community composition changed more between layers than between soil
-types (@fig-comp). In the litter, no Lumbricina were found in either
-soil type. Alt/DVD soils were home to a bigger proportion of Isoptera
-compared to Formicidae. Conversely, SLD soils hosted a greater
-proportion of Formicidae compared to Isoptera. Two groups dominated the
-0-10 cm layer in both soil types : Isoptera and Formicidae that each
-made up for approximately half the composition of both soil type in this
-layer. Earthworms (Lumbricina) were a small part of the catch there (\~2
-% and \~5 %). Finally, in the 10-20 cm layer, Isoptera almost
-disappeared (0 % in Alt/DVD and 1 % in SLD) and Formicidae became
-clearly dominant, at about 70 % of individuals. They were followed by
-the other groups combined (about 18 %) and Lumbricina (9 % and 11 %).
-
-The litter was the only layer where the two soil types looked different.
-These proportions rest on small numbers, so a few samples can change
-them a lot.
-
-We ran a principal component analysis (PCA) on the abundances of all
-taxa, after a Hellinger transformation, to see whether samples from the
-two soil types differed in composition (@fig-pca). The first two axes
-explained 33.2 % and 18.6 % of the variance, so 51.8 % together. PC1
-opposed samples rich in Isoptera (right side) to samples dominated by
-Formicidae (left side). PC2 was mostly related to Lumbricina, which
-pointed toward the top of the plot. Formicidae and Isoptera were well
-represented on these two axes (high cos², which measures how well a
-taxon is represented by the axes), while Lumbricina were less well
-represented (lower cos²).
-
-Alt/DVD and SLD samples were not separated on these two axes. The two
-ellipses overlapped almost completely, and samples of both soil types
-were found across the whole plot. We did not see a clear structure by
-soil layer either. Samples from the litter, the 0-10 cm layer and the
-10-20 cm layer were mixed along both axes. The 10-20 cm samples were
-almost all in the left half of the plot which fit with the absence of
-isoptera at this depth, and the highest PC2 values were mostly from this
-layer, where earthworms were found. Overall, no clear trend could be
-taken out fo it and they overlapped with many litter and 0-10 cm
-samples. 
-
-PCA ordination based on Hellinger-transformed community matrix of
-macrofauna composition (60 samples). Colours show soil type and shapes
-show soil layer (L = litter, 10 = 0-10 cm, 20 = 10-20 cm). Dashed lines
-are 95 % confidence ellipses for each soil type. Arrows show the taxa
-best represented on the first two axes. Their colour indicates the
-squared cosine (cos²) (values close to 1 mean a good representation of
-the taxon by these two axes). Only taxa with cos² \> 0.1 are presented.
-
-
-## GLMM
 
 Effects of soil type and layer were tested on global, ant, termite and
 earthworm abundances. All retained models described below are listed in
-@tbl-models.-->
-```
+@tbl-models.
 
 ### Global Abundance
 
@@ -1619,7 +1574,7 @@ Formicidae and Isoptera were well represented on these two axes (high
 cos², which measures how well a taxon is represented by the axes), while
 Lumbricina were less well represented (lower cos²).
 
-Alt/DVD and SLD samples were not separated on these two axes. The two
+Alt/DVD and SLD samples were not separated on these two axes, even though they captured 51.8% of variation. The two
 ellipses overlapped almost completely, and samples of both soil types
 were found across the whole plot. We did not see a clear structure by
 soil layer either. Samples from the litter, the 0-10 cm layer and the
@@ -1836,154 +1791,126 @@ the taxon by these two axes). Only taxa with cos² \> 0.1 are presented.
 ```{r}
 #| label: calculation and plot for PCoA
 
-# rebuild the filtered community matrix used in PERMANOVA
+# Filtered community matrix (same 59 samples as the PERMANOVA)
 comm_pcoa <- as.matrix(df_perm[, community_cols])
 storage.mode(comm_pcoa) <- "numeric"
 
+# PCoA on Bray-Curtis, 3 axes
 dist_layer <- vegdist(comm_pcoa, method = "bray")
-pcoa_layer <- cmdscale(dist_layer, k = 2, eig = TRUE, add = TRUE)
+pcoa_layer <- cmdscale(dist_layer, k = 3, eig = TRUE, add = TRUE)
 
-pcoa_df_perm <- data.frame(
+eig <- pcoa_layer$eig
+positive_eig <- eig[eig > 0]
+pct <- 100 * eig[1:3] / sum(positive_eig)
+
+# Sample scores
+pcoa_df <- data.frame(
   PCoA1 = pcoa_layer$points[, 1],
   PCoA2 = pcoa_layer$points[, 2],
+  PCoA3 = pcoa_layer$points[, 3],
   layer = factor(df_perm$layer, levels = c("L", "10", "20"))
 )
 
-
-# calculate hulls around samples
-hull_df_perm <- pcoa_df_perm %>%
-  group_by(layer) %>%
-  slice(chull(PCoA1, PCoA2))
-
-# fit taxon abundances to the PCoA (using same permutation scheme as in PERMANOVA)
+# Fit taxa on the same 3 axes, same restricted permutations as PERMANOVA
 fit <- envfit(
-  pcoa_layer$points,
+  pcoa_layer$points[, 1:3],
   comm_pcoa,
+  choices = 1:3,
   permutations = perm_layer
 )
 
-# extract taxon results and adjust p-values (since we do multiple testing)
 taxa_results <- data.frame(
   taxon = rownames(fit$vectors$arrows),
   R2 = fit$vectors$r,
   p_value = fit$vectors$pvals
 )
+taxa_results$p_adjusted <- p.adjust(taxa_results$p_value, method = "BH")
 
-taxa_results$p_adjusted <- p.adjust(
-  taxa_results$p_value,
-  method = "BH"
-) # BH p value adjustment for multiple testing 
-
-# extract taxon vectors 
+# Taxon vectors, keep adjusted p < 0.05
 vec <- as.data.frame(scores(fit, display = "vectors"))
+names(vec)[1:3] <- c("PCoA1", "PCoA2", "PCoA3")
 vec$taxon <- rownames(vec)
-names(vec)[1:2] <- c("PCoA1", "PCoA2")
+vec$p_adjusted <- taxa_results$p_adjusted[match(vec$taxon, taxa_results$taxon)]
+vec <- vec[!is.na(vec$p_adjusted) & vec$p_adjusted < 0.05, ]
 
-# match adjusted p-values by taxon
-vec$p_adjusted <- taxa_results$p_adjusted[
-  match(vec$taxon, taxa_results$taxon)
-]
+# Plot function for any pair of axes
+plot_pcoa <- function(a, b) {
+  xa <- paste0("PCoA", a)
+  yb <- paste0("PCoA", b)
 
-# keep those with adjusted p < 0.05
-vec <- vec[
-  !is.na(vec$p_adjusted) &
-    vec$p_adjusted < 0.05,
-]
+  hull <- pcoa_df %>%
+    group_by(layer) %>%
+    slice(chull(.data[[xa]], .data[[yb]]))
 
-# calculate dim1 and dim2 percentages
-eig <- pcoa_layer$eig
-positive_eig <- eig[eig > 0]
-
-pc1_pct <- 100 * eig[1] / sum(positive_eig)
-pc2_pct <- 100 * eig[2] / sum(positive_eig)
-
-
-# plot PCoA
-p <- ggplot(pcoa_df_perm, aes(PCoA1, PCoA2, color = layer)) +
-  geom_polygon(
-    data = hull_df_perm,
-    aes(x = PCoA1, y = PCoA2, fill = layer, group = layer),
-    alpha = 0.12,
-    color = NA,
-    inherit.aes = FALSE
-  ) +
-  geom_point(size = 3, alpha = 0.9) +
-  scale_color_manual(values = layer_colors) +
-  scale_fill_manual(values = layer_colors) +
-  theme_classic(base_size = 12) +
-  labs(
-    color = "Layer",
-    fill = "Layer",
-    x = sprintf("PCoA1 (%.1f%%)", pc1_pct),
-    y = sprintf("PCoA2 (%.1f%%)", pc2_pct)
-  ) +
-  theme(
-    plot.title = element_text(face = "bold", hjust = 0.5),
-    legend.position = "right"
-  )
-
-
-# taxon arrows and labels
-  p <- p +
+  ggplot(pcoa_df, aes(x = .data[[xa]], y = .data[[yb]], colour = layer)) +
+    geom_polygon(
+      data = hull,
+      aes(fill = layer, group = layer),
+      alpha = 0.12, colour = NA
+    ) +
+    geom_point(size = 3, alpha = 0.9) +
     geom_segment(
       data = vec,
-      aes(
-        x = 0, y = 0,
-        xend = PCoA1, yend = PCoA2
-      ),
+      aes(x = 0, y = 0, xend = .data[[xa]], yend = .data[[yb]]),
       inherit.aes = FALSE,
-      color = "grey25",
-      linewidth = 0.9,
-      arrow = arrow(
-        length = unit(0.2, "cm"),
-        type = "closed"
-      )
+      colour = "grey25", linewidth = 0.9,
+      arrow = arrow(length = unit(0.2, "cm"), type = "closed")
     ) +
     geom_label_repel(
       data = vec,
-      aes(
-        x = PCoA1, y = PCoA2,
-        label = taxon
-      ),
+      aes(x = .data[[xa]], y = .data[[yb]], label = taxon),
       inherit.aes = FALSE,
-      color = "grey15",
-      fill = alpha("white", 0.6),
-      label.size = NA,
-      size = 3.5,
-      fontface = "italic",
-      box.padding = 0.6,
-      point.padding = 0.5,
-      force = 3,
-      max.overlaps = Inf,
-      min.segment.length = Inf,
-      segment.color = NA,
-      seed = 123
-    ) + theme_bw() +
-  theme(!!!gg_fontsize(0.5))
+      colour = "grey15", fill = alpha("white", 0.6),
+      label.size = NA, size = 3.5, fontface = "italic",
+      box.padding = 0.6, point.padding = 0.5, force = 3,
+      max.overlaps = Inf, min.segment.length = Inf,
+      segment.colour = NA, seed = 123
+    ) +
+    scale_colour_manual(values = layer_colors) +
+    scale_fill_manual(values = layer_colors) +
+    labs(
+      x = sprintf("PCoA%d (%.1f%%)", a, pct[a]),
+      y = sprintf("PCoA%d (%.1f%%)", b, pct[b]),
+      colour = "Layer", fill = "Layer"
+    ) +
+    scale_y_continuous(
+  breaks = scales::breaks_width(0.2)
+) +
+    theme_bw() +
+    theme(!!!gg_fontsize(0.5))
+}
+
+p1 <- plot_pcoa(1, 2)
+p2 <- plot_pcoa(1, 3)
+
+p <- (p1 | p2) +
+  plot_layout(guides = "collect") &
+  theme(legend.position = "right")
 ```
 
 ::: {#fig-pcoa fig-env="figure*" fig-pos="t"}
 ```{r}
 #| label: PCoA FIGURE
-#| out-width: 80%
+#| out-width: 100%
 #| include: true
 plot(p)
 ```
 
-First two components of the Bray-Curtis PCoA representing 26.1% of the
+
+First three components of the Bray-Curtis PCoA representing 35.2% of the
 variation in macrofaunal community composition. Convex hulls indicate
 soil layers. Taxa singificantly associated (after BH correction) with
 the first two ordination axes are presented (arrows).
 :::
 
 In the Principal Coordinates Analysis (PCoA) based on Bray Curtis
-dissimilarities (@fig-pcoa), the first two axes explained 26.1% of the
-corrected total variance (15.8% for PCoA1 and 10.3% for PCoA2). Convex
-hulls overlapped substantially in the projection. A part of samples from
+dissimilarities (@fig-pcoa), the first three axes explained 35.2% of the
+corrected total variance (15.8% for PCoA1, 10.3% for PCoA2 and 9.1% for PCoA3). Convex
+hulls overlapped substantially in the PCoA1 and PCoA2 projection (left facet) and were better distinguished in the PCoA1 and PCoA3 projection (right facet). A part of samples from
 the 10 cm layer extends toward positive PCoA1 values and shows less
 overlap. Vector fitting onto the PCoA ordination identified four taxa
 significantly correlated with the ordination space (P_adj \< 0.05,
 Benjamini–Hochberg corrected): Isoptera, Opiliones, Chilopoda, and
 Lumbricina oligochaetes. All four vectors pointed toward positive PCoA1
-scores, indicating that higher abundances of these taxa are associated
-with the separation of these 10 cm layer samples along the first axis.
+scores, indicating that these taxa are associated
+with the separation of these 10 cm layer samples along the first ordination axis.
