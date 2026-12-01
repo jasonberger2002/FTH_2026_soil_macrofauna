@@ -1212,7 +1212,7 @@ the Quarto file used to produce this article, is available from
 ::: {#refs}
 :::
 
-<!-- dissolve column structure, reset page and figure counters, create new counter with prefix A for Appendix section -->
+<!-- dissolve column structure, reset page and figure counters, create new counter with prefix A for Appendix section; adapted for pdf formatting only -->
 
 \markmainend
 \onecolumn
