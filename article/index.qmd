@@ -865,7 +865,6 @@ layer for total macrofauna, ants (Formicidae) and termites (Isoptera)
 using emmeans.
 :::
 
-
 Total macrofauna density varied mostly with soil layer (@fig-density).
 Type II Wald $\chi^2$ tests revealed a highly significant effect of soil
 layer on total soil macrofauna abundance ($\chi^2$ = 106.85, df = 2, p
@@ -1347,9 +1346,9 @@ have counterbalanced soil physical constraints. Floristic composition
 differs markedly between Alt/DVD et SLD in French Guiana [@Sabatier1997;
 @Allie2015]. Because litter traits and micronutrient availability
 strongly define soil macrofauna assemblages and abundances
-[@LorangerMerciris2007; @Ferrin2026], higher litter palatability or
+[@Loranger-Merciris2007; @Ferrin2026], higher litter palatability or
 nutrient content under SLD forest stands could have offset less
-favourable soil drainage conditions.
+favourable soil drainage conditions.Loranger-Merciris2007
 
 Second, our coarse taxonomic resolution masks species-level turnover
 between drainage regimes. Strong edaphic filtering has been documented
