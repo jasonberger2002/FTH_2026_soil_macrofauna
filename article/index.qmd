@@ -1367,7 +1367,7 @@ compaction, with depth.
 
 Earthworms were absent from the litter and were more abundant at 0-10 cm
 than at 10-20 cm, as shown by @Fragoso1992. Earthworms can be classified
-as epigeic, endogeic or anecic [@Bouché1977] with differing traits
+as epigeic, endogeic or anecic [@Bouche1977] with differing traits
 affecting macroaggregation [@Lavelle1992] and water infiltration
 [@Pham2023]. Our study does not capture those effects due to the coarse
 taxonomic level. Identification to species level would also show how
