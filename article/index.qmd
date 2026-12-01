@@ -318,7 +318,7 @@ taxa within these soils. We hypothesise that :
 - community composition differs between soil types, in accordance with
   the theory of niche differentiation and habitat heterogeneity
   [@Giller1996]. We also hypothesise that soil macrofauna at Paracou are
-  distributed across soil layers:
+  distributed across soil layers: -
 
 - abundance is expected to be higher in the 0–10 cm layer due to a
   greater availability of organic resources and environmental barriers
@@ -551,6 +551,19 @@ fig_density <- ggplot(
     y = expression("Total density (ind. m"^{-2}*")"),
     fill = "Soil type"
   ) +
+  
+# Layer comparisons (x positions: 1 = L, 2 = 10, 3 = 20), offset 2 slightly to prevent overlap, 0.05 diff
+# L
+  annotate("segment", x = 0.6, xend = 1.4, y = 2500, yend = 2500) +
+  annotate("text", x = 1, y = 4000, label = "a", size = 4) +
+# 10
+  annotate("segment", x = 1.6, xend = 2.4, y = 8000, yend = 8000) +
+  annotate("text", x = 2, y = 12500, label = "b", size = 4) +
+# 20
+  annotate("segment", x = 2.6, xend = 3.4, y = 2500, yend = 2500) +
+  annotate("text", x = 3, y = 4000, label = "a", size = 4) +
+  # Soil type comparison not shown, ns for all
+  
   theme_bw() +
   theme(!!!gg_fontsize())
 
@@ -1320,7 +1333,7 @@ Pairwise PERMANOVA for community composition comparisons between layers.
 
 # Discussion
 
-### Soil types
+## Soil types
 
 We originally anticipated that Alt/DVD soils would sustain a greater
 abundance of macrofauna because their porous structure promotes rapid
@@ -1351,7 +1364,7 @@ contrasting species-level responses to waterlogging within each group
 may have compensated for one another, resulting in no net change in
 group-level abundance or community composition.
 
-### Vertical distribution
+## Vertical distribution
 
 We expected abundance to be highest in the 0-10 cm layer, which was
 supported by our data. Abundance was about seven times higher than in
@@ -1365,15 +1378,11 @@ compaction, with depth.
 
 Earthworms were absent from the litter and were more abundant at 0-10 cm
 than at 10-20 cm, as shown by @Fragoso1992. Earthworms can be classified
-as epigeic, endogeic or anecic [@Bouche1977] with differing traits
+as epigeic, endogeic or anecic [@Bouché1977] with differing traits
 affecting macroaggregation [@Lavelle1992] and water infiltration
 [@Pham2023]. Our study does not capture those effects due to the coarse
-taxonomic level. Identification to species level would also show how
-earthworm species share the soil. @Goulpeau2025 suggests that
-interspecific competition limits the coexistence of earthworm species,
-so species may separate by depth, diet or soil conditions. Our coarse
-group Lumbricina cannot reveal this, because it merges species that may
-respond in opposite ways to drainage or depth.
+taxonomic level. Identification on species-level would additionally
+allow to understand interspecific competition [@Goulpeau2025].
 
 Diverging from the results of @Castro2025, ants were found to be most
 abundant in the 0-10 cm layer and not in the litter. Since Formicidae
@@ -1392,7 +1401,7 @@ animal communities correlate with their ecomorphic features
 more informative than coarse classification. As in ants, nests may
 inflate termite counts and should be accounted for.
 
-### Limitations
+## Limitations
 
 This study is limited by the fact that it only considers two soil types
 which were investigated at a rather low sample size. Soil type is
@@ -1422,7 +1431,7 @@ is masked in our study. In addition, litter quality affects soil
 functions, which impact ecological functioning and communities
 [@Collison2013; @Ferrin2026], were not taken into account.
 
-### Perspectives
+## Perspectives
 
 Future work should investigate other soil types and increase the number
 of replicates. In addition, moisture, litter quantity and quality, as
