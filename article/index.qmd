@@ -1371,7 +1371,7 @@ as epigeic, endogeic or anecic [@Bouche1977] with differing traits
 affecting macroaggregation [@Lavelle1992] and water infiltration
 [@Pham2023]. Our study does not capture those effects due to the coarse
 taxonomic level. Identification to species level would also show how
-earthworm species share the soil. \@Goulpeau2025 suggests that
+earthworm species share the soil. @Goulpeau2025 suggests that
 interspecific competition limits the coexistence of earthworm species,
 so species may separate by depth, diet or soil conditions. Our coarse
 group Lumbricina cannot reveal this, because it merges species that may
