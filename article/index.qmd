@@ -318,7 +318,7 @@ taxa within these soils. We hypothesise that :
 - community composition differs between soil types, in accordance with
   the theory of niche differentiation and habitat heterogeneity
   [@Giller1996]. We also hypothesise that soil macrofauna at Paracou are
-  distributed across soil layers: -
+  distributed across soil layers:
 
 - abundance is expected to be higher in the 0–10 cm layer due to a
   greater availability of organic resources and environmental barriers
