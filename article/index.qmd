@@ -852,8 +852,6 @@ layer for total macrofauna, ants (Formicidae) and termites (Isoptera)
 using emmeans.
 :::
 
-Ants (46%), termites (39%) and earthworms (4%) made up 89% of all
-individuals, so our abundance results mostly reflect these bioengineers.
 
 Total macrofauna density varied mostly with soil layer (@fig-density).
 Type II Wald $\chi^2$ tests revealed a highly significant effect of soil
