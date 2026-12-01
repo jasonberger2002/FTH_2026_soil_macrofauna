@@ -521,64 +521,8 @@ df_total <- df %>%
 
 ## Macrofauna abundance
 
-::: {#fig-density fig-env="figure"}
-```{r}
-#| label: Total macrofauna density boxplot FIGURE
-#| include: true
-
-# Boxplot of total macrofauna density
-fig_density <- ggplot(
-  df_total,
-  aes(
-    x = layer,
-    y = density,
-    fill = soil_type
-  )
-) +
-  geom_boxplot(
-    width = 0.7,
-    position = position_dodge(width = 0.8),
-    outlier.shape = 1
-  ) +
-  scale_fill_manual(values = soil_colors) +
-  scale_y_continuous(
-  trans = scales::pseudo_log_trans(base = 10),
-  breaks = c(0, 10, 100, 1000, 5000),
-  labels = scales::label_comma()
-) +
-  labs(
-    x = "Soil layer",
-    y = expression("Total density (ind. m"^{-2}*")"),
-    fill = "Soil type"
-  ) +
-  
-# Layer comparisons (x positions: 1 = L, 2 = 10, 3 = 20), offset 2 slightly to prevent overlap, 0.05 diff
-# L
-  annotate("segment", x = 0.6, xend = 1.4, y = 2500, yend = 2500) +
-  annotate("text", x = 1, y = 4000, label = "a", size = 4) +
-# 10
-  annotate("segment", x = 1.6, xend = 2.4, y = 8000, yend = 8000) +
-  annotate("text", x = 2, y = 12500, label = "b", size = 4) +
-# 20
-  annotate("segment", x = 2.6, xend = 3.4, y = 2500, yend = 2500) +
-  annotate("text", x = 3, y = 4000, label = "a", size = 4) +
-  # Soil type comparison not shown, ns for all
-  
-  theme_bw() +
-  theme(!!!gg_fontsize())
-
-print(fig_density)
-```
-
-Total macrofauna density (ind. m⁻²) by soil layer (L = litter, 10 = 0-10
-cm, 20 = 10-20 cm) and soil type. Boxes show the median and
-interquartile range and points are outliers. y-axis is on a
-pseudo-logarithmic scale. Each box represents 10 samples (2 plots x 5
-monoliths).
-:::
-
 The total taxonomic diversity was dominated by ants (46%), termites
-(39%) and earthworms (4%) made up 89% of all individuals. Because our
+(39%) and earthworms (4%), making up 89% of all individuals. Because our
 abundance results mostly reflect these taxa, effects of soil type and
 layer were tested on global, then separately on these three taxa
 abundances. All retained models described below are listed in
@@ -880,6 +824,62 @@ Pairwise comparisons with Tukey adjustment (@tbl-pairwise) showed that
 macrofauna abundance was significantly higher in layer 10 than in layers
 L (7.42 times) and 20 (6.18 times), while no significant difference was
 found between layers L and 20 (p = 0.714).
+
+::: {#fig-density fig-env="figure"}
+```{r}
+#| label: Total macrofauna density boxplot FIGURE
+#| include: true
+
+# Boxplot of total macrofauna density
+fig_density <- ggplot(
+  df_total,
+  aes(
+    x = layer,
+    y = density,
+    fill = soil_type
+  )
+) +
+  geom_boxplot(
+    width = 0.7,
+    position = position_dodge(width = 0.8),
+    outlier.shape = 1
+  ) +
+  scale_fill_manual(values = soil_colors) +
+  scale_y_continuous(
+  trans = scales::pseudo_log_trans(base = 10),
+  breaks = c(0, 10, 100, 1000, 5000),
+  labels = scales::label_comma()
+) +
+  labs(
+    x = "Soil layer",
+    y = expression("Total density (ind. m"^{-2}*")"),
+    fill = "Soil type"
+  ) +
+  
+# Layer comparisons (x positions: 1 = L, 2 = 10, 3 = 20), offset 2 slightly to prevent overlap, 0.05 diff
+# L
+  annotate("segment", x = 0.6, xend = 1.4, y = 2500, yend = 2500) +
+  annotate("text", x = 1, y = 4000, label = "a", size = 4) +
+# 10
+  annotate("segment", x = 1.6, xend = 2.4, y = 8000, yend = 8000) +
+  annotate("text", x = 2, y = 12500, label = "b", size = 4) +
+# 20
+  annotate("segment", x = 2.6, xend = 3.4, y = 2500, yend = 2500) +
+  annotate("text", x = 3, y = 4000, label = "a", size = 4) +
+  # Soil type comparison not shown, ns for all
+  
+  theme_bw() +
+  theme(!!!gg_fontsize())
+
+print(fig_density)
+```
+
+Total macrofauna density (ind. m⁻²) by soil layer (L = litter, 10 = 0-10
+cm, 20 = 10-20 cm) and soil type. Boxes show the median and
+interquartile range and points are outliers. y-axis is on a
+pseudo-logarithmic scale. Each box represents 10 samples (2 plots x 5
+monoliths). Letters represent results of pairwise comparison between layers with emmeans. Since no differences between soil types and no interactions were found, presented groups reflect soil layers.
+:::
 
 ### Formicidae
 
