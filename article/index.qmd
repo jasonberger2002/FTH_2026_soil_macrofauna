@@ -243,14 +243,92 @@ gg_fontsize <- function(s = 1) {
   )
 }
 ```
+
 # Introduction
-Tropical rainforests cover a small proportion of the Earth's land surface but are home to a disproportionately large share of the world's biodiversity, both above and below ground [@Chen2023; @Hu2022; @Myers2000]. These ecosystems are particularly characterised by the high abundance and diversity of soil organisms [@Lavelle2022], which play a significant role in ecosystem functioning [@Bever2010; @Robinson2024; @VanLangenhove2021]. French Guiana, where tropical rainforest covers 96% of the territory, is home to one of the highest levels of species diversity recorded in soils, particularly among earthworms [@Decaens2016; @Maggia2021] and termites [@Bourguignon2009a]. At the Paracou experimental station (French Guiana), which is used to study the dynamics and functioning of undisturbed tropical forests, soil types and their properties have already been extensively mapped and studied but the diversity and structure of soil communities remain unknown. Therefore, drawing on the existing soil data, we aim to address the knowledge gap regarding the taxonomic diversity of soil communities and the factors governing their distribution at Paracou.
 
-High soil biodiversity is explained by the considerable spatial and temporal heterogeneity of habitats and the wide diversity of available resources [@Giller1996]. Soil properties influence the distribution of taxa and, according to a global study, soil texture accounts for 3.9% of the variation in soil macrofauna community structure [@Lavelle2022]. In tropical forests, porosity, which influences water drainage and therefore soil moisture, also influences community composition (reference needed). In general, soil macrofauna are found in macropores and are therefore distributed according to body size within soil pores [@Velazco2023]. In the central Amazon, ant abundance and diversity decrease where the water table remains close to the soil surface for prolonged periods [@Baccaro2013]. Similarly, termite assemblages in primary forests in French Guiana vary along moisture gradients, with swamp and lowland forests harbouring communities that differ from those found in well-drained forests [@Bourguignon2010]. Soil particle size distribution also plays a role in this pattern in French Guiana: a negative correlation between earthworm alpha diversity and soil sand content has been demonstrated [@Goulpeau2025].
+Tropical rainforests cover a small proportion of the Earth's land
+surface but are home to a disproportionately large share of the world's
+biodiversity, both above and below ground [@Chen2023; @Hu2022;
+@Myers2000]. These ecosystems are particularly characterised by the high
+abundance and diversity of soil organisms [@Lavelle2022], which play a
+significant role in ecosystem functioning [@Bever2010; @Robinson2024;
+@VanLangenhove2021]. French Guiana, where tropical rainforest covers 96%
+of the territory, is home to one of the highest levels of species
+diversity recorded in soils, particularly among earthworms
+[@Decaens2016; @Maggia2021] and termites [@Bourguignon2009a]. At the
+Paracou experimental station (French Guiana), which is used to study the
+dynamics and functioning of undisturbed tropical forests, soil types and
+their properties have already been extensively mapped and studied but
+the diversity and structure of soil communities remain unknown.
+Therefore, drawing on the existing soil data, we aim to address the
+knowledge gap regarding the taxonomic diversity of soil communities and
+the factors governing their distribution at Paracou.
 
-At the local scale, soil communities are also distributed along a vertical gradient, depending on their ability to colonise the environment [@Lavelle1984]. The few studies conducted in tropical environments highlight a decline in macrofauna abundance from the litter layer to deeper soil layers, with the highest abundance occurring between 0 and 10 cm, due to a greater supply of organic matter at this depth and the presence of physical barriers [@Fragoso1992; @Ronchi2022; @Castro2025]. Depending on their diet and the environmental filter created by soil depth, ants are over-represented in the litter layer, whereas termites and earthworms are more abundant in the 0–10 cm layer [@Fragoso1992; @Ronchi2022; @Castro2025]. The composition of soil communities across soil layers also reflects interspecific competition, which limits the number of earthworm species coexisting locally [@Goulpeau2025], as well as predation by ants on termites [@Tuma2020], at both the soil-layer and soil-type scales.
+High soil biodiversity is explained by the considerable spatial and
+temporal heterogeneity of habitats and the wide diversity of available
+resources [@Giller1996]. Soil properties influence the distribution of
+taxa and, according to a global study, soil texture accounts for 3.9% of
+the variation in soil macrofauna community structure [@Lavelle2022]. In
+tropical forests, porosity, which influences water drainage and
+therefore soil moisture, also influences community composition
+(reference needed). In general, soil macrofauna are found in macropores
+and are therefore distributed according to body size within soil pores
+[@Velazco2023]. In the central Amazon, ant abundance and diversity
+decrease where the water table remains close to the soil surface for
+prolonged periods [@Baccaro2013]. Similarly, termite assemblages in
+primary forests in French Guiana vary along moisture gradients, with
+swamp and lowland forests harbouring communities that differ from those
+found in well-drained forests [@Bourguignon2010]. Soil particle size
+distribution also plays a role in this pattern in French Guiana: a
+negative correlation between earthworm alpha diversity and soil sand
+content has been demonstrated [@Goulpeau2025].
 
-At Paracou, we aim to investigate the factors governing community distribution in two soil types described by Freycon et al. (2003). The freely vertically drained soil (Alt/DVL) has deep rooting, with 66% of root biomass occurring in the 0–20 cm layer, associated with high porosity and very high infiltration capacity (400 cm/h at the surface and 2.4 cm/h at a depth of 2 m). The soil with shallow lateral drainage (DLS) has a shallower rooting system, associated with a compact clayey horizon at 80–100 cm depth, which has low infiltration capacity (0.12 cm/h), lacks large pores and is unfavourable to root development. Through this study, we therefore aim to address the knowledge gap regarding the taxonomic diversity of soil fauna at Paracou and to determine whether soil properties can explain the specific distribution of taxa within these soils. We hypothesise that (1a) soil type explains differences in abundance, with better-drained and more porous soil (DVL) supporting a higher abundance of soil macrofauna [@Velazco2023], and (1b) that community composition differs between soil types, in accordance with the theory of niche differentiation and habitat heterogeneity [@Giller1996]. We also hypothesise that soil macrofauna at Paracou are distributed across soil layers: (2a) abundance is expected to be higher in the 0–10 cm layer due to a greater availability of organic resources and environmental barriers [@Ronchi2022; @Castro2025], and (2b) community composition is expected to differ with soil depth due to interspecific competition [@Tuma2020; @Goulpeau2025], as well as differences in the ability of taxa to colonise the environment [@Lavelle1984]. More specifically, we expect the litter layer to be dominated by ants, and the deeper soil layers by termites and earthworms. To this end, the TSBF protocol is used to identify taxonomic families across soil layers and soil types. The data are analysed using principal component analysis (PCA) and generalised linear mixed models (GLMMs), and community composition is compared using PERMANOVA.
+At the local scale, soil communities are also distributed along a
+vertical gradient, depending on their ability to colonise the
+environment [@Lavelle1984]. The few studies conducted in tropical
+environments highlight a decline in macrofauna abundance from the litter
+layer to deeper soil layers, with the highest abundance occurring
+between 0 and 10 cm, due to a greater supply of organic matter at this
+depth and the presence of physical barriers [@Fragoso1992; @Ronchi2022;
+@Castro2025]. Depending on their diet and the environmental filter
+created by soil depth, ants are over-represented in the litter layer,
+whereas termites and earthworms are more abundant in the 0–10 cm layer
+[@Fragoso1992; @Ronchi2022; @Castro2025]. The composition of soil
+communities across soil layers also reflects interspecific competition,
+which limits the number of earthworm species coexisting locally
+[@Goulpeau2025], as well as predation by ants on termites [@Tuma2020],
+at both the soil-layer and soil-type scales.
+
+At Paracou, we aim to investigate the factors governing community
+distribution in two soil types described by Freycon et al. (2003). The
+freely vertically drained soil (Alt/DVL) has deep rooting, with 66% of
+root biomass occurring in the 0–20 cm layer, associated with high
+porosity and very high infiltration capacity (400 cm/h at the surface
+and 2.4 cm/h at a depth of 2 m). The soil with shallow lateral drainage
+(DLS) has a shallower rooting system, associated with a compact clayey
+horizon at 80–100 cm depth, which has low infiltration capacity (0.12
+cm/h), lacks large pores and is unfavourable to root development.
+Through this study, we therefore aim to address the knowledge gap
+regarding the taxonomic diversity of soil fauna at Paracou and to
+determine whether soil properties can explain the specific distribution
+of taxa within these soils. We hypothesise that (1a) soil type explains
+differences in abundance, with better-drained and more porous soil (DVL)
+supporting a higher abundance of soil macrofauna [@Velazco2023], and
+(1b) that community composition differs between soil types, in
+accordance with the theory of niche differentiation and habitat
+heterogeneity [@Giller1996]. We also hypothesise that soil macrofauna at
+Paracou are distributed across soil layers: (2a) abundance is expected
+to be higher in the 0–10 cm layer due to a greater availability of
+organic resources and environmental barriers [@Ronchi2022; @Castro2025],
+and (2b) community composition is expected to differ with soil depth due
+to interspecific competition [@Tuma2020; @Goulpeau2025], as well as
+differences in the ability of taxa to colonise the environment
+[@Lavelle1984]. More specifically, we expect the litter layer to be
+dominated by ants, and the deeper soil layers by termites and
+earthworms. To this end, the TSBF protocol is used to identify taxonomic
+families across soil layers and soil types. The data are analysed using
+principal component analysis (PCA) and generalised linear mixed models
+(GLMMs), and community composition is compared using PERMANOVA.
 
 # Material and Methods
 
@@ -1190,7 +1268,8 @@ community composition for all soil layers (@tbl-permanova). Significant
 differences were observed between L and 10 (F = 6.05, R² = 0.141,
 adjusted p = 0.0003), L and 20 (F = 4.55, R² = 0.110, adjusted p =
 0.0003), and 10 and 20 (F = 5.76, R² = 0.132, adjusted p = 0.0021),
-using Bonferroni correction. Additional PCoA visualization is available in [Appendix](#sec-appendix) @fig-pcoa.
+using Bonferroni correction. Additional PCoA visualization is available
+in [Appendix](#sec-appendix) @fig-pcoa.
 
 ::: {#tbl-permanova}
 ```{r}
@@ -1310,8 +1389,8 @@ Pairwise PERMANOVA for community composition comparisons between layers.
 
 # Discussion
 
-This study asked whether soil macrofauna at Paracou is structured by soil
-water conditions (drainage) and/or by resource availability (depth
+This study asked whether soil macrofauna at Paracou is structured by
+soil water conditions (drainage) and/or by resource availability (depth
 and organic matter). Our results point to depth rather than drainage.
 Soil layer structured both abundance and community composition, whereas
 Alt/DVD and SLD soils did not differ in total abundance and community
@@ -1322,7 +1401,7 @@ individuals, so our abundance results mostly reflect these taxa. Layer
 also explained 16.3% of the variation in community composition
 (PERMANOVA), and all three layers differed from each other.
 
-**Nelle H1 text**
+**Nelle Text**
 
 Our second hypothesis was that abundance would be highest in the 0-10 cm
 layer. This was supported. Abundance there was about seven times higher
@@ -1401,7 +1480,7 @@ ecological category and activity would need to be studied in more detail
 to get a more precise picture. Resources probably matter too. Litter
 quality affects soil functions [@Collison2013], and ground hexapod
 communities in tropical forests are linked to soil
-micronutrients\[@Ferrin2026). We measured neither litter or soil
+micronutrients[@Ferrin2026]. We measured neither litter or soil
 nutrients.
 
 Future work should first increase the number of plots and monoliths and
@@ -1752,7 +1831,6 @@ squared cosine (cos²) (values close to 1 mean a good representation of
 the taxon by these two axes). Only taxa with cos² \> 0.1 are presented.
 :::
 
-
 ## Additional PCoA visualization: {.unnumbered}
 
 ```{r}
@@ -1909,4 +1987,3 @@ Benjamini–Hochberg corrected): Isoptera, Opiliones, Chilopoda, and
 Lumbricina oligochaetes. All four vectors pointed toward positive PCoA1
 scores, indicating that higher abundances of these taxa are associated
 with the separation of these 10 cm layer samples along the first axis.
-
