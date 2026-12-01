@@ -809,7 +809,6 @@ layer for total macrofauna, ants (Formicidae) and termites (Isoptera)
 using emmeans.
 :::
 
-
 Total macrofauna density varied mostly with soil layer (@fig-density).
 Type II Wald $\chi^2$ tests revealed a highly significant effect of soil
 layer on total soil macrofauna abundance ($\chi^2$ = 106.85, df = 2, p
@@ -876,7 +875,9 @@ Total macrofauna density (ind. m⁻²) by soil layer (L = litter, 10 = 0-10
 cm, 20 = 10-20 cm) and soil type. Boxes show the median and
 interquartile range and points are outliers. y-axis is on a
 pseudo-logarithmic scale. Each box represents 10 samples (2 plots x 5
-monoliths). Letters represent results of pairwise comparison between layers with emmeans. Since no differences between soil types and no interactions were found, presented groups reflect soil layers.
+monoliths). Letters represent results of pairwise comparison between
+layers with emmeans. Since no differences between soil types and no
+interactions were found, presented groups reflect soil layers.
 :::
 
 ### Formicidae
