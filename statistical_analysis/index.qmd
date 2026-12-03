@@ -96,6 +96,9 @@ This document is to be seen as supplementary material to our report.
 Final conclusions and interpretations are to be taken from the report.
 The present document supplies additional steps in our analysis, such as the model selection and diagnostics.
 It can be rendered as PDF or HTML and all outputs and codes are retained.
+Make sure to run the code using the folder structure defined in our GitHub so the data file is correctly located.
+The factor level "alt" is to be seen as "Alt/DVD", and "dls" as "SLD".
+Make sure to read our article and the data Excel file's meta tab for information on our data.
 
 # Preparation
 
@@ -174,8 +177,6 @@ df_total <- df %>%
 
 ## Explorative Analysis
 
-### Key values
-
 ```{r}
 #| label: Total macrofauna density boxplot
 
@@ -248,7 +249,7 @@ composition <- df_long %>%
   ) %>%
   group_by(soil_type, layer) %>%
   mutate(
-    proportion = total / sum(total)
+    proportion = total / sum(total) # convert abundance to %
   ) %>%
   ungroup()
 
@@ -300,12 +301,12 @@ Lumbricina are absent in the layer L, and seem more abundant in the layer 20 tha
 comm <- as.matrix(df[, taxa_cols])
 storage.mode(comm) <- "numeric"
 
-# Remove samples with zero total abundance
+# Remove samples with zero total abundance 
 keep <- rowSums(comm) > 0 # one removed
 
 comm_pca <- comm[keep, , drop = FALSE]
 
-# Hellinger transformation
+# Hellinger transformation, adequate for community data
 comm_hel <- vegan::decostand(comm_pca, method = "hellinger")
 
 # PCA
@@ -318,7 +319,7 @@ pca <- prcomp(
 # Percentage of variance explained
 variance_pca <- 100 * pca$sdev^2 / sum(pca$sdev^2)
 
-# Screeplot
+# Screeplot for seeing variance explained per dimension
 plot(
   variance_pca,
   type = "b",
@@ -496,18 +497,19 @@ Mostly structured by Formicidae, Isoptera and Lumbricina_oligochaetes.
 More than 50% captured by the two dimensions.
 Nevertheless, the soil types are not well distinguished.
 
-Mostly structured by Formicidae, Isoptera and Lumbricina_oligochaetes.
-More than 50% captured by the two dimensions.
-Nevertheless, the soil types are not well distinguished.
-
 ## GLMM with abundances
+
+Models to investigate effects of soil_type and layer on abundance.
+Poisson and negative binomial models are considered since abundances are counts.
+There may be a tendency to overdispersion or zero-inflation which needs to be checked in diagnostics!
+DHARMa simulation standardized residuals are used since they are adapted to non-normal distributions.
+Interactions are considered, and disregarded if they do not significantly improve the model.
+Model selection is overall based on AIC, LRT and residual diagnostics.
+Since layers are taken from the same monolith, it is imperative to account for monolith as random factor in our models since baseline variation per monolith is to be expected.
 
 ### GLMM global
 
 #### Fitting the models:
-
-Models to investigate effects of soil_type and layer on abundance.
-Poisson and negative binomial models are considered since abundances are counts and there may be a tendency to overdispersion or zero-inflation.
 
 ```{r}
 #| label: Fitting total abundance models
@@ -897,6 +899,11 @@ Pairwise comparisons with Tukey adjustment was estimable and showed significantl
 However, since no earthworms were observed in layer L during the sampling, pairwise comparisons with layer L are not possible since they are inestimable by the model.
 
 ## PERMANOVA
+
+PERMANOVA is used to look into effects on community composition.
+As non-parametric, permutation-based test, it is highly adequate for multidimensional data sets such as community matrices.
+Multidimensional dispersion needs to be checked (comparable to homoscedasticity).
+Since we cannot use the same random effect structure as in GLMM to account for dependence between layers, we restrict permutation scheme to monoliths for layer effects and collapse the layers by monolith for soil type testing.
 
 ### Data preparation
 
