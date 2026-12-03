@@ -82,7 +82,7 @@ author:
     email: konczaknelle@gmail.com
 # Abstract and Keywords
 abstract: |
-  <!--Background--> Soil macrofauna is essential to the functioning of ecosystems, with complex interactions between the soil and its fauna. Rainforests host one of the largest soil macrofauna diversities in the world. <!--Objective--> Nevertheless, tropical soil macrofauna and its interdependence   with soil properties remain severely understudied. Therefore, this study aims to explore the distribution of soil taxa along soil layers and drainage types. <!--Methodo--> At Paracou, French Guiana, we studied abundance and community composition between soil layers and drainage types. 20 monoliths (TSBF method; litter, 0-10 and 10-20 cm layers) were sampled in well-drained (Alt/DVD) and laterally drained (SLD) soils, sorting 2,187 individuals into 27 coarse taxonomic groups. <!--Results--> Total abundance was highest in the 0-10 cm layer which was reflected by ant and termite abundances (GLMM). 16.3% of compositional variation was explained by layer (PERMANOVA). Soil drainage type had no effect on abundance or composition. <!--Conclusion--> Depth clearly structured communities and should be accounted for when investigating other drivers. Further soil types and variables should be tested to understand effects of soil drainage on macrofaunal communities.
+  <!--Background--> Soil macrofauna is essential to the functioning of ecosystems, with complex interactions between the soil and its fauna. Rainforests host one of the largest soil macrofauna diversities in the world. <!--Objective--> Nevertheless, tropical soil macrofauna and its interdependence   with soil properties remain severely understudied. Therefore, this study aims to explore the distribution of soil taxa along soil layers and drainage types. <!--Methodo--> At Paracou, French Guiana, we studied abundance and community composition between soil layers and drainage types with attention to ecosystem engineer taxa (ants, termites, earthworms). 20 monoliths (TSBF method; litter, 0-10 and 10-20 cm layers) were sampled in well-drained (Alt/DVD) and laterally drained (SLD) soils, sorting 2,187 individuals into 27 coarse taxonomic groups. <!--Results--> Total abundance was highest in the 0-10 cm layer which was reflected by ant and termite abundances (GLMM). 16.3% of compositional variation was explained by layer (PERMANOVA). Soil drainage type had no effect on abundance or composition. <!--Conclusion--> Depth clearly structured communities and should be accounted for when investigating other drivers. Further soil types and variables should be tested to understand effects of soil drainage on macrofaunal communities.
 
 keywords: [soil macrofauna, community composition, soil drainage, Paracou, Amazon forest, soil ecology]
 # Bibliography
@@ -278,22 +278,22 @@ River [@Gourlet-Fleury2004].
 
 ### Soil Characteristics of Paracou
 
-Soil distribution and drainage vary strongly in Paracou, influenced by the topographic gradient [@Soucemarianadin2004; @Weigel2006; @Roelens2007], with nutrient-poor acrisols (sesquioxide, kaolinite and gibbsite) [@FAO1998; @Driessen2001] dominating. This study focuses on altered phase/Deep Vertical Drainage (Alt/DVD) and Superficial Lateral Drainage (SLD) soils. Alt/DVD are a type of well-drained soils (hypoferralic acrisols) located on flat hilltops or plateaus and feature a thick ferralitic cover that lets rainwater percolate freely and deeply (400cmh-1, remaining at 2.4cm/h at 2m depth)[@Freycon2003]. They support a greater root biomass (66% in 0-20cm) and soil respiration [@Freycon2003; @Epron2006], and host nearly half of the local tree species in Paracou [@Allie2015]. SLD soils (haplic acrisoils) are found on mid-slopes and reflect a more advanced thinning and compaction of the ferralitic cover. Because deep percolation is blocked due to a compact clay horizon at 80–100cm (0.12cm/h), water flows laterally and near the surface [@Sabatier1997; @Freycon2003]. Compared to plateau soils, these slope soils have higher bulk density and surface moisture, but lower organic carbon, root biomass, and soil respiration [@Epron2006].
+Soil distribution and drainage vary strongly in Paracou, influenced by the topographic gradient [@Soucemarianadin2004; @Weigel2006; @Roelens2007], with nutrient-poor acrisols (sesquioxide, kaolinite and gibbsite) [@FAO1998; @Driessen2001] dominating. This study focuses on altered phase/Deep Vertical Drainage (Alt/DVD) and Superficial Lateral Drainage (SLD) soils. Alt/DVD are a type of well-drained soils (hypoferralic acrisols) located on flat hilltops or plateaus and feature a thick ferralitic cover that lets rainwater percolate freely and deeply (400cmh-1, remaining at 2.4cm/h at 2m depth)[@Freycon2003]. They support a greater root biomass (66% in 0-20cm) and soil respiration [@Freycon2003; @Epron2006], and host nearly half of the local tree species in Paracou [@Allie2015]. SLD soils (haplic acrisoils) are found on mid-slopes and show a more advanced thinning and compaction of the ferralitic cover. Because deep percolation is blocked due to a compact clay horizon at 80–100cm (0.12cm/h), water flows laterally and near the surface [@Sabatier1997; @Freycon2003]. Compared to plateau soils, these slope soils have higher bulk density and surface moisture, but lower organic carbon, root biomass, and soil respiration [@Epron2006].
 
 
 ## Sampling and Identification
 
 ### Soil Type Verification
 
-Prior to macrofauna sampling, soil types were verified through soil colour and texture assessments using auger drillings [@Boulet1979; @Sabatier1997], granulometric analysis conducted by the SADEF laboratory, and infiltration measurements using the simplified Beerkan method [@Lassabatere2006]. 
+Prior to macrofauna sampling, soil types were verified through soil colour and texture assessments using auger drillings [@Boulet1979; @Sabatier1997].
 
 ### Macrofaunal Sampling
 
-Five monoliths were collected in both soil types per plot (P1 and P15) using the Tropical Soil Biology and Fertility (TSBF) method by @Anderson1994. Alt/DVD samples were arranged in a standard cross-pattern, whereas SLD samples were aligned along a transect following the slope to account for the topography. All sampling points were spaced at least 10 m apart to reduce spatial dependence (see [Appendix](#sec-appendix) @fig-map for spatial representation). Soil monoliths were sampled using a 25 × 25 × 10 cm metal frame, collecting three layers: the surface litter, 0–10 cm, and 10–20 cm of soil. In total, 60 samples were collected (2 plots × 2 soils × 5 monoliths × 3 layers). 
+Five monoliths were collected in both soil types per plot (P1 and P15) using the Tropical Soil Biology and Fertility (TSBF) method [@Anderson1994]. Alt/DVD samples were arranged in a standard cross-pattern, whereas SLD samples were aligned along a transect following the slope to account for the topography. All sampling points were spaced at least 10 m apart to reduce spatial dependence (see [Appendix](#sec-appendix) @fig-map for spatial representation). Soil monoliths were sampled using a 25 × 25 × 10 cm metal frame, collecting three layers: the surface litter, 0–10 cm, and 10–20 cm of soil. In total, 60 samples were collected (2 plots × 2 soils × 5 monoliths × 3 layers). 
 
 ### Sample Sorting and Identification
 
-Samples were manually sorted at the field station. Macrofauna was collected using a brush and stored in 90 % ethanol, separated according to monolith and layer of soil. Subsequently, the organisms were identified on a coarse taxonomic level (refer to the data file in @sec-supp for details). In total, 27 groups of macrofauna were identified and unidentified individuals grouped as "indet", yielding a total of 2187 individuals.
+Samples were manually sorted at the field station. Macrofauna was collected using a brush and stored in 90 % ethanol, separated according to monolith and layer of soil. Subsequently, the organisms were identified on a coarse taxonomic level (see data file in @sec-supp for details). In total, 27 groups of macrofauna were identified and unidentified individuals grouped as "indet", yielding a total of 2187 individuals.
 
 ## Statistical analysis
 
@@ -316,7 +316,7 @@ Generalized Linear Mixed Models (GLMMs), fitted with the glmmTMB package
 included as a random effect. Since count data was treated, Poisson and
 negative binomial (NB2) distributions were tested. Model selection relied on Akaike's
 Information Criterion (AIC), Likelihood-ratio testing (LRT) and model
-diagnostics using DHARMa residuals [@Hartig2026]. Refer to @sec-supp for detailed model selection and diagnostic plots. Type II Wald 2 tests from the package car [@Fox2019; @Fox2026] were used to evaluate overall predictor effects. Estimated marginal
+diagnostics using DHARMa residuals [@Hartig2026]. See @sec-supp for detailed model selection and diagnostic plots. Type II Wald 2 tests from the package car [@Fox2019; @Fox2026] were used to evaluate overall predictor effects. Estimated marginal
 means and Tukey pairwise comparisons were generated using emmeans [@Lenth2026].
 
 ### Community Composition (PERMANOVA)
@@ -382,10 +382,10 @@ The total taxonomic diversity was dominated by the bio-engineer taxa ants (46%),
 layer were tested on total, then separately on these three taxa abundances. All retained models described below are listed in
 @tbl-models.
 
-### Global Abundance
+### Total Abundance
 
 ```{r}
-#| label: Global GLMM
+#| label: Total GLMM
 m_nb_add <- glmmTMB(
   total_count ~ soil_type + layer + (1 | monolith_ID),
   family = nbinom2(link = "log"),
@@ -562,7 +562,7 @@ if (knitr::is_latex_output()) {
 }
 ```
 
-Summary of retained GLMMs for global, ants (Formicidae), termite
+Summary of retained GLMMs for total, ants (Formicidae), termite
 (Isoptera) and earthworm (Lumbricina oligochaetes) abundance. Results for Type II Wald $\chi^2$ tests. All models included soil type and soil layer as fixed effects and monolith ID as a random intercept.
 :::
 
@@ -727,8 +727,8 @@ cm, 20 = 10-20 cm) and soil type. Boxes show the median and
 interquartile range and points are outliers. y-axis is on a
 pseudo-logarithmic scale. Each box represents 10 samples (2 plots x 5
 monoliths). Letters represent results of pairwise comparison between
-layers with emmeans. Since no differences between soil types and no
-interactions were found (see model selection @sec-supp for details), presented groups reflect soil layers.
+layers with emmeans. No differences between soil types and no
+interactions were found (see model selection @sec-supp for details).
 :::
 
 
@@ -1024,7 +1024,7 @@ pairwise_results <- lapply(layer_pairs, function(pair) {
   # subset the original Bray-Curtis distance object for this pair
   dist_pair <- as.dist(as.matrix(dist_layer)[keep_pair, keep_pair])
   
-  # restrict perms to monoliths, like in global PERMANOVA
+  # restrict perms to monoliths, like in PERMANOVA
   perm_pair <- how(
     nperm = 9999,
     blocks = meta_pair$monolith_ID
