@@ -1,0 +1,2796 @@
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml" lang="en-US" xml:lang="en-US"><head>
+
+<meta charset="utf-8">
+<meta name="generator" content="quarto-1.11.9">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
+
+<meta name="author" content="Jason Berger">
+<meta name="author" content="Nina Farah">
+<meta name="author" content="Juliette Kiffer">
+<meta name="author" content="Nelle Konczak">
+<meta name="keywords" content="soil macrofauna, community composition, soil drainage, Paracou, Amazon forest, soil ecology">
+
+<title>Effects of soil drainage types and vertical gradient on macrofaunal community composition and density in Paracou, French Guiana</title>
+<style>
+/* Default styles provided by pandoc.
+** See https://pandoc.org/MANUAL.html#variables-for-html for config info.
+*/
+span.smallcaps{font-variant: small-caps;}
+div.columns{display: flex; gap: 1.5em;}
+div.column{flex: auto;}
+@media screen {
+div.columns{gap: min(4vw, 1.5em);}
+div.column{overflow-x: auto;}
+}
+div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
+ul.task-list{list-style: none;}
+ul.task-list li input[type="checkbox"] {
+  width: 0.8em;
+  margin: 0 0.8em 0.2em -1em; /* quarto-specific, see https://github.com/quarto-dev/quarto-cli/issues/4556 */ 
+  vertical-align: middle;
+}
+/* CSS for citations */
+div.csl-bib-body { }
+div.csl-entry {
+  clear: both;
+  margin-bottom: 0em;
+}
+.hanging-indent div.csl-entry {
+  margin-left:2em;
+  text-indent:-2em;
+}
+div.csl-left-margin {
+  min-width:2em;
+  float:left;
+}
+div.csl-right-inline {
+  margin-left:2em;
+  padding-left:1em;
+}
+div.csl-indent {
+  margin-left: 2em;
+}</style>
+
+
+<script src="../site_libs/quarto-nav/quarto-nav.js"></script>
+<script src="../site_libs/clipboard/clipboard.min.js"></script>
+<script src="../site_libs/quarto-search/autocomplete.umd.js"></script>
+<script src="../site_libs/quarto-search/fuse.min.js"></script>
+<script src="../site_libs/quarto-search/quarto-search.js"></script>
+<meta name="quarto:offset" content="../">
+<script src="../site_libs/quarto-html/quarto.js" type="module"></script>
+<script src="../site_libs/quarto-html/tabsets/tabsets.js" type="module"></script>
+<script src="../site_libs/quarto-html/scrollable-regions/scrollable-regions.js" type="module"></script>
+<script src="../site_libs/quarto-html/popper.min.js"></script>
+<script src="../site_libs/quarto-html/tippy.umd.min.js"></script>
+<script src="../site_libs/quarto-html/anchor.min.js"></script>
+<link href="../site_libs/quarto-html/tippy.css" rel="stylesheet">
+<link href="../site_libs/quarto-html/quarto-syntax-highlighting-63b5708e65d6cd79cd7618c58d0c21e7.css" rel="stylesheet" id="quarto-text-highlighting-styles">
+<script src="../site_libs/bootstrap/bootstrap.min.js"></script>
+<link href="../site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
+<link href="../site_libs/bootstrap/bootstrap-43ded62fbbeef998cd2f1f665f396493.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
+<script id="quarto-search-options" type="application/json">{
+  "location": "sidebar",
+  "copy-button": false,
+  "collapse-after": 3,
+  "panel-placement": "start",
+  "type": "textbox",
+  "limit": 50,
+  "keyboard-shortcut": [
+    "f",
+    "/",
+    "s"
+  ],
+  "show-item-context": false,
+  "language": {
+    "search-no-results-text": "No results",
+    "search-matching-documents-text": "matching documents",
+    "search-copy-link-title": "Copy link to search",
+    "search-hide-matches-text": "Hide additional matches",
+    "search-more-match-text": "more match in this document",
+    "search-more-matches-text": "more matches in this document",
+    "search-clear-button-title": "Clear",
+    "search-text-placeholder": "",
+    "search-detached-cancel-button-title": "Cancel",
+    "search-submit-button-title": "Submit",
+    "search-label": "Search"
+  }
+}</script>
+
+  <script src="https://cdnjs.cloudflare.com/polyfill/v3/polyfill.min.js?features=es6"></script>
+  <script defer="" src="https://cdn.jsdelivr.net/npm/mathjax@4/tex-chtml.js" type="text/javascript"></script>
+
+<script type="text/javascript">
+const typesetMath = (el) => {
+  if (window.MathJax) {
+    // MathJax Typeset
+    window.MathJax.typeset([el]);
+  } else if (window.katex) {
+    // KaTeX Render
+    var mathElements = el.getElementsByClassName("math");
+    var macros = [];
+    for (var i = 0; i < mathElements.length; i++) {
+      var texText = mathElements[i].firstChild;
+      if (mathElements[i].tagName == "SPAN" && texText && texText.data) {
+        window.katex.render(texText.data, mathElements[i], {
+          displayMode: mathElements[i].classList.contains('display'),
+          throwOnError: false,
+          macros: macros,
+          fleqn: false
+        });
+      }
+    }
+  }
+}
+window.Quarto = {
+  typesetMath
+};
+</script>
+
+<link rel="stylesheet" href="colors.css">
+</head>
+
+<body class="floating slimcontent quarto-light"><a id="quarto-skip-link" class="visually-hidden-focusable" href="#quarto-document-content">Skip to main content</a>
+
+<div id="quarto-search-results"></div>
+<!-- content -->
+<div id="quarto-content" class="quarto-container page-columns page-rows-contents page-layout-article">
+<!-- sidebar -->
+  <nav id="quarto-sidebar" class="sidebar collapse collapse-horizontal quarto-sidebar-collapse-item sidebar-navigation floating overflow-auto" aria-label="Site">
+    <nav id="TOC" role="doc-toc" aria-labelledby="toc-title" class="toc-active">
+    <h2 id="toc-title">Contents</h2>
+   
+  <ul>
+  <li><a href="#introduction" id="toc-introduction" class="nav-link active" data-scroll-target="#introduction"><span class="header-section-number">1</span> Introduction</a></li>
+  <li><a href="#material-and-methods" id="toc-material-and-methods" class="nav-link" data-scroll-target="#material-and-methods"><span class="header-section-number">2</span> Material and Methods</a>
+  <ul class="collapse">
+  <li><a href="#study-site" id="toc-study-site" class="nav-link" data-scroll-target="#study-site"><span class="header-section-number">2.1</span> Study Site</a>
+  <ul class="collapse">
+  <li><a href="#geographic-location" id="toc-geographic-location" class="nav-link" data-scroll-target="#geographic-location">Geographic Location</a></li>
+  <li><a href="#soil-characteristics-of-paracou" id="toc-soil-characteristics-of-paracou" class="nav-link" data-scroll-target="#soil-characteristics-of-paracou">Soil Characteristics of Paracou</a></li>
+  </ul></li>
+  <li><a href="#sampling-and-identification" id="toc-sampling-and-identification" class="nav-link" data-scroll-target="#sampling-and-identification"><span class="header-section-number">2.2</span> Sampling and Identification</a>
+  <ul class="collapse">
+  <li><a href="#soil-type-verification" id="toc-soil-type-verification" class="nav-link" data-scroll-target="#soil-type-verification">Soil Type Verification</a></li>
+  <li><a href="#macrofaunal-sampling" id="toc-macrofaunal-sampling" class="nav-link" data-scroll-target="#macrofaunal-sampling">Macrofaunal Sampling</a></li>
+  <li><a href="#sample-sorting-and-identification" id="toc-sample-sorting-and-identification" class="nav-link" data-scroll-target="#sample-sorting-and-identification">Sample Sorting and Identification</a></li>
+  </ul></li>
+  <li><a href="#statistical-analysis" id="toc-statistical-analysis" class="nav-link" data-scroll-target="#statistical-analysis"><span class="header-section-number">2.3</span> Statistical analysis</a>
+  <ul class="collapse">
+  <li><a href="#explorative-analysis" id="toc-explorative-analysis" class="nav-link" data-scroll-target="#explorative-analysis">Explorative Analysis</a></li>
+  <li><a href="#abundances-generalized-linear-mixed-models" id="toc-abundances-generalized-linear-mixed-models" class="nav-link" data-scroll-target="#abundances-generalized-linear-mixed-models">Abundances (Generalized Linear Mixed Models)</a></li>
+  <li><a href="#community-composition-permanova" id="toc-community-composition-permanova" class="nav-link" data-scroll-target="#community-composition-permanova">Community Composition (PERMANOVA)</a></li>
+  </ul></li>
+  </ul></li>
+  <li><a href="#results" id="toc-results" class="nav-link" data-scroll-target="#results"><span class="header-section-number">3</span> Results</a>
+  <ul class="collapse">
+  <li><a href="#macrofauna-abundance" id="toc-macrofauna-abundance" class="nav-link" data-scroll-target="#macrofauna-abundance"><span class="header-section-number">3.1</span> Macrofauna abundance</a>
+  <ul class="collapse">
+  <li><a href="#global-abundance" id="toc-global-abundance" class="nav-link" data-scroll-target="#global-abundance">Global Abundance</a></li>
+  <li><a href="#formicidae" id="toc-formicidae" class="nav-link" data-scroll-target="#formicidae">Formicidae</a></li>
+  <li><a href="#isoptera" id="toc-isoptera" class="nav-link" data-scroll-target="#isoptera">Isoptera</a></li>
+  <li><a href="#lumbricina-oligochaetes" id="toc-lumbricina-oligochaetes" class="nav-link" data-scroll-target="#lumbricina-oligochaetes">Lumbricina Oligochaetes</a></li>
+  </ul></li>
+  <li><a href="#community-composition" id="toc-community-composition" class="nav-link" data-scroll-target="#community-composition"><span class="header-section-number">3.2</span> Community composition</a></li>
+  </ul></li>
+  <li><a href="#discussion" id="toc-discussion" class="nav-link" data-scroll-target="#discussion"><span class="header-section-number">4</span> Discussion</a>
+  <ul class="collapse">
+  <li><a href="#soil-types" id="toc-soil-types" class="nav-link" data-scroll-target="#soil-types"><span class="header-section-number">4.1</span> Soil types</a></li>
+  <li><a href="#vertical-distribution" id="toc-vertical-distribution" class="nav-link" data-scroll-target="#vertical-distribution"><span class="header-section-number">4.2</span> Vertical distribution</a></li>
+  <li><a href="#limitations-and-perspectives" id="toc-limitations-and-perspectives" class="nav-link" data-scroll-target="#limitations-and-perspectives"><span class="header-section-number">4.3</span> Limitations and Perspectives</a></li>
+  </ul></li>
+  <li><a href="#conclusion" id="toc-conclusion" class="nav-link" data-scroll-target="#conclusion"><span class="header-section-number">5</span> Conclusion</a></li>
+  <li><a href="#sec-supp" id="toc-sec-supp" class="nav-link" data-scroll-target="#sec-supp"><span class="header-section-number">6</span> Supplementary Material</a></li>
+  <li><a href="#references" id="toc-references" class="nav-link" data-scroll-target="#references">References</a></li>
+  <li><a href="#sec-appendix" id="toc-sec-appendix" class="nav-link" data-scroll-target="#sec-appendix">Appendix</a>
+  <ul class="collapse">
+  <li><a href="#spatial-representation" id="toc-spatial-representation" class="nav-link" data-scroll-target="#spatial-representation">Spatial Representation:</a></li>
+  <li><a href="#additional-exploratory-analysis" id="toc-additional-exploratory-analysis" class="nav-link" data-scroll-target="#additional-exploratory-analysis">Additional exploratory analysis:</a></li>
+  <li><a href="#additional-pcoa-visualization" id="toc-additional-pcoa-visualization" class="nav-link" data-scroll-target="#additional-pcoa-visualization">Additional PCoA visualization:</a></li>
+  </ul></li>
+  </ul>
+<div class="quarto-alternate-formats"><h2>Other Formats</h2><ul><li><a href="index.pdf"><i class="bi bi-file-pdf"></i>PDF (stylisharticle)</a></li></ul></div></nav>
+</nav>
+<div id="quarto-sidebar-glass" class="quarto-sidebar-collapse-item" data-bs-toggle="collapse" data-bs-target=".quarto-sidebar-collapse-item"></div>
+<!-- margin-sidebar -->
+    <div id="quarto-margin-sidebar" class="sidebar margin-sidebar zindex-bottom">
+    </div>
+<!-- main -->
+<main class="content page-columns page-full" id="quarto-document-content" tabindex="-1">
+
+<header id="title-block-header" class="quarto-title-block default">
+<div class="quarto-title">
+<h1 class="title">Effects of soil drainage types and vertical gradient on macrofaunal community composition and density in Paracou, French Guiana</h1>
+</div>
+
+
+<div class="quarto-title-meta-author">
+  <div class="quarto-title-meta-heading">Authors</div>
+  <div class="quarto-title-meta-heading">Affiliations</div>
+  
+    <div class="quarto-title-meta-contents">
+    <p class="author">Jason Berger <a href="mailto:jasonberger2002@gmail.com" class="quarto-title-author-email"><i class="bi bi-envelope"></i></a> </p>
+  </div>
+  <div class="quarto-title-meta-contents">
+        <p class="affiliation">
+            FTH 2026 student Université de Guyane
+          </p>
+      </div>
+    <div class="quarto-title-meta-contents">
+    <p class="author">Nina Farah <a href="mailto:ninafarah@free.fr" class="quarto-title-author-email"><i class="bi bi-envelope"></i></a> </p>
+  </div>
+  <div class="quarto-title-meta-contents">
+        <p class="affiliation">
+            FTH 2026 student Université de Guyane
+          </p>
+      </div>
+    <div class="quarto-title-meta-contents">
+    <p class="author">Juliette Kiffer <a href="mailto:jujukiffer95@gmail.com" class="quarto-title-author-email"><i class="bi bi-envelope"></i></a> </p>
+  </div>
+  <div class="quarto-title-meta-contents">
+        <p class="affiliation">
+            FTH 2026 student AgroParisTech
+          </p>
+      </div>
+    <div class="quarto-title-meta-contents">
+    <p class="author">Nelle Konczak <a href="mailto:konczaknelle@gmail.com" class="quarto-title-author-email"><i class="bi bi-envelope"></i></a> </p>
+  </div>
+  <div class="quarto-title-meta-contents">
+        <p class="affiliation">
+            FTH 2026 student Université de Guyane
+          </p>
+      </div>
+  </div>
+
+<div class="quarto-title-meta">
+
+      
+  
+    
+  </div>
+  
+<div>
+  <div class="abstract">
+    <div class="block-title">Abstract</div>
+    <p>Soil macrofauna is essential to the functioning of ecosystems, with complex interactions between the soil and its fauna. Rainforests host one of the largest soil macrofauna diversities in the world. Nevertheless, tropical soil macrofauna and its interdependence with soil properties remain severely understudied. Therefore, this study aims to explore the distribution of soil taxa along soil layers and drainage types. At Paracou, French Guiana, we studied abundance and community composition between soil layers and drainage types. 20 monoliths (TSBF method; litter, 0-10 and 10-20 cm layers) were sampled in well-drained (Alt/DVD) and laterally drained (SLD) soils, sorting 2,187 individuals into 27 coarse taxonomic groups. Total abundance was highest in the 0-10 cm layer which was reflected by ant and termite abundances (GLMM). 16.3% of compositional variation was explained by layer (PERMANOVA). Soil drainage type had no effect on abundance or composition. Depth clearly structured communities and should be accounted for when investigating other drivers. Further soil types and variables should be tested to understand effects of soil drainage on macrofaunal communities.</p>
+  </div>
+</div>
+
+<div>
+  <div class="keywords">
+    <div class="block-title">Keywords</div>
+    <p>soil macrofauna, community composition, soil drainage, Paracou, Amazon forest, soil ecology</p>
+  </div>
+</div>
+
+</header>
+
+
+<section id="introduction" class="level1" data-number="1">
+<h1 data-number="1"><span class="header-section-number">1</span> Introduction</h1>
+<p>Tropical rainforests cover a small proportion of the Earth’s land surface but are home to a disproportionately large share of the world’s biodiversity, both above and below ground <span class="citation" data-cites="Chen2023 Hu2022 Myers2000">(<a href="#ref-Chen2023" role="doc-biblioref">Chen et al., 2023</a>; <a href="#ref-Hu2022" role="doc-biblioref">Hu et al., 2022</a>; <a href="#ref-Myers2000" role="doc-biblioref"><span class="nocase">Myers et al.</span>, 2000</a>)</span>. These ecosystems are particularly characterised by the high abundance and diversity of soil organisms <span class="citation" data-cites="Lavelle2022">(<a href="#ref-Lavelle2022" role="doc-biblioref">Lavelle et al., 2022</a>)</span>, which play a significant role in ecosystem functioning <span class="citation" data-cites="Bever2010 Robinson2024 VanLangenhove2021">(<a href="#ref-Bever2010" role="doc-biblioref">Bever et al., 2010</a>; <a href="#ref-Robinson2024" role="doc-biblioref">Robinson et al., 2024</a>; <a href="#ref-VanLangenhove2021" role="doc-biblioref">Van Langenhove et al., 2021</a>)</span>. French Guiana, where tropical rainforest covers 96% of the territory, is home to one of the highest levels of species diversity recorded in soils, particularly among earthworms <span class="citation" data-cites="Decaens2016 Maggia2021">(<a href="#ref-Decaens2016" role="doc-biblioref">Decaëns et al., 2016</a>; <a href="#ref-Maggia2021" role="doc-biblioref">Maggia et al., 2021</a>)</span> and termites <span class="citation" data-cites="Bourguignon2009a">(<a href="#ref-Bourguignon2009a" role="doc-biblioref">Bourguignon et al., 2009</a>)</span>. At the Paracou experimental station (French Guiana), which is used to study the dynamics and functioning of undisturbed tropical forests, soil types and their properties have already been extensively mapped and studied but the diversity and structure of soil communities remain unknown. Therefore, drawing on the existing soil data, we aim to address the knowledge gap regarding the taxonomic diversity of soil fauna at Paracou and to determine whether soil properties can explain the distribution of taxa within these soils. High soil biodiversity is explained by the considerable spatial and temporal heterogeneity of habitats and the wide diversity of available resources <span class="citation" data-cites="Giller1996">(<a href="#ref-Giller1996" role="doc-biblioref">Giller, 1996</a>)</span>. Soil properties influence the distribution of taxa and, according to a global study, soil texture accounts for 3.9% of the variation in soil macrofauna community structure <span class="citation" data-cites="Lavelle2022">(<a href="#ref-Lavelle2022" role="doc-biblioref">Lavelle et al., 2022</a>)</span>. In tropical forests, porosity, which influences water drainage and therefore soil moisture, also influences community composition (reference needed). Soil macrofauna are found in macropores and are therefore distributed according to body size within soil pores <span class="citation" data-cites="Velazco2023">(<a href="#ref-Velazco2023" role="doc-biblioref">Velazco et al., 2023</a>)</span>. In the central Amazon, ant abundance and diversity decrease where the water table remains close to the soil surface for prolonged periods <span class="citation" data-cites="Baccaro2013">(<a href="#ref-Baccaro2013" role="doc-biblioref">Baccaro et al., 2013</a>)</span>. Similarly, termite assemblages in primary forests in French Guiana vary along moisture gradients, with swamp and lowland forests harbouring communities that differ from those found in well-drained forests <span class="citation" data-cites="Bourguignon2010">(<a href="#ref-Bourguignon2010" role="doc-biblioref">Bourguignon et al., 2010</a>)</span>. Soil particle size distribution also plays a role in this pattern in French Guiana: a negative correlation between earthworm alpha diversity and soil sand content has been demonstrated <span class="citation" data-cites="Goulpeau2025">(<a href="#ref-Goulpeau2025" role="doc-biblioref">Goulpeau et al., 2025</a>)</span>. At the local scale, soil communities are also distributed along a vertical gradient, depending on their ability to colonise the environment <span class="citation" data-cites="Lavelle1984">(<a href="#ref-Lavelle1984" role="doc-biblioref">Lavelle &amp; Kohlmann, 1984</a>)</span>. The few studies conducted in tropical environments highlight a decline in macrofauna abundance from the litter layer to deeper soil layers, with the highest abundance occurring between 0 and 10 cm, due to a greater supply of organic matter at this depth and the presence of physical barriers <span class="citation" data-cites="Fragoso1992 Ronchi2022 Castro2025">(<a href="#ref-Castro2025" role="doc-biblioref">Castro et al., 2025</a>; <a href="#ref-Fragoso1992" role="doc-biblioref">Fragoso &amp; Lavelle, 1992</a>; <a href="#ref-Ronchi2022" role="doc-biblioref">Ronchi et al., 2022</a>)</span>. Depending on their diet and the environmental filter created by soil depth, ants are over-represented in the litter layer, whereas termites and earthworms are more abundant in the 0–10 cm layer <span class="citation" data-cites="Fragoso1992 Ronchi2022 Castro2025">(<a href="#ref-Castro2025" role="doc-biblioref">Castro et al., 2025</a>; <a href="#ref-Fragoso1992" role="doc-biblioref">Fragoso &amp; Lavelle, 1992</a>; <a href="#ref-Ronchi2022" role="doc-biblioref">Ronchi et al., 2022</a>)</span>. The composition of soil communities across soil layers also reflects interspecific competition, which limits the number of earthworm species coexisting locally <span class="citation" data-cites="Goulpeau2025">(<a href="#ref-Goulpeau2025" role="doc-biblioref">Goulpeau et al., 2025</a>)</span>, as well as predation by ants on termites <span class="citation" data-cites="Tuma2020">(<a href="#ref-Tuma2020" role="doc-biblioref">Tuma et al., 2020</a>)</span>, at both the soil-layer and soil-type scales. Therefore, our study investigates the factors governing community distribution at Paracou in two soil types described by <span class="citation" data-cites="Freycon2003">Freycon et al. (<a href="#ref-Freycon2003" role="doc-biblioref">2003</a>)</span>. The altered phase/deep vertical drainage (Alt/DVD) has deep rooting, associated with high porosity and very high infiltration capacity. The superficial lateral drainage (SLD) has shallower rooting, associated with a compact clayey horizon at 80–100 cm depth, which has low infiltration capacity, lacks large pores and is unfavorable to root development. Based on those previous studies, we hypothesize that soil type and layers explain differences in abundance and composition in macrofauna community at Paracou: (1a) better-drained and more porous soil (Alt/DVD) supports a higher abundance of soil macrofauna; (1b) the community composition differs between soil types, in accordance with the theory of niche differentiation and habitat heterogeneity; (2a) abundance is expected to be higher in the 0–10 cm layer due to a greater availability of organic resources and environmental barriers; (2b) community composition is expected to differ with soil depth due to interspecific competition, as well as differences in the ability of taxa to colonise the environment. More specifically, we expect the litter layer to be dominated by ants, and the deeper soil layers by termites and earthworms.</p>
+</section>
+<section id="material-and-methods" class="level1" data-number="2">
+<h1 data-number="2"><span class="header-section-number">2</span> Material and Methods</h1>
+<section id="study-site" class="level2" data-number="2.1">
+<h2 data-number="2.1" class="anchored" data-anchor-id="study-site"><span class="header-section-number">2.1</span> Study Site</h2>
+<section id="geographic-location" class="level3">
+<h3 class="anchored" data-anchor-id="geographic-location">Geographic Location</h3>
+<p>This study was conducted at the Paracou Research Station (5°16′38″N, 52°55′38″W), in Amazonian primary tropical forest. The average air temperature is 25.7 °C ± 0.1 °C (from 2004 to 2014). Average annual rainfall is 3,102 mm ± 70 mm, with heavy rains during the wet season from December to July (between 300 and 500 mm per month) and a long dry season from mid-August to mid-November (&lt; 100 mm per month). A permanent forest dynamic experiment was established at Paracou in 1984. The site comprises 15 plots measuring 250 × 250 m² (6.25 ha) and one plot measuring 500 × 500 m² (25 ha). Our experiment was carried-out in two of the unlogged control plots: Plot 1 (P1), installed in 1984, and Plot 15 (P15) installed in 1990 <span class="citation" data-cites="Gourlet-Fleury2004">(<a href="#ref-Gourlet-Fleury2004" role="doc-biblioref">Gourlet-Fleury et al., 2004</a>)</span>. The geological substratum of Paracou consists primarily of Precambrian schists intruded by pegmatite veins, belonging to the metamorphic Bonidoro Series <span class="citation" data-cites="Choubert1974">(<a href="#ref-Choubert1974" role="doc-biblioref">Choubert, 1974</a>)</span>. The site exhibits a relatively low elevation (5 to 50 m a.s.l.), dissected by deep drainage gullies flowing into the Sinnamary River <span class="citation" data-cites="Gourlet-Fleury2004">(<a href="#ref-Gourlet-Fleury2004" role="doc-biblioref">Gourlet-Fleury et al., 2004</a>)</span>.</p>
+</section>
+<section id="soil-characteristics-of-paracou" class="level3">
+<h3 class="anchored" data-anchor-id="soil-characteristics-of-paracou">Soil Characteristics of Paracou</h3>
+<p>Soil distribution and drainage vary strongly in Paracou, influenced by the topographic gradient <span class="citation" data-cites="Soucemarianadin2004 Weigel2006 Roelens2007">(<a href="#ref-Roelens2007" role="doc-biblioref">Roelens, 2007</a>; <a href="#ref-Soucemarianadin2004" role="doc-biblioref">Soucémarianadin, 2004</a>; <a href="#ref-Weigel2006" role="doc-biblioref">Weigel, 2006</a>)</span>, with nutrient-poor acrisols (sesquioxide, kaolinite and gibbsite) <span class="citation" data-cites="FAO1998 Driessen2001">(<a href="#ref-Driessen2001" role="doc-biblioref">Driessen et al., 2001</a>; <a href="#ref-FAO1998" role="doc-biblioref">FAO et al., 1998</a>)</span> dominating. This study focuses on altered phase/Deep Vertical Drainage (Alt/DVD) and Superficial Lateral Drainage (SLD) soils. Alt/DVD are a type of well-drained soils (hypoferralic acrisols) located on flat hilltops or plateaus and feature a thick ferralitic cover that lets rainwater percolate freely and deeply (400cmh-1, remaining at 2.4cm/h at 2m depth)<span class="citation" data-cites="Freycon2003">(<a href="#ref-Freycon2003" role="doc-biblioref">Freycon et al., 2003</a>)</span>. They support a greater root biomass (66% in 0-20cm) and soil respiration <span class="citation" data-cites="Freycon2003 Epron2006">(<a href="#ref-Epron2006" role="doc-biblioref">Epron et al., 2006</a>; <a href="#ref-Freycon2003" role="doc-biblioref">Freycon et al., 2003</a>)</span>, and host nearly half of the local tree species in Paracou <span class="citation" data-cites="Allie2015">(<a href="#ref-Allie2015" role="doc-biblioref">Allié et al., 2015</a>)</span>. SLD soils (haplic acrisoils) are found on mid-slopes and reflect a more advanced thinning and compaction of the ferralitic cover. Because deep percolation is blocked due to a compact clay horizon at 80–100cm (0.12cm/h), water flows laterally and near the surface <span class="citation" data-cites="Sabatier1997 Freycon2003">(<a href="#ref-Freycon2003" role="doc-biblioref">Freycon et al., 2003</a>; <a href="#ref-Sabatier1997" role="doc-biblioref">Sabatier et al., 1997</a>)</span>. Compared to plateau soils, these slope soils have higher bulk density and surface moisture, but lower organic carbon, root biomass, and soil respiration <span class="citation" data-cites="Epron2006">(<a href="#ref-Epron2006" role="doc-biblioref">Epron et al., 2006</a>)</span>.</p>
+</section>
+</section>
+<section id="sampling-and-identification" class="level2" data-number="2.2">
+<h2 data-number="2.2" class="anchored" data-anchor-id="sampling-and-identification"><span class="header-section-number">2.2</span> Sampling and Identification</h2>
+<section id="soil-type-verification" class="level3">
+<h3 class="anchored" data-anchor-id="soil-type-verification">Soil Type Verification</h3>
+<p>Prior to macrofauna sampling, soil types were verified through soil colour and texture assessments using auger drillings <span class="citation" data-cites="Boulet1979 Sabatier1997">(<a href="#ref-Boulet1979" role="doc-biblioref">Boulet et al., 1979</a>; <a href="#ref-Sabatier1997" role="doc-biblioref">Sabatier et al., 1997</a>)</span>, granulometric analysis conducted by the SADEF laboratory, and infiltration measurements using the simplified Beerkan method <span class="citation" data-cites="Lassabatere2006">(<a href="#ref-Lassabatere2006" role="doc-biblioref">Lassabatère et al., 2006</a>)</span>.</p>
+</section>
+<section id="macrofaunal-sampling" class="level3">
+<h3 class="anchored" data-anchor-id="macrofaunal-sampling">Macrofaunal Sampling</h3>
+<p>Five monoliths were collected in both soil types per plot (P1 and P15) using the Tropical Soil Biology and Fertility (TSBF) method by <span class="citation" data-cites="Anderson1994">Anderson &amp; Ingram (<a href="#ref-Anderson1994" role="doc-biblioref">1994</a>)</span>. Alt/DVD samples were arranged in a standard cross-pattern, whereas SLD samples were aligned along a transect following the slope to account for the topography. All sampling points were spaced at least 10 m apart to reduce spatial dependence (see <a href="#sec-appendix">Appendix</a> <a href="#fig-map" class="quarto-xref">Figure&nbsp;3</a> for spatial representation). Soil monoliths were sampled using a 25 × 25 × 10 cm metal frame, collecting three layers: the surface litter, 0–10 cm, and 10–20 cm of soil. In total, 60 samples were collected (2 plots × 2 soils × 5 monoliths × 3 layers).</p>
+</section>
+<section id="sample-sorting-and-identification" class="level3">
+<h3 class="anchored" data-anchor-id="sample-sorting-and-identification">Sample Sorting and Identification</h3>
+<p>Samples were manually sorted at the field station. Macrofauna was collected using a brush and stored in 90 % ethanol, separated according to monolith and layer of soil. Subsequently, the organisms were identified on a coarse taxonomic level (refer to the data file in <a href="#sec-supp" class="quarto-xref">Section&nbsp;6</a> for details). In total, 27 groups of macrofauna were identified and unidentified individuals grouped as “indet”, yielding a total of 2187 individuals.</p>
+</section>
+</section>
+<section id="statistical-analysis" class="level2" data-number="2.3">
+<h2 data-number="2.3" class="anchored" data-anchor-id="statistical-analysis"><span class="header-section-number">2.3</span> Statistical analysis</h2>
+<p>All analyses were performed using R version 4.6.1 <span class="citation" data-cites="RCoreTeam2026">(<a href="#ref-RCoreTeam2026" role="doc-biblioref">R Core Team, 2026</a>)</span>. Plotting and data processing relied largely on the tidyverse package <span class="citation" data-cites="Wickham2019 Wickham2023">(<a href="#ref-Wickham2019" role="doc-biblioref">Wickham et al., 2019</a>; <a href="#ref-Wickham2023" role="doc-biblioref">Wickham, 2023</a>)</span>. A complete list of citations with all R packages used is available in <a href="#sec-supp" class="quarto-xref">Section&nbsp;6</a>.</p>
+<section id="explorative-analysis" class="level3">
+<h3 class="anchored" data-anchor-id="explorative-analysis">Explorative Analysis</h3>
+<p>Counts were converted to densities (individuals per m²) in proportion the surface of a monolith (25 × 25 cm = 0.0625 m²). Boxplots of macrofauna density by soil type and layer were produced on a pseudo-logarithmic scale, which retains zero values on the axis and allows highly uneven densities to be represented. An additional Principal Component Analysis (PCA) with Hellinger transformation was realized.</p>
+</section>
+<section id="abundances-generalized-linear-mixed-models" class="level3">
+<h3 class="anchored" data-anchor-id="abundances-generalized-linear-mixed-models">Abundances (Generalized Linear Mixed Models)</h3>
+<p>Models were fitted to raw counts per monolith layer. Because all samples covered the same area, no offset was required. Effects of soil drainage type and soil layers on abundances were analyzed using Generalized Linear Mixed Models (GLMMs), fitted with the glmmTMB package <span class="citation" data-cites="Brooks2017 Brooks2026">(<a href="#ref-Brooks2026" role="doc-biblioref"><span class="nocase">M. Brooks et al.</span>, 2026</a>; <a href="#ref-Brooks2017" role="doc-biblioref"><span class="nocase">M. E. Brooks et al.</span>, 2017</a>)</span>. To account for spatial structure, monoliths were included as a random effect. Since count data was treated, Poisson and negative binomial (NB2) distributions were tested. Model selection relied on Akaike’s Information Criterion (AIC), Likelihood-ratio testing (LRT) and model diagnostics using DHARMa residuals <span class="citation" data-cites="Hartig2026">(<a href="#ref-Hartig2026" role="doc-biblioref">Hartig, 2026</a>)</span>. Refer to <a href="#sec-supp" class="quarto-xref">Section&nbsp;6</a> for detailed model selection and diagnostic plots. Type II Wald 2 tests from the package car <span class="citation" data-cites="Fox2019 Fox2026">(<a href="#ref-Fox2026" role="doc-biblioref">Fox et al., 2026</a>; <a href="#ref-Fox2019" role="doc-biblioref">Fox &amp; Weisberg, 2019</a>)</span> were used to evaluate overall predictor effects. Estimated marginal means and Tukey pairwise comparisons were generated using emmeans <span class="citation" data-cites="Lenth2026">(<a href="#ref-Lenth2026" role="doc-biblioref">Lenth &amp; Piaskowski, 2026</a>)</span>.</p>
+</section>
+<section id="community-composition-permanova" class="level3">
+<h3 class="anchored" data-anchor-id="community-composition-permanova">Community Composition (PERMANOVA)</h3>
+<p>Community composition variation was analyzed using Permutational Multivariate Analysis of Variance (PERMANOVA) with a Bray-Curtis distance matrix. PERMANOVA was performed using adonis2 from the vegan package <span class="citation" data-cites="Oksanen2026">(<a href="#ref-Oksanen2026" role="doc-biblioref">Oksanen et al., 2026</a>)</span>. Homogeneity of multivariate dispersion was verified using betadisper and permutest from the same package. One zero abundance layer observation (DLS_2_4_L) was removed, following the recommendations of the vegan handbook <span class="citation" data-cites="Oksanen2026">(<a href="#ref-Oksanen2026" role="doc-biblioref">Oksanen et al., 2026</a>)</span>, since it does not carry any compositional information for this analysis.</p>
+<p>Since monolith layers are not spatially independent, soil type and soil layer effects were evaluated separately. Layers were collapsed per monolith for the soil type PERMANOVA. To test the effect of soil layer, permutations were restricted within monoliths using the permute package <span class="citation" data-cites="Simpson2026">(<a href="#ref-Simpson2026" role="doc-biblioref">Simpson, 2026</a>)</span>. This accounts for the spatial dependence of layers from the same monolith since it ensures that observations were not permuted between monoliths. P-values were adjusted for multiple comparisons using the Bonferroni correction.</p>
+<p>For visualizing community composition variation patterns, an additional Principal Coordinates Analysis (PCoA) was realized with the same distance matrix. Cailliez correction for negative eigenvalues was applied. To fit taxa significantly associated with the ordination, envfit from the vegan package <span class="citation" data-cites="Oksanen2026">(<a href="#ref-Oksanen2026" role="doc-biblioref">Oksanen et al., 2026</a>)</span> was used. P-values were adjusted applying Benjamini-Hochberg correction to control False Discovery Rate.</p>
+</section>
+</section>
+</section>
+<section id="results" class="level1 page-columns page-full" data-number="3">
+<h1 data-number="3"><span class="header-section-number">3</span> Results</h1>
+<section id="macrofauna-abundance" class="level2 page-columns page-full" data-number="3.1">
+<h2 data-number="3.1" class="anchored" data-anchor-id="macrofauna-abundance"><span class="header-section-number">3.1</span> Macrofauna abundance</h2>
+<p>The total taxonomic diversity was dominated by ants (46%), termites (39%) and earthworms (4%), making up 89% of all individuals. Because our abundance results mostly reflect these taxa, effects of soil type and layer were tested on global, then separately on these three taxa abundances. All retained models described below are listed in <a href="#tbl-models" class="quarto-xref">Table&nbsp;1</a>.</p>
+<section id="global-abundance" class="level3 page-columns page-full">
+<h3 class="anchored" data-anchor-id="global-abundance">Global Abundance</h3>
+<div id="tbl-models" class="quarto-float quarto-figure quarto-figure-center anchored page-columns page-full" data-fig-env="table*">
+<figure class="quarto-float quarto-float-tbl figure page-columns page-full">
+<div aria-describedby="tbl-models-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<p></p>
+<div class="cell">
+<div class="cell-output-display">
+<div id="osncjrvket" style="padding-left:0px;padding-right:0px;padding-top:10px;padding-bottom:10px;overflow-x:auto;overflow-y:auto;width:auto;height:auto;">
+<style>#osncjrvket table {
+  font-family: system-ui, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif, 'Apple Color Emoji', 'Segoe UI Emoji', 'Segoe UI Symbol', 'Noto Color Emoji';
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+#osncjrvket thead, #osncjrvket tbody, #osncjrvket tfoot, #osncjrvket tr, #osncjrvket td, #osncjrvket th {
+  border-style: none;
+}
+
+#osncjrvket p {
+  margin: 0;
+  padding: 0;
+}
+
+#osncjrvket .gt_table {
+  display: table;
+  border-collapse: collapse;
+  line-height: normal;
+  margin-left: auto;
+  margin-right: auto;
+  color: #333333;
+  font-size: 16px;
+  font-weight: normal;
+  font-style: normal;
+  background-color: #FFFFFF;
+  width: auto;
+  border-top-style: solid;
+  border-top-width: 2px;
+  border-top-color: #A8A8A8;
+  border-right-style: none;
+  border-right-width: 2px;
+  border-right-color: #D3D3D3;
+  border-bottom-style: solid;
+  border-bottom-width: 2px;
+  border-bottom-color: #A8A8A8;
+  border-left-style: none;
+  border-left-width: 2px;
+  border-left-color: #D3D3D3;
+}
+
+#osncjrvket .gt_caption {
+  padding-top: 4px;
+  padding-bottom: 4px;
+}
+
+#osncjrvket .gt_title {
+  color: #333333;
+  font-size: 125%;
+  font-weight: initial;
+  padding-top: 4px;
+  padding-bottom: 4px;
+  padding-left: 5px;
+  padding-right: 5px;
+  border-bottom-color: #FFFFFF;
+  border-bottom-width: 0;
+}
+
+#osncjrvket .gt_subtitle {
+  color: #333333;
+  font-size: 85%;
+  font-weight: initial;
+  padding-top: 3px;
+  padding-bottom: 5px;
+  padding-left: 5px;
+  padding-right: 5px;
+  border-top-color: #FFFFFF;
+  border-top-width: 0;
+}
+
+#osncjrvket .gt_heading {
+  background-color: #FFFFFF;
+  text-align: center;
+  border-bottom-color: #FFFFFF;
+  border-left-style: none;
+  border-left-width: 1px;
+  border-left-color: #D3D3D3;
+  border-right-style: none;
+  border-right-width: 1px;
+  border-right-color: #D3D3D3;
+}
+
+#osncjrvket .gt_bottom_border {
+  border-bottom-style: solid;
+  border-bottom-width: 2px;
+  border-bottom-color: #D3D3D3;
+}
+
+#osncjrvket .gt_col_headings {
+  border-top-style: solid;
+  border-top-width: 2px;
+  border-top-color: #D3D3D3;
+  border-bottom-style: solid;
+  border-bottom-width: 2px;
+  border-bottom-color: #D3D3D3;
+  border-left-style: none;
+  border-left-width: 1px;
+  border-left-color: #D3D3D3;
+  border-right-style: none;
+  border-right-width: 1px;
+  border-right-color: #D3D3D3;
+}
+
+#osncjrvket .gt_col_heading {
+  color: #333333;
+  background-color: #FFFFFF;
+  font-size: 100%;
+  font-weight: normal;
+  text-transform: inherit;
+  border-left-style: none;
+  border-left-width: 1px;
+  border-left-color: #D3D3D3;
+  border-right-style: none;
+  border-right-width: 1px;
+  border-right-color: #D3D3D3;
+  vertical-align: bottom;
+  padding-top: 5px;
+  padding-bottom: 6px;
+  padding-left: 5px;
+  padding-right: 5px;
+  overflow-x: hidden;
+}
+
+#osncjrvket .gt_column_spanner_outer {
+  color: #333333;
+  background-color: #FFFFFF;
+  font-size: 100%;
+  font-weight: normal;
+  text-transform: inherit;
+  padding-top: 0;
+  padding-bottom: 0;
+  padding-left: 4px;
+  padding-right: 4px;
+}
+
+#osncjrvket .gt_column_spanner_outer:first-child {
+  padding-left: 0;
+}
+
+#osncjrvket .gt_column_spanner_outer:last-child {
+  padding-right: 0;
+}
+
+#osncjrvket .gt_column_spanner {
+  border-bottom-style: solid;
+  border-bottom-width: 2px;
+  border-bottom-color: #D3D3D3;
+  vertical-align: bottom;
+  padding-top: 5px;
+  padding-bottom: 5px;
+  overflow-x: hidden;
+  display: inline-block;
+  width: 100%;
+}
+
+#osncjrvket .gt_spanner_row {
+  border-bottom-style: hidden;
+}
+
+#osncjrvket .gt_group_heading {
+  padding-top: 8px;
+  padding-bottom: 8px;
+  padding-left: 5px;
+  padding-right: 5px;
+  color: #333333;
+  background-color: #FFFFFF;
+  font-size: 100%;
+  font-weight: initial;
+  text-transform: inherit;
+  border-top-style: solid;
+  border-top-width: 2px;
+  border-top-color: #D3D3D3;
+  border-bottom-style: solid;
+  border-bottom-width: 2px;
+  border-bottom-color: #D3D3D3;
+  border-left-style: none;
+  border-left-width: 1px;
+  border-left-color: #D3D3D3;
+  border-right-style: none;
+  border-right-width: 1px;
+  border-right-color: #D3D3D3;
+  vertical-align: middle;
+  text-align: left;
+}
+
+#osncjrvket .gt_empty_group_heading {
+  padding: 0.5px;
+  color: #333333;
+  background-color: #FFFFFF;
+  font-size: 100%;
+  font-weight: initial;
+  border-top-style: solid;
+  border-top-width: 2px;
+  border-top-color: #D3D3D3;
+  border-bottom-style: solid;
+  border-bottom-width: 2px;
+  border-bottom-color: #D3D3D3;
+  vertical-align: middle;
+}
+
+#osncjrvket .gt_from_md > :first-child {
+  margin-top: 0;
+}
+
+#osncjrvket .gt_from_md > :last-child {
+  margin-bottom: 0;
+}
+
+#osncjrvket .gt_row {
+  padding-top: 8px;
+  padding-bottom: 8px;
+  padding-left: 5px;
+  padding-right: 5px;
+  margin: 10px;
+  border-top-style: solid;
+  border-top-width: 1px;
+  border-top-color: #D3D3D3;
+  border-left-style: none;
+  border-left-width: 1px;
+  border-left-color: #D3D3D3;
+  border-right-style: none;
+  border-right-width: 1px;
+  border-right-color: #D3D3D3;
+  vertical-align: middle;
+  overflow-x: hidden;
+}
+
+#osncjrvket .gt_stub {
+  color: #333333;
+  background-color: #FFFFFF;
+  font-size: 100%;
+  font-weight: initial;
+  text-transform: inherit;
+  border-right-style: solid;
+  border-right-width: 2px;
+  border-right-color: #D3D3D3;
+  padding-left: 5px;
+  padding-right: 5px;
+}
+
+#osncjrvket .gt_stub_row_group {
+  color: #333333;
+  background-color: #FFFFFF;
+  font-size: 100%;
+  font-weight: initial;
+  text-transform: inherit;
+  border-right-style: solid;
+  border-right-width: 2px;
+  border-right-color: #D3D3D3;
+  padding-left: 5px;
+  padding-right: 5px;
+  vertical-align: top;
+}
+
+#osncjrvket .gt_row_group_first td {
+  border-top-width: 2px;
+}
+
+#osncjrvket .gt_row_group_first th {
+  border-top-width: 2px;
+}
+
+#osncjrvket .gt_summary_row {
+  color: #333333;
+  background-color: #FFFFFF;
+  text-transform: inherit;
+  padding-top: 8px;
+  padding-bottom: 8px;
+  padding-left: 5px;
+  padding-right: 5px;
+}
+
+#osncjrvket .gt_first_summary_row {
+  border-top-style: solid;
+  border-top-color: #D3D3D3;
+}
+
+#osncjrvket .gt_first_summary_row.thick {
+  border-top-width: 2px;
+}
+
+#osncjrvket .gt_last_summary_row {
+  padding-top: 8px;
+  padding-bottom: 8px;
+  padding-left: 5px;
+  padding-right: 5px;
+  border-bottom-style: solid;
+  border-bottom-width: 2px;
+  border-bottom-color: #D3D3D3;
+}
+
+#osncjrvket .gt_grand_summary_row {
+  color: #333333;
+  background-color: #FFFFFF;
+  text-transform: inherit;
+  padding-top: 8px;
+  padding-bottom: 8px;
+  padding-left: 5px;
+  padding-right: 5px;
+}
+
+#osncjrvket .gt_first_grand_summary_row {
+  padding-top: 8px;
+  padding-bottom: 8px;
+  padding-left: 5px;
+  padding-right: 5px;
+  border-top-style: double;
+  border-top-width: 6px;
+  border-top-color: #D3D3D3;
+}
+
+#osncjrvket .gt_last_grand_summary_row_top {
+  padding-top: 8px;
+  padding-bottom: 8px;
+  padding-left: 5px;
+  padding-right: 5px;
+  border-bottom-style: double;
+  border-bottom-width: 6px;
+  border-bottom-color: #D3D3D3;
+}
+
+#osncjrvket .gt_striped {
+  background-color: rgba(128, 128, 128, 0.05);
+}
+
+#osncjrvket .gt_table_body {
+  border-top-style: solid;
+  border-top-width: 2px;
+  border-top-color: #D3D3D3;
+  border-bottom-style: solid;
+  border-bottom-width: 2px;
+  border-bottom-color: #D3D3D3;
+}
+
+#osncjrvket .gt_footnotes {
+  color: #333333;
+  background-color: #FFFFFF;
+  border-bottom-style: none;
+  border-bottom-width: 2px;
+  border-bottom-color: #D3D3D3;
+  border-left-style: none;
+  border-left-width: 2px;
+  border-left-color: #D3D3D3;
+  border-right-style: none;
+  border-right-width: 2px;
+  border-right-color: #D3D3D3;
+}
+
+#osncjrvket .gt_footnote {
+  margin: 0px;
+  font-size: 90%;
+  padding-top: 4px;
+  padding-bottom: 4px;
+  padding-left: 5px;
+  padding-right: 5px;
+}
+
+#osncjrvket .gt_sourcenotes {
+  color: #333333;
+  background-color: #FFFFFF;
+  border-bottom-style: none;
+  border-bottom-width: 2px;
+  border-bottom-color: #D3D3D3;
+  border-left-style: none;
+  border-left-width: 2px;
+  border-left-color: #D3D3D3;
+  border-right-style: none;
+  border-right-width: 2px;
+  border-right-color: #D3D3D3;
+}
+
+#osncjrvket .gt_sourcenote {
+  font-size: 90%;
+  padding-top: 4px;
+  padding-bottom: 4px;
+  padding-left: 5px;
+  padding-right: 5px;
+}
+
+#osncjrvket .gt_left {
+  text-align: left;
+}
+
+#osncjrvket .gt_center {
+  text-align: center;
+}
+
+#osncjrvket .gt_right {
+  text-align: right;
+  font-variant-numeric: tabular-nums;
+}
+
+#osncjrvket .gt_font_normal {
+  font-weight: normal;
+}
+
+#osncjrvket .gt_font_bold {
+  font-weight: bold;
+}
+
+#osncjrvket .gt_font_italic {
+  font-style: italic;
+}
+
+#osncjrvket .gt_super {
+  font-size: 65%;
+}
+
+#osncjrvket .gt_footnote_marks {
+  font-size: 75%;
+  vertical-align: 0.4em;
+  position: initial;
+}
+
+#osncjrvket .gt_asterisk {
+  font-size: 100%;
+  vertical-align: 0;
+}
+
+#osncjrvket .gt_indent_1 {
+  text-indent: 5px;
+}
+
+#osncjrvket .gt_indent_2 {
+  text-indent: 10px;
+}
+
+#osncjrvket .gt_indent_3 {
+  text-indent: 15px;
+}
+
+#osncjrvket .gt_indent_4 {
+  text-indent: 20px;
+}
+
+#osncjrvket .gt_indent_5 {
+  text-indent: 25px;
+}
+
+#osncjrvket .katex-display {
+  display: inline-flex !important;
+  margin-bottom: 0.75em !important;
+}
+
+#osncjrvket div.Reactable > div.rt-table > div.rt-thead > div.rt-tr.rt-tr-group-header > div.rt-th-group:after {
+  height: 0px !important;
+}
+</style>
+
+<table class="gt_table table table-sm table-striped small" data-quarto-bootstrap="false">
+<thead>
+<tr class="gt_col_headings header">
+<th id="Response" class="gt_col_heading gt_columns_bottom_border gt_center" data-quarto-table-cell-role="th" scope="col">Response</th>
+<th id="Distribution" class="gt_col_heading gt_columns_bottom_border gt_center" data-quarto-table-cell-role="th" scope="col">Distribution</th>
+<th id="Predictor" class="gt_col_heading gt_columns_bottom_border gt_center" data-quarto-table-cell-role="th" scope="col">Predictor</th>
+<th id="chi_square" class="gt_col_heading gt_columns_bottom_border gt_center" data-quarto-table-cell-role="th" scope="col">Chi-square</th>
+<th id="df" class="gt_col_heading gt_columns_bottom_border gt_center" data-quarto-table-cell-role="th" scope="col">df</th>
+<th id="p-value" class="gt_col_heading gt_columns_bottom_border gt_center" data-quarto-table-cell-role="th" scope="col">p-value</th>
+</tr>
+</thead>
+<tbody class="gt_table_body">
+<tr class="odd">
+<td class="gt_row gt_center" headers="Response" style="border-bottom-width: 1px; border-bottom-style: hidden; border-bottom-color: #000000">Total macrofauna</td>
+<td class="gt_row gt_center" headers="Distribution" style="border-bottom-width: 1px; border-bottom-style: hidden; border-bottom-color: #000000">Negative binomial</td>
+<td class="gt_row gt_center" headers="Predictor">soil_type</td>
+<td class="gt_row gt_center" headers="chi_square">0.52</td>
+<td class="gt_row gt_center" headers="df">1</td>
+<td class="gt_row gt_center" headers="p-value">0.46933<sup></sup></td>
+</tr>
+<tr class="even">
+<td class="gt_row gt_center" headers="Response" style="border-top-width: 1px; border-top-style: hidden; border-top-color: #000000; border-bottom-width: 1.5px; border-bottom-style: solid; border-bottom-color: grey50"></td>
+<td class="gt_row gt_center" headers="Distribution" style="border-top-width: 1px; border-top-style: hidden; border-top-color: #000000; border-bottom-width: 1.5px; border-bottom-style: solid; border-bottom-color: grey50"></td>
+<td class="gt_row gt_center" headers="Predictor" style="border-bottom-width: 1.5px; border-bottom-style: solid; border-bottom-color: grey50">layer</td>
+<td class="gt_row gt_center" headers="chi_square" style="border-bottom-width: 1.5px; border-bottom-style: solid; border-bottom-color: grey50">106.85</td>
+<td class="gt_row gt_center" headers="df" style="border-bottom-width: 1.5px; border-bottom-style: solid; border-bottom-color: grey50">2</td>
+<td class="gt_row gt_center" headers="p-value" style="border-bottom-width: 1.5px; border-bottom-style: solid; border-bottom-color: grey50">&lt;0.0001<sup>***</sup></td>
+</tr>
+<tr class="odd">
+<td class="gt_row gt_center" headers="Response" style="border-bottom-width: 1px; border-bottom-style: hidden; border-bottom-color: #000000">Ants (Formicidae)</td>
+<td class="gt_row gt_center" headers="Distribution" style="border-bottom-width: 1px; border-bottom-style: hidden; border-bottom-color: #000000">Negative binomial</td>
+<td class="gt_row gt_center" headers="Predictor">soil_type</td>
+<td class="gt_row gt_center" headers="chi_square">0.48</td>
+<td class="gt_row gt_center" headers="df">1</td>
+<td class="gt_row gt_center" headers="p-value">0.48633<sup></sup></td>
+</tr>
+<tr class="even">
+<td class="gt_row gt_center" headers="Response" style="border-top-width: 1px; border-top-style: hidden; border-top-color: #000000; border-bottom-width: 1.5px; border-bottom-style: solid; border-bottom-color: grey50"></td>
+<td class="gt_row gt_center" headers="Distribution" style="border-top-width: 1px; border-top-style: hidden; border-top-color: #000000; border-bottom-width: 1.5px; border-bottom-style: solid; border-bottom-color: grey50"></td>
+<td class="gt_row gt_center" headers="Predictor" style="border-bottom-width: 1.5px; border-bottom-style: solid; border-bottom-color: grey50">layer</td>
+<td class="gt_row gt_center" headers="chi_square" style="border-bottom-width: 1.5px; border-bottom-style: solid; border-bottom-color: grey50">28.00</td>
+<td class="gt_row gt_center" headers="df" style="border-bottom-width: 1.5px; border-bottom-style: solid; border-bottom-color: grey50">2</td>
+<td class="gt_row gt_center" headers="p-value" style="border-bottom-width: 1.5px; border-bottom-style: solid; border-bottom-color: grey50">&lt;0.0001<sup>***</sup></td>
+</tr>
+<tr class="odd">
+<td class="gt_row gt_center" headers="Response" style="border-bottom-width: 1px; border-bottom-style: hidden; border-bottom-color: #000000">Termites (Isoptera)</td>
+<td class="gt_row gt_center" headers="Distribution" style="border-bottom-width: 1px; border-bottom-style: hidden; border-bottom-color: #000000">Negative binomial</td>
+<td class="gt_row gt_center" headers="Predictor">soil_type</td>
+<td class="gt_row gt_center" headers="chi_square">0.89</td>
+<td class="gt_row gt_center" headers="df">1</td>
+<td class="gt_row gt_center" headers="p-value">0.34664<sup></sup></td>
+</tr>
+<tr class="even">
+<td class="gt_row gt_center" headers="Response" style="border-top-width: 1px; border-top-style: hidden; border-top-color: #000000; border-bottom-width: 1.5px; border-bottom-style: solid; border-bottom-color: grey50"></td>
+<td class="gt_row gt_center" headers="Distribution" style="border-top-width: 1px; border-top-style: hidden; border-top-color: #000000; border-bottom-width: 1.5px; border-bottom-style: solid; border-bottom-color: grey50"></td>
+<td class="gt_row gt_center" headers="Predictor" style="border-bottom-width: 1.5px; border-bottom-style: solid; border-bottom-color: grey50">layer</td>
+<td class="gt_row gt_center" headers="chi_square" style="border-bottom-width: 1.5px; border-bottom-style: solid; border-bottom-color: grey50">36.56</td>
+<td class="gt_row gt_center" headers="df" style="border-bottom-width: 1.5px; border-bottom-style: solid; border-bottom-color: grey50">2</td>
+<td class="gt_row gt_center" headers="p-value" style="border-bottom-width: 1.5px; border-bottom-style: solid; border-bottom-color: grey50">&lt;0.0001<sup>***</sup></td>
+</tr>
+<tr class="odd">
+<td class="gt_row gt_center" headers="Response" style="border-bottom-width: 1px; border-bottom-style: hidden; border-bottom-color: #000000">Earthworms (Lumbricina)</td>
+<td class="gt_row gt_center" headers="Distribution" style="border-bottom-width: 1px; border-bottom-style: hidden; border-bottom-color: #000000">Poisson</td>
+<td class="gt_row gt_center" headers="Predictor">soil_type</td>
+<td class="gt_row gt_center" headers="chi_square">0.35</td>
+<td class="gt_row gt_center" headers="df">1</td>
+<td class="gt_row gt_center" headers="p-value">0.55692<sup></sup></td>
+</tr>
+<tr class="even">
+<td class="gt_row gt_center" headers="Response" style="border-top-width: 1px; border-top-style: hidden; border-top-color: #000000; border-bottom-width: 1.5px; border-bottom-style: solid; border-bottom-color: grey50"></td>
+<td class="gt_row gt_center" headers="Distribution" style="border-top-width: 1px; border-top-style: hidden; border-top-color: #000000; border-bottom-width: 1.5px; border-bottom-style: solid; border-bottom-color: grey50"></td>
+<td class="gt_row gt_center" headers="Predictor" style="border-bottom-width: 1.5px; border-bottom-style: solid; border-bottom-color: grey50">layer</td>
+<td class="gt_row gt_center" headers="chi_square" style="border-bottom-width: 1.5px; border-bottom-style: solid; border-bottom-color: grey50">12.69</td>
+<td class="gt_row gt_center" headers="df" style="border-bottom-width: 1.5px; border-bottom-style: solid; border-bottom-color: grey50">2</td>
+<td class="gt_row gt_center" headers="p-value" style="border-bottom-width: 1.5px; border-bottom-style: solid; border-bottom-color: grey50">0.00176<sup>**</sup></td>
+</tr>
+</tbody><tfoot>
+<tr class="gt_sourcenotes odd">
+<td colspan="6" class="gt_sourcenote">Significance levels: * p &lt; 0.05; ** p &lt; 0.01; *** p &lt; 0.001</td>
+</tr>
+</tfoot>
+
+</table>
+
+</div>
+</div>
+</div>
+<p></p>
+</div>
+<figcaption class="quarto-float-caption-margin quarto-float-caption quarto-float-tbl margin-caption" id="tbl-models-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+Table&nbsp;1: Summary of retained GLMMs for global, ants (Formicidae), termite (Isoptera) and earthworm (Lumbricina oligochaetes) abundance. Results for Type II Wald <span class="math inline">\(\chi^2\)</span> tests. All models included soil type and soil layer as fixed effects and monolith ID as a random intercept.
+</figcaption>
+</figure>
+</div>
+<div id="tbl-pairwise" class="quarto-float quarto-figure quarto-figure-center anchored page-columns page-full" data-fig-env="table*">
+<figure class="quarto-float quarto-float-tbl figure page-columns page-full">
+<div aria-describedby="tbl-pairwise-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<p></p>
+<div class="cell">
+<div class="cell-output-display">
+<div id="nvyzesyyic" style="padding-left:0px;padding-right:0px;padding-top:10px;padding-bottom:10px;overflow-x:auto;overflow-y:auto;width:auto;height:auto;">
+<style>#nvyzesyyic table {
+  font-family: system-ui, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif, 'Apple Color Emoji', 'Segoe UI Emoji', 'Segoe UI Symbol', 'Noto Color Emoji';
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+#nvyzesyyic thead, #nvyzesyyic tbody, #nvyzesyyic tfoot, #nvyzesyyic tr, #nvyzesyyic td, #nvyzesyyic th {
+  border-style: none;
+}
+
+#nvyzesyyic p {
+  margin: 0;
+  padding: 0;
+}
+
+#nvyzesyyic .gt_table {
+  display: table;
+  border-collapse: collapse;
+  line-height: normal;
+  margin-left: auto;
+  margin-right: auto;
+  color: #333333;
+  font-size: 16px;
+  font-weight: normal;
+  font-style: normal;
+  background-color: #FFFFFF;
+  width: auto;
+  border-top-style: solid;
+  border-top-width: 2px;
+  border-top-color: #A8A8A8;
+  border-right-style: none;
+  border-right-width: 2px;
+  border-right-color: #D3D3D3;
+  border-bottom-style: solid;
+  border-bottom-width: 2px;
+  border-bottom-color: #A8A8A8;
+  border-left-style: none;
+  border-left-width: 2px;
+  border-left-color: #D3D3D3;
+}
+
+#nvyzesyyic .gt_caption {
+  padding-top: 4px;
+  padding-bottom: 4px;
+}
+
+#nvyzesyyic .gt_title {
+  color: #333333;
+  font-size: 125%;
+  font-weight: initial;
+  padding-top: 4px;
+  padding-bottom: 4px;
+  padding-left: 5px;
+  padding-right: 5px;
+  border-bottom-color: #FFFFFF;
+  border-bottom-width: 0;
+}
+
+#nvyzesyyic .gt_subtitle {
+  color: #333333;
+  font-size: 85%;
+  font-weight: initial;
+  padding-top: 3px;
+  padding-bottom: 5px;
+  padding-left: 5px;
+  padding-right: 5px;
+  border-top-color: #FFFFFF;
+  border-top-width: 0;
+}
+
+#nvyzesyyic .gt_heading {
+  background-color: #FFFFFF;
+  text-align: center;
+  border-bottom-color: #FFFFFF;
+  border-left-style: none;
+  border-left-width: 1px;
+  border-left-color: #D3D3D3;
+  border-right-style: none;
+  border-right-width: 1px;
+  border-right-color: #D3D3D3;
+}
+
+#nvyzesyyic .gt_bottom_border {
+  border-bottom-style: solid;
+  border-bottom-width: 2px;
+  border-bottom-color: #D3D3D3;
+}
+
+#nvyzesyyic .gt_col_headings {
+  border-top-style: solid;
+  border-top-width: 2px;
+  border-top-color: #D3D3D3;
+  border-bottom-style: solid;
+  border-bottom-width: 2px;
+  border-bottom-color: #D3D3D3;
+  border-left-style: none;
+  border-left-width: 1px;
+  border-left-color: #D3D3D3;
+  border-right-style: none;
+  border-right-width: 1px;
+  border-right-color: #D3D3D3;
+}
+
+#nvyzesyyic .gt_col_heading {
+  color: #333333;
+  background-color: #FFFFFF;
+  font-size: 100%;
+  font-weight: normal;
+  text-transform: inherit;
+  border-left-style: none;
+  border-left-width: 1px;
+  border-left-color: #D3D3D3;
+  border-right-style: none;
+  border-right-width: 1px;
+  border-right-color: #D3D3D3;
+  vertical-align: bottom;
+  padding-top: 5px;
+  padding-bottom: 6px;
+  padding-left: 5px;
+  padding-right: 5px;
+  overflow-x: hidden;
+}
+
+#nvyzesyyic .gt_column_spanner_outer {
+  color: #333333;
+  background-color: #FFFFFF;
+  font-size: 100%;
+  font-weight: normal;
+  text-transform: inherit;
+  padding-top: 0;
+  padding-bottom: 0;
+  padding-left: 4px;
+  padding-right: 4px;
+}
+
+#nvyzesyyic .gt_column_spanner_outer:first-child {
+  padding-left: 0;
+}
+
+#nvyzesyyic .gt_column_spanner_outer:last-child {
+  padding-right: 0;
+}
+
+#nvyzesyyic .gt_column_spanner {
+  border-bottom-style: solid;
+  border-bottom-width: 2px;
+  border-bottom-color: #D3D3D3;
+  vertical-align: bottom;
+  padding-top: 5px;
+  padding-bottom: 5px;
+  overflow-x: hidden;
+  display: inline-block;
+  width: 100%;
+}
+
+#nvyzesyyic .gt_spanner_row {
+  border-bottom-style: hidden;
+}
+
+#nvyzesyyic .gt_group_heading {
+  padding-top: 8px;
+  padding-bottom: 8px;
+  padding-left: 5px;
+  padding-right: 5px;
+  color: #333333;
+  background-color: #FFFFFF;
+  font-size: 100%;
+  font-weight: initial;
+  text-transform: inherit;
+  border-top-style: solid;
+  border-top-width: 2px;
+  border-top-color: #D3D3D3;
+  border-bottom-style: solid;
+  border-bottom-width: 2px;
+  border-bottom-color: #D3D3D3;
+  border-left-style: none;
+  border-left-width: 1px;
+  border-left-color: #D3D3D3;
+  border-right-style: none;
+  border-right-width: 1px;
+  border-right-color: #D3D3D3;
+  vertical-align: middle;
+  text-align: left;
+}
+
+#nvyzesyyic .gt_empty_group_heading {
+  padding: 0.5px;
+  color: #333333;
+  background-color: #FFFFFF;
+  font-size: 100%;
+  font-weight: initial;
+  border-top-style: solid;
+  border-top-width: 2px;
+  border-top-color: #D3D3D3;
+  border-bottom-style: solid;
+  border-bottom-width: 2px;
+  border-bottom-color: #D3D3D3;
+  vertical-align: middle;
+}
+
+#nvyzesyyic .gt_from_md > :first-child {
+  margin-top: 0;
+}
+
+#nvyzesyyic .gt_from_md > :last-child {
+  margin-bottom: 0;
+}
+
+#nvyzesyyic .gt_row {
+  padding-top: 8px;
+  padding-bottom: 8px;
+  padding-left: 5px;
+  padding-right: 5px;
+  margin: 10px;
+  border-top-style: solid;
+  border-top-width: 1px;
+  border-top-color: #D3D3D3;
+  border-left-style: none;
+  border-left-width: 1px;
+  border-left-color: #D3D3D3;
+  border-right-style: none;
+  border-right-width: 1px;
+  border-right-color: #D3D3D3;
+  vertical-align: middle;
+  overflow-x: hidden;
+}
+
+#nvyzesyyic .gt_stub {
+  color: #333333;
+  background-color: #FFFFFF;
+  font-size: 100%;
+  font-weight: initial;
+  text-transform: inherit;
+  border-right-style: solid;
+  border-right-width: 2px;
+  border-right-color: #D3D3D3;
+  padding-left: 5px;
+  padding-right: 5px;
+}
+
+#nvyzesyyic .gt_stub_row_group {
+  color: #333333;
+  background-color: #FFFFFF;
+  font-size: 100%;
+  font-weight: initial;
+  text-transform: inherit;
+  border-right-style: solid;
+  border-right-width: 2px;
+  border-right-color: #D3D3D3;
+  padding-left: 5px;
+  padding-right: 5px;
+  vertical-align: top;
+}
+
+#nvyzesyyic .gt_row_group_first td {
+  border-top-width: 2px;
+}
+
+#nvyzesyyic .gt_row_group_first th {
+  border-top-width: 2px;
+}
+
+#nvyzesyyic .gt_summary_row {
+  color: #333333;
+  background-color: #FFFFFF;
+  text-transform: inherit;
+  padding-top: 8px;
+  padding-bottom: 8px;
+  padding-left: 5px;
+  padding-right: 5px;
+}
+
+#nvyzesyyic .gt_first_summary_row {
+  border-top-style: solid;
+  border-top-color: #D3D3D3;
+}
+
+#nvyzesyyic .gt_first_summary_row.thick {
+  border-top-width: 2px;
+}
+
+#nvyzesyyic .gt_last_summary_row {
+  padding-top: 8px;
+  padding-bottom: 8px;
+  padding-left: 5px;
+  padding-right: 5px;
+  border-bottom-style: solid;
+  border-bottom-width: 2px;
+  border-bottom-color: #D3D3D3;
+}
+
+#nvyzesyyic .gt_grand_summary_row {
+  color: #333333;
+  background-color: #FFFFFF;
+  text-transform: inherit;
+  padding-top: 8px;
+  padding-bottom: 8px;
+  padding-left: 5px;
+  padding-right: 5px;
+}
+
+#nvyzesyyic .gt_first_grand_summary_row {
+  padding-top: 8px;
+  padding-bottom: 8px;
+  padding-left: 5px;
+  padding-right: 5px;
+  border-top-style: double;
+  border-top-width: 6px;
+  border-top-color: #D3D3D3;
+}
+
+#nvyzesyyic .gt_last_grand_summary_row_top {
+  padding-top: 8px;
+  padding-bottom: 8px;
+  padding-left: 5px;
+  padding-right: 5px;
+  border-bottom-style: double;
+  border-bottom-width: 6px;
+  border-bottom-color: #D3D3D3;
+}
+
+#nvyzesyyic .gt_striped {
+  background-color: rgba(128, 128, 128, 0.05);
+}
+
+#nvyzesyyic .gt_table_body {
+  border-top-style: solid;
+  border-top-width: 2px;
+  border-top-color: #D3D3D3;
+  border-bottom-style: solid;
+  border-bottom-width: 2px;
+  border-bottom-color: #D3D3D3;
+}
+
+#nvyzesyyic .gt_footnotes {
+  color: #333333;
+  background-color: #FFFFFF;
+  border-bottom-style: none;
+  border-bottom-width: 2px;
+  border-bottom-color: #D3D3D3;
+  border-left-style: none;
+  border-left-width: 2px;
+  border-left-color: #D3D3D3;
+  border-right-style: none;
+  border-right-width: 2px;
+  border-right-color: #D3D3D3;
+}
+
+#nvyzesyyic .gt_footnote {
+  margin: 0px;
+  font-size: 90%;
+  padding-top: 4px;
+  padding-bottom: 4px;
+  padding-left: 5px;
+  padding-right: 5px;
+}
+
+#nvyzesyyic .gt_sourcenotes {
+  color: #333333;
+  background-color: #FFFFFF;
+  border-bottom-style: none;
+  border-bottom-width: 2px;
+  border-bottom-color: #D3D3D3;
+  border-left-style: none;
+  border-left-width: 2px;
+  border-left-color: #D3D3D3;
+  border-right-style: none;
+  border-right-width: 2px;
+  border-right-color: #D3D3D3;
+}
+
+#nvyzesyyic .gt_sourcenote {
+  font-size: 90%;
+  padding-top: 4px;
+  padding-bottom: 4px;
+  padding-left: 5px;
+  padding-right: 5px;
+}
+
+#nvyzesyyic .gt_left {
+  text-align: left;
+}
+
+#nvyzesyyic .gt_center {
+  text-align: center;
+}
+
+#nvyzesyyic .gt_right {
+  text-align: right;
+  font-variant-numeric: tabular-nums;
+}
+
+#nvyzesyyic .gt_font_normal {
+  font-weight: normal;
+}
+
+#nvyzesyyic .gt_font_bold {
+  font-weight: bold;
+}
+
+#nvyzesyyic .gt_font_italic {
+  font-style: italic;
+}
+
+#nvyzesyyic .gt_super {
+  font-size: 65%;
+}
+
+#nvyzesyyic .gt_footnote_marks {
+  font-size: 75%;
+  vertical-align: 0.4em;
+  position: initial;
+}
+
+#nvyzesyyic .gt_asterisk {
+  font-size: 100%;
+  vertical-align: 0;
+}
+
+#nvyzesyyic .gt_indent_1 {
+  text-indent: 5px;
+}
+
+#nvyzesyyic .gt_indent_2 {
+  text-indent: 10px;
+}
+
+#nvyzesyyic .gt_indent_3 {
+  text-indent: 15px;
+}
+
+#nvyzesyyic .gt_indent_4 {
+  text-indent: 20px;
+}
+
+#nvyzesyyic .gt_indent_5 {
+  text-indent: 25px;
+}
+
+#nvyzesyyic .katex-display {
+  display: inline-flex !important;
+  margin-bottom: 0.75em !important;
+}
+
+#nvyzesyyic div.Reactable > div.rt-table > div.rt-thead > div.rt-tr.rt-tr-group-header > div.rt-th-group:after {
+  height: 0px !important;
+}
+</style>
+
+<table class="gt_table table table-sm table-striped small" data-quarto-bootstrap="false">
+<thead>
+<tr class="gt_col_headings header">
+<th id="Abundance" class="gt_col_heading gt_columns_bottom_border gt_center" data-quarto-table-cell-role="th" scope="col">Abundance</th>
+<th id="Comparison" class="gt_col_heading gt_columns_bottom_border gt_center" data-quarto-table-cell-role="th" scope="col">Comparison</th>
+<th id="Abundance-ratio" class="gt_col_heading gt_columns_bottom_border gt_center" data-quarto-table-cell-role="th" scope="col">Abundance ratio</th>
+<th id="z-ratio" class="gt_col_heading gt_columns_bottom_border gt_center" data-quarto-table-cell-role="th" scope="col">z-ratio</th>
+<th id="Adjusted-p-value" class="gt_col_heading gt_columns_bottom_border gt_center" data-quarto-table-cell-role="th" scope="col">Adjusted p-value</th>
+</tr>
+</thead>
+<tbody class="gt_table_body">
+<tr class="odd">
+<td class="gt_row gt_center" headers="Abundance">Total macrofauna</td>
+<td class="gt_row gt_center" headers="Comparison">L - 10</td>
+<td class="gt_row gt_center" headers="Abundance-ratio">0.13</td>
+<td class="gt_row gt_center" headers="z-ratio">-9.12</td>
+<td class="gt_row gt_center" headers="Adjusted-p-value">&lt;0.0001<sup>***</sup></td>
+</tr>
+<tr class="even">
+<td class="gt_row gt_center" headers="Abundance"></td>
+<td class="gt_row gt_center" headers="Comparison">L - 20</td>
+<td class="gt_row gt_center" headers="Abundance-ratio">0.83</td>
+<td class="gt_row gt_center" headers="z-ratio">-0.78</td>
+<td class="gt_row gt_center" headers="Adjusted-p-value">0.713689<sup></sup></td>
+</tr>
+<tr class="odd">
+<td class="gt_row gt_center" headers="Abundance"></td>
+<td class="gt_row gt_center" headers="Comparison">10 - 20</td>
+<td class="gt_row gt_center" headers="Abundance-ratio">6.18</td>
+<td class="gt_row gt_center" headers="z-ratio">8.34</td>
+<td class="gt_row gt_center" headers="Adjusted-p-value">&lt;0.0001<sup>***</sup></td>
+</tr>
+<tr class="even">
+<td class="gt_row gt_center" headers="Abundance">Ants (Formicidae)</td>
+<td class="gt_row gt_center" headers="Comparison">L - 10</td>
+<td class="gt_row gt_center" headers="Abundance-ratio">0.20</td>
+<td class="gt_row gt_center" headers="z-ratio">-4.96</td>
+<td class="gt_row gt_center" headers="Adjusted-p-value">&lt;0.0001<sup>***</sup></td>
+</tr>
+<tr class="odd">
+<td class="gt_row gt_center" headers="Abundance"></td>
+<td class="gt_row gt_center" headers="Comparison">L - 20</td>
+<td class="gt_row gt_center" headers="Abundance-ratio">0.65</td>
+<td class="gt_row gt_center" headers="z-ratio">-1.29</td>
+<td class="gt_row gt_center" headers="Adjusted-p-value">0.399482<sup></sup></td>
+</tr>
+<tr class="even">
+<td class="gt_row gt_center" headers="Abundance"></td>
+<td class="gt_row gt_center" headers="Comparison">10 - 20</td>
+<td class="gt_row gt_center" headers="Abundance-ratio">3.27</td>
+<td class="gt_row gt_center" headers="z-ratio">3.84</td>
+<td class="gt_row gt_center" headers="Adjusted-p-value">0.000363<sup>***</sup></td>
+</tr>
+<tr class="odd">
+<td class="gt_row gt_center" headers="Abundance">Termites (Isoptera)</td>
+<td class="gt_row gt_center" headers="Comparison">L - 10</td>
+<td class="gt_row gt_center" headers="Abundance-ratio">0.06</td>
+<td class="gt_row gt_center" headers="z-ratio">-4.06</td>
+<td class="gt_row gt_center" headers="Adjusted-p-value">0.000145<sup>***</sup></td>
+</tr>
+<tr class="even">
+<td class="gt_row gt_center" headers="Abundance"></td>
+<td class="gt_row gt_center" headers="Comparison">L - 20</td>
+<td class="gt_row gt_center" headers="Abundance-ratio">41.23</td>
+<td class="gt_row gt_center" headers="z-ratio">3.01</td>
+<td class="gt_row gt_center" headers="Adjusted-p-value">0.007262<sup>**</sup></td>
+</tr>
+<tr class="odd">
+<td class="gt_row gt_center" headers="Abundance"></td>
+<td class="gt_row gt_center" headers="Comparison">10 - 20</td>
+<td class="gt_row gt_center" headers="Abundance-ratio">745.48</td>
+<td class="gt_row gt_center" headers="z-ratio">5.42</td>
+<td class="gt_row gt_center" headers="Adjusted-p-value">&lt;0.0001<sup>***</sup></td>
+</tr>
+</tbody><tfoot>
+<tr class="gt_sourcenotes odd">
+<td colspan="5" class="gt_sourcenote">Significance levels: * p &lt; 0.05; ** p &lt; 0.01; *** p &lt; 0.001</td>
+</tr>
+</tfoot>
+
+</table>
+
+</div>
+</div>
+</div>
+<p></p>
+</div>
+<figcaption class="quarto-float-caption-margin quarto-float-caption quarto-float-tbl margin-caption" id="tbl-pairwise-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+Table&nbsp;2: Estimated marginal means and Tukey pairwise comparisons of abundance by layer for total macrofauna, ants (Formicidae) and termites (Isoptera) using emmeans. P-values were adjusted using the Tukey method within each taxon. Abundance ratios are exponentiated log-scale contrasts.
+</figcaption>
+</figure>
+</div>
+<p>Total macrofauna density varied mostly with soil layer (<a href="#fig-density" class="quarto-xref">Figure&nbsp;1</a>). Type II Wald <span class="math inline">\(\chi^2\)</span> tests revealed a highly significant effect of soil layer on total soil macrofauna abundance (<span class="math inline">\(\chi^2\)</span> = 106.85, df = 2, p &lt; 0.001). The effect of soil type was not significant (<span class="math inline">\(\chi^2\)</span> = 0.52, df = 1, p = 0.469). Estimated random-effect variance (monolith) was 0.437 (SD = 0.661), indicating variation in baseline macrofauna abundance among monoliths. Pairwise comparisons with Tukey adjustment (<a href="#tbl-pairwise" class="quarto-xref">Table&nbsp;2</a>) showed that macrofauna abundance was significantly higher in layer 10 than in layers L (7.42 times) and 20 (6.18 times), while no significant difference was found between layers L and 20 (p = 0.714).</p>
+<div id="fig-density" class="quarto-float quarto-figure quarto-figure-center anchored page-columns page-full" data-fig-env="figure">
+<figure class="quarto-float quarto-float-fig figure page-columns page-full">
+<div aria-describedby="fig-density-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<p></p>
+<div class="cell">
+<div class="cell-output-display">
+<div>
+<figure class="figure">
+<p><img src="index_files/figure-html/Total macrofauna density boxplot FIGURE-1.png" class="img-fluid figure-img" width="672"></p>
+</figure>
+</div>
+</div>
+</div>
+<p></p>
+</div>
+<figcaption class="quarto-float-caption-margin quarto-float-caption quarto-float-fig margin-caption" id="fig-density-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+Figure&nbsp;1: Total macrofauna density (ind. m⁻²) by soil layer (L = litter, 10 = 0-10 cm, 20 = 10-20 cm) and soil type. Boxes show the median and interquartile range and points are outliers. y-axis is on a pseudo-logarithmic scale. Each box represents 10 samples (2 plots x 5 monoliths). Letters represent results of pairwise comparison between layers with emmeans. Since no differences between soil types and no interactions were found (see model selection <a href="#sec-supp" class="quarto-xref">Section&nbsp;6</a> for details), presented groups reflect soil layers.
+</figcaption>
+</figure>
+</div>
+</section>
+<section id="formicidae" class="level3">
+<h3 class="anchored" data-anchor-id="formicidae">Formicidae</h3>
+<p>Ant abundance was significantly affected by soil layer (Type II Wald <span class="math inline">\(\chi^2\)</span> = 28.00, df = 2, p &lt; 0.001). The effect of soil type was not significant (<span class="math inline">\(\chi^2\)</span> = 0.48, df = 1, p = 0.486). The estimated random-effect variance for monolith was 0.655 (SD = 0.810). Quantile deviation was detected in the DHARMa residuals for the presented model. Specifically, upper quantile deviated significantly and thus relatively high-abundance observations may not be adequately captured by the model. Since the diagnostics did not indicate deviations regarding dispersion, zero-inflation, uniformity as well outliers, and the model has the best AIC support, it was retained, regardless (see <a href="#sec-supp" class="quarto-xref">Section&nbsp;6</a>). Pairwise comparisons with Tukey adjustment (<a href="#tbl-pairwise" class="quarto-xref">Table&nbsp;2</a>) showed that ant abundance was significantly higher in layer 10 than in layer L (5.05 times) and layer 20 (3.27 times), while no significant difference was found between layers L and 20 (p = 0.3995).</p>
+</section>
+<section id="isoptera" class="level3">
+<h3 class="anchored" data-anchor-id="isoptera">Isoptera</h3>
+<p>Type II Wald <span class="math inline">\(\chi^2\)</span> tests showed a highly significant effect of soil layer on termite abundance (<span class="math inline">\(\chi^2\)</span> = 36.56, df = 2, p &lt; 0.001).The effect of soil type was not significant (<span class="math inline">\(\chi^2\)</span> = 0.89, df = 1, p = 0.347). The estimated random-effect variance for monolith was effectively zero (<span class="math inline">\(8.22 \times 10^{-9}\)</span>; SD = 0.00009), indicating virtually no remaining variation in baseline termite abundance among monoliths after accounting for the fixed effects. Pairwise comparisons with Tukey adjustment (<a href="#tbl-pairwise" class="quarto-xref">Table&nbsp;2</a>) showed that termite abundance was significantly higher in layer 10 than in layer L (18.08 times) and layer 20 (745.48 times; estimated abundance for 20 nearing zero). Abundance was also significantly higher in layer L than in layer 20 (41.23 times; all <span class="math inline">\(p \leq 0.0073\)</span>).</p>
+</section>
+<section id="lumbricina-oligochaetes" class="level3">
+<h3 class="anchored" data-anchor-id="lumbricina-oligochaetes">Lumbricina Oligochaetes</h3>
+<p>A significant effect of soil layer on earthworm abundance was found (Type II Wald <span class="math inline">\(\chi^2\)</span> = 12.69, df = 2, p = 0.0018), whereas soil type had no significant effect (<span class="math inline">\(\chi^2\)</span> = 0.35, df = 1, p = 0.557). Pairwise comparisons showed significantly higher earthworm abundance in layer 10 compared to layer 20 (2.31 times higher). As no earthworms were recorded in layer L, no pairwise comparisons were made between the litter and layers 10 and 20. The Estimated random-effect variance for monoliths was 0.510 (SD = 0.714).</p>
+<p>For density boxplots for Formicidae, Isoptera and Lumbricina oligochaetes, see <a href="#sec-appendix">Appendix</a> <a href="#fig-density-taxa" class="quarto-xref">Figure&nbsp;4</a>.</p>
+</section>
+</section>
+<section id="community-composition" class="level2 page-columns page-full" data-number="3.2">
+<h2 data-number="3.2" class="anchored" data-anchor-id="community-composition"><span class="header-section-number">3.2</span> Community composition</h2>
+<p>Community composition varied visibly more among soil layers than between soil types (<a href="#fig-comp" class="quarto-xref">Figure&nbsp;2</a>). Lumbricina were absent from the litter in both soil types. The relative proportions of Isoptera and Formicidae appeared to differ between soil types: Isoptera were more abundant in Alt/DVD, whereas Formicidae represented a larger proportion in SLD. Two groups dominated the 0-10 cm layer in both soil types: Isoptera and Formicidae each made up for approximately half of the relative composition of both soil types. Earthworms (Lumbricina) represented a small part therein (~2% and ~5%). In the 10-20 cm layer, Isoptera were nearly absent (0 % in Alt/DVD and 1% in SLD) and Formicidae dominated, representing about 70% of individuals. Lumbricina represented around 9% and 11% of individuals in Alt/DVD and SLD, respectively, while all remaining taxa combined accounted for approximately 18%.</p>
+<p>An exploratory PCA macrofaunal abundances is provided in the <a href="#sec-appendix">Appendix</a> (<a href="#fig-pca" class="quarto-xref">Figure&nbsp;5</a>).</p>
+<div id="fig-comp" class="quarto-float quarto-figure quarto-figure-center anchored page-columns page-full" data-fig-env="figure">
+<figure class="quarto-float quarto-float-fig figure page-columns page-full">
+<div aria-describedby="fig-comp-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<p></p>
+<div class="cell">
+<div class="cell-output-display">
+<div>
+<figure class="figure">
+<p><img src="index_files/figure-html/Relative composition FIGURE-1.png" class="img-fluid figure-img" style="width:100.0%"></p>
+</figure>
+</div>
+</div>
+</div>
+<p></p>
+</div>
+<figcaption class="quarto-float-caption-margin quarto-float-caption quarto-float-fig margin-caption" id="fig-comp-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+Figure&nbsp;2: Relative abundance of Formicidae, Isoptera, Lumbricina and all other taxa combined (Others), by soil layer (L = litter, 10 = 0-10 cm, 20 = 10-20 cm) and soil type. Proportions are calculated from the total number of individuals found in all samples of each soil type and layer.
+</figcaption>
+</figure>
+</div>
+<p>PERMANOVA did not show a significant difference in macrofaunal community composition between soil types (F = 1.68, R² = 0.085, p = 0.139). The test for homogeneity of multivariate dispersion was also non-significant (F = 0.11, p = 0.742), indicating no detectable difference in within-group dispersion between soil types. Layers were aggregated per monolith to account for spatial dependence.</p>
+<p>PERMANOVA revealed a significant effect of soil layer on macrofauna community composition (Bray–Curtis dissimilarity: F = 5.46, R² = 0.163, p = 0.0001). Soil layer explained around 16.3% of variation in the community composition, indicating that macrofauna community composition differed significantly among layers. Permutation was restricted within monolith to account for spatial dependence of layers. Homogeneity of multivariate dispersion was assessed using a permutation test based on betadisper. No significant differences in dispersion were detected for soil layers (F = 0.75, p = 0.321). Pairwise PERMANOVA suggests significant differences in macrofauna community composition for all soil layers (<a href="#tbl-permanova" class="quarto-xref">Table&nbsp;3</a>). Significant differences were observed between L and 10 (F = 6.05, R² = 0.141, adjusted p = 0.0003), L and 20 (F = 4.55, R² = 0.110, adjusted p = 0.0003), and 10 and 20 (F = 5.76, R² = 0.132, adjusted p = 0.0021), using Bonferroni correction. Additional PCoA visualization is available in <a href="#sec-appendix">Appendix</a> <a href="#fig-pcoa" class="quarto-xref">Figure&nbsp;6</a>.</p>
+<div id="tbl-permanova" class="quarto-float quarto-figure quarto-figure-center anchored page-columns page-full">
+<figure class="quarto-float quarto-float-tbl figure page-columns page-full">
+<div aria-describedby="tbl-permanova-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<div class="cell">
+<div class="cell-output-display">
+<div id="jmqkxibjxx" style="padding-left:0px;padding-right:0px;padding-top:10px;padding-bottom:10px;overflow-x:auto;overflow-y:auto;width:auto;height:auto;">
+<style>#jmqkxibjxx table {
+  font-family: system-ui, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif, 'Apple Color Emoji', 'Segoe UI Emoji', 'Segoe UI Symbol', 'Noto Color Emoji';
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+#jmqkxibjxx thead, #jmqkxibjxx tbody, #jmqkxibjxx tfoot, #jmqkxibjxx tr, #jmqkxibjxx td, #jmqkxibjxx th {
+  border-style: none;
+}
+
+#jmqkxibjxx p {
+  margin: 0;
+  padding: 0;
+}
+
+#jmqkxibjxx .gt_table {
+  display: table;
+  border-collapse: collapse;
+  line-height: normal;
+  margin-left: auto;
+  margin-right: auto;
+  color: #333333;
+  font-size: 16px;
+  font-weight: normal;
+  font-style: normal;
+  background-color: #FFFFFF;
+  width: auto;
+  border-top-style: solid;
+  border-top-width: 2px;
+  border-top-color: #A8A8A8;
+  border-right-style: none;
+  border-right-width: 2px;
+  border-right-color: #D3D3D3;
+  border-bottom-style: solid;
+  border-bottom-width: 2px;
+  border-bottom-color: #A8A8A8;
+  border-left-style: none;
+  border-left-width: 2px;
+  border-left-color: #D3D3D3;
+}
+
+#jmqkxibjxx .gt_caption {
+  padding-top: 4px;
+  padding-bottom: 4px;
+}
+
+#jmqkxibjxx .gt_title {
+  color: #333333;
+  font-size: 125%;
+  font-weight: initial;
+  padding-top: 4px;
+  padding-bottom: 4px;
+  padding-left: 5px;
+  padding-right: 5px;
+  border-bottom-color: #FFFFFF;
+  border-bottom-width: 0;
+}
+
+#jmqkxibjxx .gt_subtitle {
+  color: #333333;
+  font-size: 85%;
+  font-weight: initial;
+  padding-top: 3px;
+  padding-bottom: 5px;
+  padding-left: 5px;
+  padding-right: 5px;
+  border-top-color: #FFFFFF;
+  border-top-width: 0;
+}
+
+#jmqkxibjxx .gt_heading {
+  background-color: #FFFFFF;
+  text-align: center;
+  border-bottom-color: #FFFFFF;
+  border-left-style: none;
+  border-left-width: 1px;
+  border-left-color: #D3D3D3;
+  border-right-style: none;
+  border-right-width: 1px;
+  border-right-color: #D3D3D3;
+}
+
+#jmqkxibjxx .gt_bottom_border {
+  border-bottom-style: solid;
+  border-bottom-width: 2px;
+  border-bottom-color: #D3D3D3;
+}
+
+#jmqkxibjxx .gt_col_headings {
+  border-top-style: solid;
+  border-top-width: 2px;
+  border-top-color: #D3D3D3;
+  border-bottom-style: solid;
+  border-bottom-width: 2px;
+  border-bottom-color: #D3D3D3;
+  border-left-style: none;
+  border-left-width: 1px;
+  border-left-color: #D3D3D3;
+  border-right-style: none;
+  border-right-width: 1px;
+  border-right-color: #D3D3D3;
+}
+
+#jmqkxibjxx .gt_col_heading {
+  color: #333333;
+  background-color: #FFFFFF;
+  font-size: 100%;
+  font-weight: normal;
+  text-transform: inherit;
+  border-left-style: none;
+  border-left-width: 1px;
+  border-left-color: #D3D3D3;
+  border-right-style: none;
+  border-right-width: 1px;
+  border-right-color: #D3D3D3;
+  vertical-align: bottom;
+  padding-top: 5px;
+  padding-bottom: 6px;
+  padding-left: 5px;
+  padding-right: 5px;
+  overflow-x: hidden;
+}
+
+#jmqkxibjxx .gt_column_spanner_outer {
+  color: #333333;
+  background-color: #FFFFFF;
+  font-size: 100%;
+  font-weight: normal;
+  text-transform: inherit;
+  padding-top: 0;
+  padding-bottom: 0;
+  padding-left: 4px;
+  padding-right: 4px;
+}
+
+#jmqkxibjxx .gt_column_spanner_outer:first-child {
+  padding-left: 0;
+}
+
+#jmqkxibjxx .gt_column_spanner_outer:last-child {
+  padding-right: 0;
+}
+
+#jmqkxibjxx .gt_column_spanner {
+  border-bottom-style: solid;
+  border-bottom-width: 2px;
+  border-bottom-color: #D3D3D3;
+  vertical-align: bottom;
+  padding-top: 5px;
+  padding-bottom: 5px;
+  overflow-x: hidden;
+  display: inline-block;
+  width: 100%;
+}
+
+#jmqkxibjxx .gt_spanner_row {
+  border-bottom-style: hidden;
+}
+
+#jmqkxibjxx .gt_group_heading {
+  padding-top: 8px;
+  padding-bottom: 8px;
+  padding-left: 5px;
+  padding-right: 5px;
+  color: #333333;
+  background-color: #FFFFFF;
+  font-size: 100%;
+  font-weight: initial;
+  text-transform: inherit;
+  border-top-style: solid;
+  border-top-width: 2px;
+  border-top-color: #D3D3D3;
+  border-bottom-style: solid;
+  border-bottom-width: 2px;
+  border-bottom-color: #D3D3D3;
+  border-left-style: none;
+  border-left-width: 1px;
+  border-left-color: #D3D3D3;
+  border-right-style: none;
+  border-right-width: 1px;
+  border-right-color: #D3D3D3;
+  vertical-align: middle;
+  text-align: left;
+}
+
+#jmqkxibjxx .gt_empty_group_heading {
+  padding: 0.5px;
+  color: #333333;
+  background-color: #FFFFFF;
+  font-size: 100%;
+  font-weight: initial;
+  border-top-style: solid;
+  border-top-width: 2px;
+  border-top-color: #D3D3D3;
+  border-bottom-style: solid;
+  border-bottom-width: 2px;
+  border-bottom-color: #D3D3D3;
+  vertical-align: middle;
+}
+
+#jmqkxibjxx .gt_from_md > :first-child {
+  margin-top: 0;
+}
+
+#jmqkxibjxx .gt_from_md > :last-child {
+  margin-bottom: 0;
+}
+
+#jmqkxibjxx .gt_row {
+  padding-top: 8px;
+  padding-bottom: 8px;
+  padding-left: 5px;
+  padding-right: 5px;
+  margin: 10px;
+  border-top-style: solid;
+  border-top-width: 1px;
+  border-top-color: #D3D3D3;
+  border-left-style: none;
+  border-left-width: 1px;
+  border-left-color: #D3D3D3;
+  border-right-style: none;
+  border-right-width: 1px;
+  border-right-color: #D3D3D3;
+  vertical-align: middle;
+  overflow-x: hidden;
+}
+
+#jmqkxibjxx .gt_stub {
+  color: #333333;
+  background-color: #FFFFFF;
+  font-size: 100%;
+  font-weight: initial;
+  text-transform: inherit;
+  border-right-style: solid;
+  border-right-width: 2px;
+  border-right-color: #D3D3D3;
+  padding-left: 5px;
+  padding-right: 5px;
+}
+
+#jmqkxibjxx .gt_stub_row_group {
+  color: #333333;
+  background-color: #FFFFFF;
+  font-size: 100%;
+  font-weight: initial;
+  text-transform: inherit;
+  border-right-style: solid;
+  border-right-width: 2px;
+  border-right-color: #D3D3D3;
+  padding-left: 5px;
+  padding-right: 5px;
+  vertical-align: top;
+}
+
+#jmqkxibjxx .gt_row_group_first td {
+  border-top-width: 2px;
+}
+
+#jmqkxibjxx .gt_row_group_first th {
+  border-top-width: 2px;
+}
+
+#jmqkxibjxx .gt_summary_row {
+  color: #333333;
+  background-color: #FFFFFF;
+  text-transform: inherit;
+  padding-top: 8px;
+  padding-bottom: 8px;
+  padding-left: 5px;
+  padding-right: 5px;
+}
+
+#jmqkxibjxx .gt_first_summary_row {
+  border-top-style: solid;
+  border-top-color: #D3D3D3;
+}
+
+#jmqkxibjxx .gt_first_summary_row.thick {
+  border-top-width: 2px;
+}
+
+#jmqkxibjxx .gt_last_summary_row {
+  padding-top: 8px;
+  padding-bottom: 8px;
+  padding-left: 5px;
+  padding-right: 5px;
+  border-bottom-style: solid;
+  border-bottom-width: 2px;
+  border-bottom-color: #D3D3D3;
+}
+
+#jmqkxibjxx .gt_grand_summary_row {
+  color: #333333;
+  background-color: #FFFFFF;
+  text-transform: inherit;
+  padding-top: 8px;
+  padding-bottom: 8px;
+  padding-left: 5px;
+  padding-right: 5px;
+}
+
+#jmqkxibjxx .gt_first_grand_summary_row {
+  padding-top: 8px;
+  padding-bottom: 8px;
+  padding-left: 5px;
+  padding-right: 5px;
+  border-top-style: double;
+  border-top-width: 6px;
+  border-top-color: #D3D3D3;
+}
+
+#jmqkxibjxx .gt_last_grand_summary_row_top {
+  padding-top: 8px;
+  padding-bottom: 8px;
+  padding-left: 5px;
+  padding-right: 5px;
+  border-bottom-style: double;
+  border-bottom-width: 6px;
+  border-bottom-color: #D3D3D3;
+}
+
+#jmqkxibjxx .gt_striped {
+  background-color: rgba(128, 128, 128, 0.05);
+}
+
+#jmqkxibjxx .gt_table_body {
+  border-top-style: solid;
+  border-top-width: 2px;
+  border-top-color: #D3D3D3;
+  border-bottom-style: solid;
+  border-bottom-width: 2px;
+  border-bottom-color: #D3D3D3;
+}
+
+#jmqkxibjxx .gt_footnotes {
+  color: #333333;
+  background-color: #FFFFFF;
+  border-bottom-style: none;
+  border-bottom-width: 2px;
+  border-bottom-color: #D3D3D3;
+  border-left-style: none;
+  border-left-width: 2px;
+  border-left-color: #D3D3D3;
+  border-right-style: none;
+  border-right-width: 2px;
+  border-right-color: #D3D3D3;
+}
+
+#jmqkxibjxx .gt_footnote {
+  margin: 0px;
+  font-size: 90%;
+  padding-top: 4px;
+  padding-bottom: 4px;
+  padding-left: 5px;
+  padding-right: 5px;
+}
+
+#jmqkxibjxx .gt_sourcenotes {
+  color: #333333;
+  background-color: #FFFFFF;
+  border-bottom-style: none;
+  border-bottom-width: 2px;
+  border-bottom-color: #D3D3D3;
+  border-left-style: none;
+  border-left-width: 2px;
+  border-left-color: #D3D3D3;
+  border-right-style: none;
+  border-right-width: 2px;
+  border-right-color: #D3D3D3;
+}
+
+#jmqkxibjxx .gt_sourcenote {
+  font-size: 90%;
+  padding-top: 4px;
+  padding-bottom: 4px;
+  padding-left: 5px;
+  padding-right: 5px;
+}
+
+#jmqkxibjxx .gt_left {
+  text-align: left;
+}
+
+#jmqkxibjxx .gt_center {
+  text-align: center;
+}
+
+#jmqkxibjxx .gt_right {
+  text-align: right;
+  font-variant-numeric: tabular-nums;
+}
+
+#jmqkxibjxx .gt_font_normal {
+  font-weight: normal;
+}
+
+#jmqkxibjxx .gt_font_bold {
+  font-weight: bold;
+}
+
+#jmqkxibjxx .gt_font_italic {
+  font-style: italic;
+}
+
+#jmqkxibjxx .gt_super {
+  font-size: 65%;
+}
+
+#jmqkxibjxx .gt_footnote_marks {
+  font-size: 75%;
+  vertical-align: 0.4em;
+  position: initial;
+}
+
+#jmqkxibjxx .gt_asterisk {
+  font-size: 100%;
+  vertical-align: 0;
+}
+
+#jmqkxibjxx .gt_indent_1 {
+  text-indent: 5px;
+}
+
+#jmqkxibjxx .gt_indent_2 {
+  text-indent: 10px;
+}
+
+#jmqkxibjxx .gt_indent_3 {
+  text-indent: 15px;
+}
+
+#jmqkxibjxx .gt_indent_4 {
+  text-indent: 20px;
+}
+
+#jmqkxibjxx .gt_indent_5 {
+  text-indent: 25px;
+}
+
+#jmqkxibjxx .katex-display {
+  display: inline-flex !important;
+  margin-bottom: 0.75em !important;
+}
+
+#jmqkxibjxx div.Reactable > div.rt-table > div.rt-thead > div.rt-tr.rt-tr-group-header > div.rt-th-group:after {
+  height: 0px !important;
+}
+</style>
+
+<table class="gt_table table table-sm table-striped small" data-quarto-bootstrap="false">
+<thead>
+<tr class="gt_col_headings header">
+<th id="Comparison" class="gt_col_heading gt_columns_bottom_border gt_center" data-quarto-table-cell-role="th" scope="col">Comparison</th>
+<th id="F-statistic" class="gt_col_heading gt_columns_bottom_border gt_center" data-quarto-table-cell-role="th" scope="col">F-statistic</th>
+<th id="R²" class="gt_col_heading gt_columns_bottom_border gt_center" data-quarto-table-cell-role="th" scope="col">R²</th>
+<th id="Adjusted-p-value" class="gt_col_heading gt_columns_bottom_border gt_center" data-quarto-table-cell-role="th" scope="col">Adjusted p-value</th>
+</tr>
+</thead>
+<tbody class="gt_table_body">
+<tr class="odd">
+<td class="gt_row gt_center" headers="Comparison">L - 10</td>
+<td class="gt_row gt_center" headers="F-statistic">6.05</td>
+<td class="gt_row gt_center" headers="R²">0.141</td>
+<td class="gt_row gt_center" headers="Adjusted-p-value">0.0003<sup>***</sup></td>
+</tr>
+<tr class="even">
+<td class="gt_row gt_center" headers="Comparison">L - 20</td>
+<td class="gt_row gt_center" headers="F-statistic">4.55</td>
+<td class="gt_row gt_center" headers="R²">0.110</td>
+<td class="gt_row gt_center" headers="Adjusted-p-value">0.0003<sup>***</sup></td>
+</tr>
+<tr class="odd">
+<td class="gt_row gt_center" headers="Comparison">10 - 20</td>
+<td class="gt_row gt_center" headers="F-statistic">5.76</td>
+<td class="gt_row gt_center" headers="R²">0.132</td>
+<td class="gt_row gt_center" headers="Adjusted-p-value">0.0021<sup>**</sup></td>
+</tr>
+</tbody><tfoot>
+<tr class="gt_sourcenotes odd">
+<td colspan="4" class="gt_sourcenote">Significance levels: * p &lt; 0.05; ** p &lt; 0.01; *** p &lt; 0.001</td>
+</tr>
+</tfoot>
+
+</table>
+
+</div>
+</div>
+</div>
+</div>
+<figcaption class="quarto-float-caption-margin quarto-float-caption quarto-float-tbl margin-caption" id="tbl-permanova-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+Table&nbsp;3: Pairwise PERMANOVA for community composition comparisons between layers. Permutation was limited within monoliths. P-values were adjusted using Bonferroni method.
+</figcaption>
+</figure>
+</div>
+</section>
+</section>
+<section id="discussion" class="level1" data-number="4">
+<h1 data-number="4"><span class="header-section-number">4</span> Discussion</h1>
+<section id="soil-types" class="level2" data-number="4.1">
+<h2 data-number="4.1" class="anchored" data-anchor-id="soil-types"><span class="header-section-number">4.1</span> Soil types</h2>
+<p>We originally anticipated that Alt/DVD soils would sustain a greater abundance of macrofauna because their porous structure promotes rapid surface water infiltration, thereby lowering hypoxia risk, while deeper rooting provides a wider array of microhabitats <span class="citation" data-cites="Freycon2003 Giller1996">(<a href="#ref-Freycon2003" role="doc-biblioref">Freycon et al., 2003</a>; <a href="#ref-Giller1996" role="doc-biblioref">Giller, 1996</a>)</span>. Two non-exclusive mechanisms may explain why no such pattern was observed. First, differences in overlying tree communities and litter quality may have counterbalanced soil physical constraints. Floristic composition differs markedly between Alt/DVD et SLD in French Guiana <span class="citation" data-cites="Sabatier1997 Allie2015">(<a href="#ref-Allie2015" role="doc-biblioref">Allié et al., 2015</a>; <a href="#ref-Sabatier1997" role="doc-biblioref">Sabatier et al., 1997</a>)</span>. Because litter traits and micronutrient availability strongly define soil macrofauna assemblages and abundances <span class="citation" data-cites="Loranger-Merciris2007 Ferrin2026">(<a href="#ref-Ferrin2026" role="doc-biblioref">Ferrín et al., 2026</a>; <a href="#ref-Loranger-Merciris2007" role="doc-biblioref">Loranger-Merciris et al., 2007</a>)</span>, higher litter palatability or nutrient content under SLD forest stands could have offset less favourable soil drainage conditions. Second, our coarse taxonomic resolution masks species-level turnover between drainage regimes. Strong edaphic filtering has been documented at finer resolutions in tropical soils. For example, in Amazonian pastures, macrofaunal species richness varied substantially across soil thickness classes (12 to 44 species) with low species overlap (15-29%) <span class="citation" data-cites="Rossi2006">(<a href="#ref-Rossi2006" role="doc-biblioref">Rossi et al., 2006</a>)</span>. Furthermore, DNA-based species-level analyses in French Guiana showed that earthworm beta diversity is driven by spatial gradients, vegetation composition, and soil properties <span class="citation" data-cites="Goulpeau2025">(<a href="#ref-Goulpeau2025" role="doc-biblioref">Goulpeau et al., 2025</a>)</span>. Because our dataset aggregated organisms into 27 broad taxonomic groups, contrasting species-level responses to waterlogging within each group may have compensated for one another, resulting in no net change in group-level abundance or community composition.</p>
+</section>
+<section id="vertical-distribution" class="level2" data-number="4.2">
+<h2 data-number="4.2" class="anchored" data-anchor-id="vertical-distribution"><span class="header-section-number">4.2</span> Vertical distribution</h2>
+<p>We expected abundance to be highest in the 0-10 cm layer, which was supported by our data. Abundance was about seven times higher than in the litter and six times higher than at 10-20 cm, which is explained by the higher presence of ants, termites and earthworms. This corroborates other tropical studies, which also found the highest abundance at 0-10 cm <span class="citation" data-cites="Castro2025">(<a href="#ref-Castro2025" role="doc-biblioref">Castro et al., 2025</a>)</span> and a decrease in biological activity with depth <span class="citation" data-cites="Ronchi2022">(<a href="#ref-Ronchi2022" role="doc-biblioref">Ronchi et al., 2022</a>)</span> linked to higher organic matter availability in the topsoil and increased environmental constraints, such as soil compaction, with depth.</p>
+<p>Earthworms were absent from the litter and were more abundant at 0-10 cm than at 10-20 cm, as shown by <span class="citation" data-cites="Fragoso1992">Fragoso &amp; Lavelle (<a href="#ref-Fragoso1992" role="doc-biblioref">1992</a>)</span>. Earthworms can be classified as epigeic, endogeic or anecic <span class="citation" data-cites="Bouche1977">(<a href="#ref-Bouche1977" role="doc-biblioref">Bouché, 1977</a>)</span> with differing traits affecting macroaggregation <span class="citation" data-cites="Lavelle1992">(<a href="#ref-Lavelle1992" role="doc-biblioref">Lavelle et al., 1992</a>)</span> and water infiltration <span class="citation" data-cites="Pham2023">(<a href="#ref-Pham2023" role="doc-biblioref">Pham et al., 2023</a>)</span>. Our study does not capture those effects due to the coarse taxonomic level. Identification to species level would also show how earthworm species share the soil. <span class="citation" data-cites="Goulpeau2025">Goulpeau et al. (<a href="#ref-Goulpeau2025" role="doc-biblioref">2025</a>)</span> suggests that interspecific competition limits the coexistence of earthworm species, so species may separate by depth, diet or soil conditions. Our coarse group Lumbricina cannot reveal this, because it merges species that may respond in opposite ways to drainage or depth. Diverging from the results of <span class="citation" data-cites="Castro2025">Castro et al. (<a href="#ref-Castro2025" role="doc-biblioref">2025</a>)</span>, ants were found to be most abundant in the 0-10 cm layer and not in the litter. Since Formicidae show high taxonomic and functional diversity <span class="citation" data-cites="Baccaro2013">(<a href="#ref-Baccaro2013" role="doc-biblioref">Baccaro et al., 2013</a>)</span>, merging them may hide different depth preferences. Given that ants are social insects their distribution is highly patchy with monoliths placed on nests containing hundreds of individuals. Counts per layer may therefore rather reflect nesting than foraging preferences. Termites are almost exclusively present at 0-10 cm, as in <span class="citation" data-cites="Castro2025">Castro et al. (<a href="#ref-Castro2025" role="doc-biblioref">2025</a>)</span>. Termite communities are known to be linked to clay content <span class="citation" data-cites="Azevedo2021">(<a href="#ref-Azevedo2021" role="doc-biblioref">Azevedo et al., 2021</a>)</span> and structured along moisture gradients according to feeding regimes <span class="citation" data-cites="Bourguignon2010">(<a href="#ref-Bourguignon2010" role="doc-biblioref">Bourguignon et al., 2010</a>)</span>. Generally, spatial patterns of soil animal communities correlate with their ecomorphic features <span class="citation" data-cites="Zhukova2022">(<a href="#ref-Zhukova2022" role="doc-biblioref">Zhukova &amp; Mytiai, 2022</a>)</span>, which is why grouping taxa by function and diet would be more informative than coarse classification. As in ants, nests may inflate termite counts and should be accounted for.</p>
+</section>
+<section id="limitations-and-perspectives" class="level2" data-number="4.3">
+<h2 data-number="4.3" class="anchored" data-anchor-id="limitations-and-perspectives"><span class="header-section-number">4.3</span> Limitations and Perspectives</h2>
+<p>This study is limited by the fact that it only considers two soil types which were investigated at a rather low sample size. Soil type is replicated at only two plots, so soil type effects cannot be fully separated from site effects. Combined with large variation among samples, this limits statistical power. Therefore, no global overall conclusions about the relationship between soil type and macrofauna can be drawn. Since diversity in French Guiana is considerable for earthworms (up to 1,700 estimated species), ants, and termites <span class="citation" data-cites="Bourguignon2010 Franco2019 Maggia2021 Goulpeau2025">(<a href="#ref-Bourguignon2010" role="doc-biblioref">Bourguignon et al., 2010</a>; <a href="#ref-Franco2019" role="doc-biblioref">Franco et al., 2019</a>; <a href="#ref-Goulpeau2025" role="doc-biblioref">Goulpeau et al., 2025</a>; <a href="#ref-Maggia2021" role="doc-biblioref">Maggia et al., 2021</a>)</span>, the responses of individual species or functional groups are masked at our taxonomic resolution. TSBF with hand sorting captures only part of the abundance, notably missing cocoons and juveniles <span class="citation" data-cites="Maggia2021">(<a href="#ref-Maggia2021" role="doc-biblioref">Maggia et al., 2021</a>)</span>, as well as underestimating small, fast or immobile animals. Moreover, seasonality and environmental variables are not taken into account by our study design. We focused on ants, termites and earthworms because all three classify are classified as bioengineers with a strong impact on their edaphic environment <span class="citation" data-cites="Bottinelli2015 Jouquet2006">(<a href="#ref-Bottinelli2015" role="doc-biblioref">Bottinelli et al., 2015</a>; <a href="#ref-Jouquet2006" role="doc-biblioref">Jouquet et al., 2006</a>)</span>, and they were the most abundant taxa in our study. Their galleries, nests and bioturbation increase macroporosity and therefore hydraulic conductivity <span class="citation" data-cites="Bottinelli2015 Cheik2019 Pham2023">(<a href="#ref-Bottinelli2015" role="doc-biblioref">Bottinelli et al., 2015</a>; <a href="#ref-Cheik2019" role="doc-biblioref">Cheik et al., 2019</a>; <a href="#ref-Pham2023" role="doc-biblioref">Pham et al., 2023</a>)</span>. Our data did not find a difference in the abundance of these groups between drainage types. Nevertheless, this should be taken with caution, since abundance does not equal biological activity and intra-taxal functional differentiation is masked in our study. In addition, litter quality affects soil functions, which impact ecological functioning and communities <span class="citation" data-cites="Collison2013 Ferrin2026">(<a href="#ref-Collison2013" role="doc-biblioref">Collison et al., 2013</a>; <a href="#ref-Ferrin2026" role="doc-biblioref">Ferrín et al., 2026</a>)</span>, were not taken into account.</p>
+<p>Future work should investigate other soil types and increase the number of replicates. In addition, moisture, litter quantity and quality, as well as vegetation cover at each monolith should be accounted for <span class="citation" data-cites="Collison2013 Ferrin2026">(<a href="#ref-Collison2013" role="doc-biblioref">Collison et al., 2013</a>; <a href="#ref-Ferrin2026" role="doc-biblioref">Ferrín et al., 2026</a>)</span>. Finer identification for further studies could implement DNA metabarcoding especially for important ecosystem engineer taxa such as termites, ants and earthworms <span class="citation" data-cites="Bouche1977 Capowiez2024">Maggia et al. (<a href="#ref-Maggia2021" role="doc-biblioref">2021</a>)</span>, to investigate whether there is a species-level differentiation in their response to drainage and depth.</p>
+</section>
+</section>
+<section id="conclusion" class="level1" data-number="5">
+<h1 data-number="5"><span class="header-section-number">5</span> Conclusion</h1>
+<p>At Paracou, no effect of soil drainage regime was detected on soil macrofauna, which was instead significantly structured by depth. Alt/DVD and SLD soils showed no difference in abundance or coarse-level taxonomic composition. Edaphic effects may be masked by coarse taxonomic resolution, small sample size, or differences in litter quality. By contrast, ants, termites, and earthworms account for the majority of all individuals and reach densities six to seven times higher in the 0-10 cm soil layer and seven times higher than in the litter or the 10-20 cm layer, likely reflecting topsoil organic resources and nesting strategies. Future studies should combine larger sample sizes with species-level identification as well as litter and quantity measurements.</p>
+</section>
+<section id="sec-supp" class="level1" data-number="6">
+<h1 data-number="6"><span class="header-section-number">6</span> Supplementary Material</h1>
+<p>Supplementary material, including detailed statistical analysis, scripts, data, QGIS layers, additional software attribution as well as the Quarto file used to produce this article, is available from <a href="https://github.com/jasonberger2002/FTH_2026_soil_macrofauna" class="uri">https://github.com/jasonberger2002/FTH_2026_soil_macrofauna</a>.</p>
+</section>
+<section id="references" class="level1 unnumbered">
+<h1 class="unnumbered">References</h1>
+<div id="refs" class="references csl-bib-body hanging-indent" data-entry-spacing="0" data-line-spacing="2" role="list">
+<div id="ref-Allie2015" class="csl-entry" role="listitem">
+Allié, E., Pélissier, R., Engel, J., Petronelli, P., Freycon, V., Deblauwe, V., Soucémarianadin, L., Weigel, J., &amp; Baraloto, C. (2015). <span>Pervasive Local-Scale Tree-Soil Habitat Association in a Tropical Forest Community</span>. <em>PLOS ONE</em>, <em>10</em>(11), e0141488. <a href="https://doi.org/10.1371/journal.pone.0141488">https://doi.org/10.1371/journal.pone.0141488</a>
+</div>
+<div id="ref-Anderson1994" class="csl-entry" role="listitem">
+Anderson, J., &amp; Ingram, J. (1994). Tropical <span>Soil Biology</span> and <span>Fertility</span>: <span>A Handbook</span> of <span>Methods</span>. <em>Soil Science</em>, <em>157</em>, 265. <a href="https://doi.org/10.2307/2261129">https://doi.org/10.2307/2261129</a>
+</div>
+<div id="ref-Azevedo2021" class="csl-entry" role="listitem">
+Azevedo, R. A. D., Santos, Q. C. L., Fluck, I. E., Rodrigues, D. J., Battirola, L. D., &amp; Dambros, C. D. S. (2021). Selective logging does not alter termite response to soil gradients in <span>Amazonia</span>. <em>Journal of Tropical Ecology</em>, <em>37</em>(1), 43–49. <a href="https://doi.org/10.1017/S0266467421000080">https://doi.org/10.1017/S0266467421000080</a>
+</div>
+<div id="ref-Baccaro2013" class="csl-entry" role="listitem">
+Baccaro, F. B., Rocha, I. F., Del Aguila, B. E. G., Schietti, J., Emilio, T., Pinto, J. L. P. D. V., Lima, A. P., &amp; Magnusson, W. E. (2013). Changes in <span>Ground</span>-dwelling <span>Ant Functional Diversity</span> are <span>Correlated</span> with <span>Water-Table Level</span> in an <span>Amazonian</span> <span><em>Terra Firme</em></span> <span>Forest</span>. <em>Biotropica</em>, <em>45</em>(6), 755–763. <a href="https://doi.org/10.1111/btp.12055">https://doi.org/10.1111/btp.12055</a>
+</div>
+<div id="ref-Bever2010" class="csl-entry" role="listitem">
+Bever, J. D., Dickie, I. A., Facelli, E., Facelli, J. M., Klironomos, J., Moora, M., Rillig, M. C., Stock, W. D., Tibbett, M., &amp; Zobel, M. (2010). Rooting theories of plant community ecology in microbial interactions. <em>Trends in Ecology &amp; Evolution</em>, <em>25</em>(8), 468–478. <a href="https://doi.org/10.1016/j.tree.2010.05.004">https://doi.org/10.1016/j.tree.2010.05.004</a>
+</div>
+<div id="ref-Bottinelli2015" class="csl-entry" role="listitem">
+Bottinelli, N., Jouquet, P., Capowiez, Y., Podwojewski, P., Grimaldi, M., &amp; Peng, X. (2015). Why is the influence of soil macrofauna on soil structure only considered by soil ecologists? <em>Soil and Tillage Research</em>, <em>146</em>, 118–124. <a href="https://doi.org/10.1016/j.still.2014.01.007">https://doi.org/10.1016/j.still.2014.01.007</a>
+</div>
+<div id="ref-Bouche1977" class="csl-entry" role="listitem">
+Bouché, M. B. (1977). Strategies lombriciennes. <em>Ecological Bulletins</em>, (25), 122–132. <a href="https://www.jstor.org/stable/20112572">https://www.jstor.org/stable/20112572</a>
+</div>
+<div id="ref-Boulet1979" class="csl-entry" role="listitem">
+Boulet, R., Brugière, J.-M., &amp; Humbel, F.-X. (1979). <span>Relations entre organisation des sols et dynamique de l’eau en Guyane française septentrionale : Conséquences agronomiques d’une évolution déterminée par un déséquilibre d’origine principalement tectonique</span>. <em>Science du Sol : Bulletin de l’AFES</em>, (1).
+</div>
+<div id="ref-Bourguignon2010" class="csl-entry" role="listitem">
+Bourguignon, T., Leponce, M., &amp; Roisin, Y. (2010). Beta-<span>Diversity</span> of <span>Termite Assemblages Among Primary French Guiana Rain Forests</span>. <em>Biotropica</em>, <em>43</em>(4), 473–479. <a href="https://doi.org/10.1111/j.1744-7429.2010.00729.x">https://doi.org/10.1111/j.1744-7429.2010.00729.x</a>
+</div>
+<div id="ref-Bourguignon2009a" class="csl-entry" role="listitem">
+Bourguignon, T., Šobotník, J., Hanus, R., &amp; Roisin, Y. (2009). Developmental pathways of <span><em>Glossotermes</em></span><span> <em>Oculatus</em></span> (<span>Isoptera</span>, <span>Serritermitidae</span>): At the cross-roads of worker caste evolution in termites. <em>Evolution &amp; Development</em>, <em>11</em>(6), 659–668. <a href="https://doi.org/10.1111/j.1525-142X.2009.00373.x">https://doi.org/10.1111/j.1525-142X.2009.00373.x</a>
+</div>
+<div id="ref-Brooks2017" class="csl-entry" role="listitem">
+<span class="nocase">Brooks, M. E., Kristensen, K., van Benthem, K. J., Magnusson, A., Berg, C. W., Nielsen, A., Skaug, H. J., Maechler, M., &amp; Bolker, B. M.</span> (2017). <span class="nocase">glmmTMB</span> balances speed and flexibility among packages for zero-inflated generalized linear mixed modeling. <em>The R Journal</em>, <em>9</em>(2), 378–400. <a href="https://doi.org/10.32614/RJ-2017-066">https://doi.org/10.32614/RJ-2017-066</a>
+</div>
+<div id="ref-Brooks2026" class="csl-entry" role="listitem">
+<span class="nocase">Brooks, M., Bolker, B., Kristensen, K., Maechler, M., Magnusson, A., Skaug, H., Nielsen, A., Berg, C., &amp; van Bentham, K.</span> (2026). <em><span class="nocase">glmmTMB</span>: <span>Generalized</span> linear mixed models using template model builder</em> [Manual].
+</div>
+<div id="ref-Capowiez2024" class="csl-entry" role="listitem">
+Capowiez, Y., Marchán, D., Decaëns, T., Hedde, M., &amp; Bottinelli, N. (2024). Let earthworms be functional - <span>Definition</span> of new functional groups based on their bioturbation behavior. <em>Soil Biology and Biochemistry</em>, <em>188</em>, 109209. <a href="https://doi.org/10.1016/j.soilbio.2023.109209">https://doi.org/10.1016/j.soilbio.2023.109209</a>
+</div>
+<div id="ref-Castro2025" class="csl-entry" role="listitem">
+Castro, D., Peña-Venegas, C. P., Rodríguez-León, C. H., Duran-Bautista, E. H., &amp; Sterling, A. (2025). Soil macroarthropod communities of <span>Amazon</span> degraded pastures restore differently during their natural regrowth. <em>Nature Conservation</em>, <em>58</em>, 195–225. <a href="https://doi.org/10.3897/natureconservation.58.136370">https://doi.org/10.3897/natureconservation.58.136370</a>
+</div>
+<div id="ref-Cheik2019" class="csl-entry" role="listitem">
+Cheik, S., Bottinelli, N., Minh, T. T., Doan, T. T., &amp; Jouquet, P. (2019). Quantification of <span>Three Dimensional Characteristics</span> of <span>Macrofauna Macropores</span> and <span>Their Effects</span> on <span>Soil Hydraulic Conductivity</span> in <span>Northern Vietnam</span>. <em>Frontiers in Environmental Science</em>, <em>7</em>, 31. <a href="https://doi.org/10.3389/fenvs.2019.00031">https://doi.org/10.3389/fenvs.2019.00031</a>
+</div>
+<div id="ref-Chen2023" class="csl-entry" role="listitem">
+Chen, Y., Huang, X., Lang, X., Tang, R., Zhang, R., Li, S., &amp; Su, J. (2023). Effects of plant diversity, soil microbial diversity, and network complexity on ecosystem multifunctionality in a tropical rainforest. <em>Frontiers in Plant Science</em>, <em>14</em>. <a href="https://doi.org/10.3389/fpls.2023.1238056">https://doi.org/10.3389/fpls.2023.1238056</a>
+</div>
+<div id="ref-Choubert1974" class="csl-entry" role="listitem">
+Choubert, B. (1974). <em><span>Le précambrien des Guyanes</span></em>. Éditions B.R.G.M.
+</div>
+<div id="ref-Collison2013" class="csl-entry" role="listitem">
+Collison, E. J., Riutta, T., &amp; Slade, E. M. (2013). Macrofauna assemblage composition and soil moisture interact to affect soil ecosystem functions. <em>Acta Oecologica</em>, <em>47</em>, 30–36. <a href="https://doi.org/10.1016/j.actao.2012.12.002">https://doi.org/10.1016/j.actao.2012.12.002</a>
+</div>
+<div id="ref-Decaens2016" class="csl-entry" role="listitem">
+Decaëns, T., Porco, D., James, S. W., Brown, G. G., Chassany, V., Dubs, F., Dupont, L., Lapied, E., Rougerie, R., Rossi, J.-P., &amp; Roy, V. (2016). <span>DNA</span> barcoding reveals diversity patterns of earthworm communities in remote tropical forests of <span>French Guiana</span>. <em>Soil Biology and Biochemistry</em>, <em>92</em>, 171–183. <a href="https://doi.org/10.1016/j.soilbio.2015.10.009">https://doi.org/10.1016/j.soilbio.2015.10.009</a>
+</div>
+<div id="ref-Derroire2026" class="csl-entry" role="listitem">
+Derroire, G., Hérault, B., Rossi, V., Blanc, L., Gourlet-Fleury, S., Schmitt, L., &amp; Guyane, C. (2026a). <em>Paracou <span>Biodiversity Plots</span></em>. CIRAD Dataverse. <a href="https://doi.org/10.18167/DVN1/NSCWF0">https://doi.org/10.18167/DVN1/NSCWF0</a>
+</div>
+<div id="ref-Derroire2026a" class="csl-entry" role="listitem">
+Derroire, G., Hérault, B., Rossi, V., Blanc, L., Gourlet-Fleury, S., Schmitt, L., &amp; Guyane, C. (2026b). <em>Paracou <span>Disturbance Experiment</span> - <span>Control Plots</span></em>. CIRAD Dataverse. <a href="https://doi.org/10.18167/DVN1/Q8V2YI">https://doi.org/10.18167/DVN1/Q8V2YI</a>
+</div>
+<div id="ref-Driessen2001" class="csl-entry" role="listitem">
+Driessen, P., Deckers, J., Spaargaren, O., &amp; Nachtergaele, F. (2001). <em>Lecture <span>Notes</span> on the <span>Major Soils</span> of the <span>World</span></em> (Vol. 94).
+</div>
+<div id="ref-Epron2006" class="csl-entry" role="listitem">
+Epron, D., Bosc, A., Bonal, D., &amp; Freycon, V. (2006). Spatial variation of soil respiration across a topographic gradient in a tropical rain forest in <span>French Guiana</span>. <em>Journal of Tropical Ecology</em>, <em>22</em>(5), 565–574. <a href="https://doi.org/10.1017/S0266467406003415">https://doi.org/10.1017/S0266467406003415</a>
+</div>
+<div id="ref-FAO1998" class="csl-entry" role="listitem">
+FAO, ISRIC, &amp; ISSS. (1998). <em>World reference base for soil resources</em>. https://www.fao.org/4/w8594e/w8594e00.htm.
+</div>
+<div id="ref-Ferrin2026" class="csl-entry" role="listitem">
+Ferrín, M., Peñuelas, J., Asensio, D., Bréchet, L., Fernàndez, P., Fuchslueger, L., Gargallo-Garriga, A., Lugli, L. F., Llusià, J., Márquez, L., Murienne, J., Ogaya, R., Orivel, J., Sardans, J., Vallicrosa, H., Janssens, I. A., &amp; Peguero, G. (2026). Beyond <span>N</span> and <span>P</span> fertilization: <span>Tropical</span> ground hexapod communities are tied to micronutrients. <em>Applied Soil Ecology</em>, <em>217</em>, 106604. <a href="https://doi.org/10.1016/j.apsoil.2025.106604">https://doi.org/10.1016/j.apsoil.2025.106604</a>
+</div>
+<div id="ref-Fox2019" class="csl-entry" role="listitem">
+Fox, J., &amp; Weisberg, S. (2019). <em>An <span>R</span> companion to applied regression</em> (3rd ed.). Sage.
+</div>
+<div id="ref-Fox2026" class="csl-entry" role="listitem">
+Fox, J., Weisberg, S., &amp; Price, B. (2026). <em>Car: <span>Companion</span> to applied regression</em> [Manual].
+</div>
+<div id="ref-Fragoso1992" class="csl-entry" role="listitem">
+Fragoso, C., &amp; Lavelle, P. (1992). Earthworm communities of tropical rain forests. <em>Soil Biology and Biochemistry</em>, <em>24</em>(12), 1397–1408. <a href="https://doi.org/10.1016/0038-0717(92)90124-G">https://doi.org/10.1016/0038-0717(92)90124-G</a>
+</div>
+<div id="ref-Franco2019" class="csl-entry" role="listitem">
+Franco, W., Ladino, N., Delabie, J. H. C., Dejean, A., Orivel, J., Fichaux, M., Groc, S., Leponce, M., &amp; Feitosa, R. M. (2019). First checklist of the ants (<span>Hymenoptera</span>: <span>Formicidae</span>) of <span>French Guiana</span>. <em>Zootaxa</em>, <em>4674</em>(5). <a href="https://doi.org/10.11646/zootaxa.4674.5.2">https://doi.org/10.11646/zootaxa.4674.5.2</a>
+</div>
+<div id="ref-Freycon2003" class="csl-entry" role="listitem">
+Freycon, V., Sabatier, D., Paget, D., &amp; Ferry, B. (2003). Influence du sol sur la végétation arborescente en forêt guyanaise : État des connaissances. <em>Revue Forestière Française</em>, 60–73. <a href="https://doi.org/10.4267/2042/5787">https://doi.org/10.4267/2042/5787</a>
+</div>
+<div id="ref-Giller1996" class="csl-entry" role="listitem">
+Giller, P. S. (1996). The diversity of soil communities, the poor man’s tropical rainforest. <em>Biodiversity and Conservation</em>, <em>5</em>(2), 135–168. <a href="https://doi.org/10.1007/BF00055827">https://doi.org/10.1007/BF00055827</a>
+</div>
+<div id="ref-Goulpeau2025" class="csl-entry" role="listitem">
+Goulpeau, A., Hedde, M., Ganault, P., Lapied, E., Maggia, M.-E., Marcon, E., &amp; Decaëns, T. (2025). Biotic interactions and environmental filtering both determine earthworm alpha and beta diversity in tropical rainforests. <em>Oecologia</em>, <em>207</em>(9), 151. <a href="https://doi.org/10.1007/s00442-025-05788-z">https://doi.org/10.1007/s00442-025-05788-z</a>
+</div>
+<div id="ref-Gourlet-Fleury2004" class="csl-entry" role="listitem">
+Gourlet-Fleury, S., Ferry, B., Molino, J. F., Petronelli, P., &amp; Schmitt, L. (2004). Experimental plots : Key features. In <em>Ecology and management of a neotropical rainforest : Lessons drawn from <span>Paracou</span>, a long-term experimental research site in <span>French Guiana</span> / <span>Gourlet-Fleury Sylvie</span> (ed.), <span>Guehl Jean-Marc</span> (ed.), <span>Laroussinie Olivier</span> (ed.)</em> (pp. 3–60). Elsevier.
+</div>
+<div id="ref-Hartig2026" class="csl-entry" role="listitem">
+Hartig, F. (2026). <em><span>DHARMa</span>: <span>Residual</span> diagnostics for hierarchical (multi-level / mixed) regression models</em> [Manual].
+</div>
+<div id="ref-Hu2022" class="csl-entry" role="listitem">
+Hu, X., Shu, Q., Guo, W., Shang, Z., &amp; Qi, L. (2022). Secondary <span>Succession Altered</span> the <span>Diversity</span> and <span>Co-Occurrence Networks</span> of the <span>Soil Bacterial Communities</span> in <span>Tropical Lowland Rainforests</span>. <em>Plants</em>, <em>11</em>(10), 1344. <a href="https://doi.org/10.3390/plants11101344">https://doi.org/10.3390/plants11101344</a>
+</div>
+<div id="ref-Jouquet2006" class="csl-entry" role="listitem">
+Jouquet, P., Dauber, J., Lagerlöf, J., Lavelle, P., &amp; Lepage, M. (2006). Soil invertebrates as ecosystem engineers: <span>Intended</span> and accidental effects on soil and feedback loops. <em>Applied Soil Ecology</em>, <em>32</em>(2), 153–164. <a href="https://doi.org/10.1016/j.apsoil.2005.07.004">https://doi.org/10.1016/j.apsoil.2005.07.004</a>
+</div>
+<div id="ref-Lassabatere2006" class="csl-entry" role="listitem">
+Lassabatère, L., Angulo-Jaramillo, R., Ugalde, J. M. S., Cuenca, R., Braud, I., &amp; Haverkamp, R. (2006). Beerkan estimation of soil transfer parameters through infiltration experiments-<span>BEST</span>. <em>Soil Science Society of America Journal</em>, <em>70</em>, 521. <a href="https://doi.org/10.2136/sssaj2005.0026">https://doi.org/10.2136/sssaj2005.0026</a>
+</div>
+<div id="ref-Lavelle2022" class="csl-entry" role="listitem">
+Lavelle, P., Mathieu, J., Spain, A., Brown, G., Fragoso, C., Lapied, E., De Aquino, A., Barois, I., Barrios, E., Barros, M. E., Bedano, J. C., Blanchart, E., Caulfield, M., Chagueza, Y., Dai, J., Decaëns, T., Dominguez, A., Dominguez, Y., Feijoo, A., … Zhang, C. (2022). Soil macroinvertebrate communities: <span>A</span> world-wide assessment. <em>Global Ecology and Biogeography</em>, <em>31</em>(7), 1261–1276. <a href="https://doi.org/10.1111/geb.13492">https://doi.org/10.1111/geb.13492</a>
+</div>
+<div id="ref-Lavelle1992" class="csl-entry" role="listitem">
+Lavelle, P., Blanchart, E., Martin, A., Spain, A. V., &amp; Martin, S. (1992). Impact of <span>Soil Fauna</span> on the <span>Properties</span> of <span>Soils</span> in the <span>Humid Tropics</span>. In R. Lal &amp; P. A. Sanchez (Eds.), <em>Myths and <span>Science</span> of <span>Soils</span> of the <span>Tropics</span></em> (1st ed., Vol. 29, pp. 157–185). Wiley. <a href="https://doi.org/10.2136/sssaspecpub29.c9">https://doi.org/10.2136/sssaspecpub29.c9</a>
+</div>
+<div id="ref-Lavelle1984" class="csl-entry" role="listitem">
+Lavelle, P., &amp; Kohlmann, B. (1984). Étude quantitative de la macrofaune du sol dans une forêt tropicale humide du <span>Mexique</span> (<span>Bonampak</span>, <span>Chiapas</span>). <em>Pedobiologia</em>, <em>27</em>(6), 377–393. <a href="https://doi.org/10.1016/S0031-4056(23)06956-1">https://doi.org/10.1016/S0031-4056(23)06956-1</a>
+</div>
+<div id="ref-Lenth2026" class="csl-entry" role="listitem">
+Lenth, R. V., &amp; Piaskowski, J. (2026). <em>Emmeans: <span>Estimated</span> marginal means, aka least-squares means</em> [Manual].
+</div>
+<div id="ref-Loranger-Merciris2007" class="csl-entry" role="listitem">
+Loranger-Merciris, G., Imbert, D., Bernhard-Reversat, F., Ponge, J.-F., &amp; Lavelle, P. (2007). Soil fauna abundance and diversity in a secondary semi-evergreen forest in <span>Guadeloupe</span> (<span>Lesser Antilles</span>): Influence of soil type and dominant tree species. <em>Biology and Fertility of Soils</em>, <em>44</em>(2), 269–276. <a href="https://doi.org/10.1007/s00374-007-0199-5">https://doi.org/10.1007/s00374-007-0199-5</a>
+</div>
+<div id="ref-Maggia2021" class="csl-entry" role="listitem">
+Maggia, M.-E., Decaëns, T., Lapied, E., Dupont, L., Roy, V., Schimann, H., Orivel, J., Murienne, J., Baraloto, C., Cottenie, K., &amp; Steinke, D. (2021). At each site its diversity: <span>DNA</span> barcoding reveals remarkable earthworm diversity in neotropical rainforests of <span>French Guiana</span>. <em>Applied Soil Ecology</em>, <em>164</em>, 103932. <a href="https://doi.org/10.1016/j.apsoil.2021.103932">https://doi.org/10.1016/j.apsoil.2021.103932</a>
+</div>
+<div id="ref-Myers2000" class="csl-entry" role="listitem">
+<span class="nocase">Myers, N., Mittermeier, R. A., Mittermeier, C. G., da Fonseca, G. A. B., &amp; Kent, J.</span> (2000). Biodiversity hotspots for conservation priorities. <em>Nature</em>, <em>403</em>(6772), 853–858. <a href="https://doi.org/10.1038/35002501">https://doi.org/10.1038/35002501</a>
+</div>
+<div id="ref-Oksanen2026" class="csl-entry" role="listitem">
+Oksanen, J., Simpson, G. L., Blanchet, F. G., Kindt, R., Legendre, P., Minchin, P. R., O’Hara, R. B., Solymos, P., Stevens, M. H. H., Szoecs, E., Wagner, H., Bedward, M., Bolker, B., Borcard, D., Carvalho, G., De Caceres, M., Durand, S., Evangelista, H. B. A., Hannigan, G., … Weedon, J. (2026). <em>Vegan: <span>Community</span> ecology package</em> [Manual].
+</div>
+<div id="ref-Pebesma2018" class="csl-entry" role="listitem">
+Pebesma, E. (2018). Simple features for <span>R</span>: <span>Standardized</span> support for spatial vector data. <em>The R Journal</em>, <em>10</em>(1), 439–446. <a href="https://doi.org/10.32614/RJ-2018-009">https://doi.org/10.32614/RJ-2018-009</a>
+</div>
+<div id="ref-Pebesma2023" class="csl-entry" role="listitem">
+Pebesma, E., &amp; Bivand, R. (2023). <em>Spatial data science: <span>With</span> applications in <span>R</span></em>. <span>Chapman and Hall/CRC</span>. <a href="https://doi.org/10.1201/9780429459016">https://doi.org/10.1201/9780429459016</a>
+</div>
+<div id="ref-Pham2023" class="csl-entry" role="listitem">
+Pham, Q. V., Nguyen, T. T., Lam, D. H., Capowiez, Y., Nguyen, A. D., Jouquet, P., Tran, T. M., &amp; Bottinelli, N. (2023). Using morpho-anatomical traits to predict the effect of earthworms on soil water infiltration. <em>Geoderma</em>, <em>429</em>, 116245. <a href="https://doi.org/10.1016/j.geoderma.2022.116245">https://doi.org/10.1016/j.geoderma.2022.116245</a>
+</div>
+<div id="ref-QGISDevelopmentTeam2024" class="csl-entry" role="listitem">
+QGIS Development Team. (2024). <em><span>QGIS</span> geographic information system</em>. QGIS Association.
+</div>
+<div id="ref-RCoreTeam2026" class="csl-entry" role="listitem">
+R Core Team. (2026). <em>R: A language and environment for statistical computing</em> [Manual]. R Foundation for Statistical Computing. <a href="https://doi.org/10.32614/R.manuals">https://doi.org/10.32614/R.manuals</a>
+</div>
+<div id="ref-Robinson2024" class="csl-entry" role="listitem">
+Robinson, S. J. B., Elias, D. M. O., Goodall, T., Nottingham, A. T., McNamara, N. P., Griffiths, R., Majalap, N., &amp; Ostle, N. J. (2024). Selective logging impacts on soil microbial communities and functioning in <span>Bornean</span> tropical forest. <em>Frontiers in Microbiology</em>, <em>15</em>. <a href="https://doi.org/10.3389/fmicb.2024.1447999">https://doi.org/10.3389/fmicb.2024.1447999</a>
+</div>
+<div id="ref-Roelens2007" class="csl-entry" role="listitem">
+Roelens, J.-B. (2007). <em>Cartographie pédologique de six parcelles exploitées. <span>Dispositif</span> expérimental de <span>Paracou</span>, <span>Guyane</span> française</em> (p. 25). CIRAD/UMR ECOFOG.
+</div>
+<div id="ref-Ronchi2022" class="csl-entry" role="listitem">
+Ronchi, D. L., Schorn, L. A., Universidade Regional de Blumenau, Santos, K. F. D., Universidade Regional de Blumenau, &amp; Vitorino, M. D. (2022). Soil macrofauna in areas with different successional vegetation stages after <span>Eucalyptus</span> grandis harvest in <span>Brazil</span>. <em>Semina: Ciências Agrárias</em>, <em>42</em>(3), 1111–1126. <a href="https://doi.org/10.5433/1679-0359.2022v43n3p1111">https://doi.org/10.5433/1679-0359.2022v43n3p1111</a>
+</div>
+<div id="ref-Rossi2006" class="csl-entry" role="listitem">
+Rossi, J.-P., Mathieu, J., Cooper, M., &amp; Grimaldi, M. (2006). Soil macrofaunal biodiversity in <span>Amazonian</span> pastures: <span>Matching</span> sampling with patterns. <em>Soil Biology and Biochemistry</em>, <em>38</em>(8), 2178–2187. <a href="https://doi.org/10.1016/j.soilbio.2006.01.020">https://doi.org/10.1016/j.soilbio.2006.01.020</a>
+</div>
+<div id="ref-Sabatier1997" class="csl-entry" role="listitem">
+Sabatier, D., Grimaldi, M., Prévost, M.-F., Guillaume, J., Godron, M., Dosso, M., &amp; Curmi, P. (1997). The influence of soil cover organization on the floristic and structural heterogeneity of a <span>Guianan</span> rain forest. <em>Plant Ecology</em>, <em>131</em>(1), 81–108. <a href="https://doi.org/10.1023/A:1009775025850">https://doi.org/10.1023/A:1009775025850</a>
+</div>
+<div id="ref-Simpson2026" class="csl-entry" role="listitem">
+Simpson, G. L. (2026). <em>Permute: <span>Functions</span> for generating restricted permutations of data</em> [Manual].
+</div>
+<div id="ref-Soucemarianadin2004" class="csl-entry" role="listitem">
+Soucémarianadin, L. (2004). <em>Recherche de critères du sol influançant la structure et la composition floristique d’une forêt tropicale humide (<span>Paracou</span>, <span>Guyane</span> française)</em> [Master’s thesis]. École nationale supérieure agronomique de Rennes.
+</div>
+<div id="ref-Tuma2020" class="csl-entry" role="listitem">
+Tuma, J., Eggleton, P., &amp; Fayle, T. M. (2020). Ant-termite interactions: An important but under-explored ecological linkage. <em>Biological Reviews</em>, <em>95</em>(3), 555–572. <a href="https://doi.org/10.1111/brv.12577">https://doi.org/10.1111/brv.12577</a>
+</div>
+<div id="ref-VanLangenhove2021" class="csl-entry" role="listitem">
+Van Langenhove, L., Verryckt, L. T., Stahl, C., Courtois, E. A., Urbina, I., Grau, O., Asensio, D., Peguero, G., Margalef, O., Freycon, V., Peñuelas, J., &amp; Janssens, I. A. (2021). Soil nutrient variation along a shallow catena in <span>Paracou</span>, <span>French Guiana</span>. <em>Soil Research</em>, <em>59</em>(2), 130–145. <a href="https://doi.org/10.1071/SR20023">https://doi.org/10.1071/SR20023</a>
+</div>
+<div id="ref-Velazco2023" class="csl-entry" role="listitem">
+Velazco, V., Sandler, R., Sanabria, M. C. V., Falco, L., Coviella, C., &amp; Saravia, L. (2023). Size spectra of the edaphic fauna of typical <span>Argiudol</span> soils of the <span>Rolling Pampa Region</span>, <span>Argentina</span>. <em>Biodiversity Data Journal</em>, <em>11</em>, e113074. <a href="https://doi.org/10.3897/BDJ.11.e113074">https://doi.org/10.3897/BDJ.11.e113074</a>
+</div>
+<div id="ref-Weigel2006" class="csl-entry" role="listitem">
+Weigel, J. (2006). <em>Cartographie pédologique de quatre parcelles témoin. <span>Dispositif</span> de <span>Paracou</span>, <span>Guyane</span> française</em> (p. 31). ENGREF/UMR ECOFOG.
+</div>
+<div id="ref-Wickham2023" class="csl-entry" role="listitem">
+Wickham, H. (2023). <em>Tidyverse: <span>Easily</span> install and load the tidyverse</em> [Manual].
+</div>
+<div id="ref-Wickham2019" class="csl-entry" role="listitem">
+Wickham, H., Averick, M., Bryan, J., Chang, W., McGowan, L. D., François, R., Grolemund, G., Hayes, A., Henry, L., Hester, J., Kuhn, M., Pedersen, T. L., Miller, E., Bache, S. M., Müller, K., Ooms, J., Robinson, D., Seidel, D. P., Spinu, V., … Yutani, H. (2019). Welcome to the <span class="nocase">tidyverse</span>. <em>Journal of Open Source Software</em>, <em>4</em>(43), 1686. <a href="https://doi.org/10.21105/joss.01686">https://doi.org/10.21105/joss.01686</a>
+</div>
+<div id="ref-Zhukova2022" class="csl-entry" role="listitem">
+Zhukova, Y. O., &amp; Mytiai, I. S. (2022). Spatial organization of the soil macrofauna community in a floodplain forest. <em>IOP Conference Series: Earth and Environmental Science</em>, <em>1049</em>(1), 012064. <a href="https://doi.org/10.1088/1755-1315/1049/1/012064">https://doi.org/10.1088/1755-1315/1049/1/012064</a>
+</div>
+</div>
+<!-- dissolve column structure, reset page and figure counters, create new counter with prefix A for Appendix section; adapted for pdf formatting only -->
+</section>
+<section id="sec-appendix" class="level1 unnumbered page-columns page-full">
+<h1 class="unnumbered">Appendix</h1>
+<section id="spatial-representation" class="level2 unnumbered page-columns page-full">
+<h2 class="unnumbered anchored" data-anchor-id="spatial-representation">Spatial Representation:</h2>
+<p>Monolith locations were reconstructed using R <span class="citation" data-cites="RCoreTeam2026">(<a href="#ref-RCoreTeam2026" role="doc-biblioref">R Core Team, 2026</a>)</span> and the <em>sf</em> package <span class="citation" data-cites="Pebesma2018 Pebesma2023">(<a href="#ref-Pebesma2018" role="doc-biblioref">Pebesma, 2018</a>; <a href="#ref-Pebesma2023" role="doc-biblioref">Pebesma &amp; Bivand, 2023</a>)</span>. Coordinates were obtained (script available in <a href="#sec-supp" class="quarto-xref">Section&nbsp;6</a>) based on distance and azimuth in relation to reference trees and their coordinates sourced from Paracou inventory data <span class="citation" data-cites="Derroire2026 Derroire2026a">(<a href="#ref-Derroire2026" role="doc-biblioref">Derroire et al., 2026a</a>, <a href="#ref-Derroire2026a" role="doc-biblioref">2026b</a>)</span>. QGIS <span class="citation" data-cites="QGISDevelopmentTeam2024">(<a href="#ref-QGISDevelopmentTeam2024" role="doc-biblioref">QGIS Development Team, 2024</a>)</span> was used to produce spatial representation shown in <a href="#fig-map" class="quarto-xref">Figure&nbsp;3</a>.</p>
+<div id="fig-map" class="quarto-float quarto-figure quarto-figure-center anchored page-columns page-full" data-fig-env="figure" data-fig-pos="H">
+<figure class="quarto-float quarto-float-fig figure page-columns page-full">
+<div aria-describedby="fig-map-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<p></p>
+<div class="cell">
+<div class="cell-output-display">
+<div>
+<figure class="figure">
+<p><img src="images/overview_paracou.png" class="img-fluid figure-img" style="width:100.0%"></p>
+</figure>
+</div>
+</div>
+</div>
+<p></p>
+</div>
+<figcaption class="quarto-float-caption-margin quarto-float-caption quarto-float-fig margin-caption" id="fig-map-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+Figure&nbsp;3: Overview map of Paracou with the sampling locations. Location of right panels shown by grey squares. White lines on the right panels represent altitude isolines. Upper left corner panel shows location of Paracou in French Guiana.
+</figcaption>
+</figure>
+</div>
+<div id="fig-density-taxa" class="quarto-float quarto-figure quarto-figure-center anchored page-columns page-full" data-fig-env="figure" data-fig-pos="H">
+<figure class="quarto-float quarto-float-fig figure page-columns page-full">
+<div aria-describedby="fig-density-taxa-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<p></p>
+<div class="cell">
+<div class="cell-output-display">
+<div>
+<figure class="figure">
+<p><img src="index_files/figure-html/Density by taxon boxplot FIGURE-1.png" class="img-fluid figure-img" style="width:80.0%"></p>
+</figure>
+</div>
+</div>
+</div>
+<p></p>
+</div>
+<figcaption class="quarto-float-caption-margin quarto-float-caption quarto-float-fig margin-caption" id="fig-density-taxa-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+Figure&nbsp;4: Density (ind. m⁻²) for ants (Formicidae), termites (Isoptera) and earthworms (Lumbricina) by soil layer (L = litter, 10 = 0-10 cm, 20 = 10-20 cm) and soil type. Boxes show the median and interquartile range and points are outliers. y-axis is on a pseudo-logarithmic scale. Each box represents 10 samples (2 plots x 5 monoliths).
+</figcaption>
+</figure>
+</div>
+</section>
+<section id="additional-exploratory-analysis" class="level2 unnumbered page-columns page-full">
+<h2 class="unnumbered anchored" data-anchor-id="additional-exploratory-analysis">Additional exploratory analysis:</h2>
+<p>We ran a principal component analysis (PCA) on the abundances of all taxa to see whether samples from the two soil types differed in composition (<a href="#fig-pca" class="quarto-xref">Figure&nbsp;5</a>). The first two axes explained 33.2% and 18.6 % of the variance, so 51.8% together. PC1 opposed samples rich in Isoptera (right side) to samples dominated by Formicidae (left side). PC2 was mostly related to Lumbricina, which pointed toward the top of the plot. Formicidae and Isoptera were well represented on these two axes (high cos², which measures how well a taxon is represented by the axes), while Lumbricina were less well represented (lower cos²).</p>
+<p>Alt/DVD and SLD samples were not separated on these two axes, even though they captured 51.8% of variation. The two ellipses overlapped almost completely, and samples of both soil types were found across the whole plot. We did not see a clear structure by soil layer either. Samples from the litter, the 0-10 cm layer and the 10-20 cm layer were mixed along both axes. The 10-20 cm samples were almost all in the left half of the plot which fit with the absence of isoptera at this depth, and the highest PC2 values were mostly from this layer, where earthworms were found. Overall, no clear trend could be taken out of it and they overlapped with many litter and 0-10 cm samples.</p>
+<div id="fig-pca" class="quarto-float quarto-figure quarto-figure-center anchored page-columns page-full" data-fig-env="figure*">
+<figure class="quarto-float quarto-float-fig figure page-columns page-full">
+<div aria-describedby="fig-pca-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<p></p>
+<div class="cell">
+<div class="cell-output-display">
+<div>
+<figure class="figure">
+<p><img src="index_files/figure-html/PCA FIGURE-1.png" class="img-fluid figure-img" style="width:80.0%"></p>
+</figure>
+</div>
+</div>
+</div>
+<p></p>
+</div>
+<figcaption class="quarto-float-caption-margin quarto-float-caption quarto-float-fig margin-caption" id="fig-pca-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+Figure&nbsp;5: PCA ordination based on Hellinger-transformed community matrix of macrofauna composition (59 samples). Colours show soil type and shapes show soil layer (L = litter, 10 = 0-10 cm, 20 = 10-20 cm). Dashed lines are 95% confidence ellipses for each soil type. Arrows show the taxa best represented on the first two axes. Their colour indicates the squared cosine (cos²) (values close to 1 mean a good representation of the taxon by these two axes). Only taxa with cos² &gt; 0.1 are presented.
+</figcaption>
+</figure>
+</div>
+<div style="page-break-after: always;"></div>
+</section>
+<section id="additional-pcoa-visualization" class="level2 unnumbered page-columns page-full">
+<h2 class="unnumbered anchored" data-anchor-id="additional-pcoa-visualization">Additional PCoA visualization:</h2>
+<p>In the Principal Coordinates Analysis (PCoA) based on Bray Curtis dissimilarities (<a href="#fig-pcoa" class="quarto-xref">Figure&nbsp;6</a>), the first three axes explained 35.2% of the corrected total variance (15.8% for PCoA1, 10.3% for PCoA2 and 9.1% for PCoA3). Convex hulls overlapped substantially in the PCoA1 and PCoA2 projection (left facet) and were better distinguished in the PCoA1 and PCoA3 projection (right facet). A part of samples from the 10 cm layer extends toward positive PCoA1 values and shows less overlap. Vector fitting onto the PCoA ordination identified four taxa significantly correlated with the ordination space (P_adj &lt; 0.05, Benjamini–Hochberg corrected): Isoptera, Opiliones, Chilopoda, and Lumbricina oligochaetes. All four vectors pointed toward positive PCoA1 scores, indicating that these taxa are associated with the separation of these 10 cm layer samples along the first ordination axis.</p>
+<div id="fig-pcoa" class="quarto-float quarto-figure quarto-figure-center anchored page-columns page-full" data-fig-env="figure*">
+<figure class="quarto-float quarto-float-fig figure page-columns page-full">
+<div aria-describedby="fig-pcoa-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<p></p>
+<div class="cell">
+<div class="cell-output-display">
+<div>
+<figure class="figure">
+<p><img src="index_files/figure-html/PCoA FIGURE-1.png" class="img-fluid figure-img" style="width:100.0%"></p>
+</figure>
+</div>
+</div>
+</div>
+<p></p>
+</div>
+<figcaption class="quarto-float-caption-margin quarto-float-caption quarto-float-fig margin-caption" id="fig-pcoa-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+Figure&nbsp;6: First three components of the Bray-Curtis matrix PCoA representing 35.2% of the variation in macrofaunal community composition. Convex hulls indicate soil layers. Taxa significantly associated (after BH correction) with the first three ordination axes are presented (arrows).
+</figcaption>
+</figure>
+</div>
+
+
+</section>
+</section>
+
+</main> <!-- /main -->
+<script id="quarto-html-after-body" type="application/javascript">
+  window.document.addEventListener("DOMContentLoaded", function (event) {
+    const icon = "";
+    const anchorJS = new window.AnchorJS();
+    anchorJS.options = {
+      placement: 'right',
+      icon: icon
+    };
+    anchorJS.add('.anchored');
+    const isCodeAnnotation = (el) => {
+      for (const clz of el.classList) {
+        if (clz.startsWith('code-annotation-')) {                     
+          return true;
+        }
+      }
+      return false;
+    }
+    const onCopySuccess = function(e) {
+      // button target
+      const button = e.trigger;
+      // don't keep focus
+      button.blur();
+      // flash "checked"
+      button.classList.add('code-copy-button-checked');
+      var currentTitle = button.getAttribute("title");
+      button.setAttribute("title", "Copied!");
+      let tooltip;
+      if (window.bootstrap) {
+        button.setAttribute("data-bs-toggle", "tooltip");
+        button.setAttribute("data-bs-placement", "left");
+        button.setAttribute("data-bs-title", "Copied!");
+        tooltip = new bootstrap.Tooltip(button, 
+          { trigger: "manual", 
+            customClass: "code-copy-button-tooltip",
+            offset: [0, -8]});
+        tooltip.show();    
+      }
+      setTimeout(function() {
+        if (tooltip) {
+          tooltip.hide();
+          button.removeAttribute("data-bs-title");
+          button.removeAttribute("data-bs-toggle");
+          button.removeAttribute("data-bs-placement");
+        }
+        button.setAttribute("title", currentTitle);
+        button.classList.remove('code-copy-button-checked');
+      }, 1000);
+      // clear code selection
+      e.clearSelection();
+    }
+    const getTextToCopy = function(trigger) {
+      const outerScaffold = trigger.parentElement.cloneNode(true);
+      const codeEl = outerScaffold.querySelector('code');
+      for (const childEl of codeEl.children) {
+        if (isCodeAnnotation(childEl)) {
+          childEl.remove();
+        }
+      }
+      return codeEl.innerText;
+    }
+    const clipboard = new window.ClipboardJS('.code-copy-button:not([data-in-quarto-modal])', {
+      text: getTextToCopy
+    });
+    clipboard.on('success', onCopySuccess);
+    if (window.document.getElementById('quarto-embedded-source-code-modal')) {
+      const clipboardModal = new window.ClipboardJS('.code-copy-button[data-in-quarto-modal]', {
+        text: getTextToCopy,
+        container: window.document.getElementById('quarto-embedded-source-code-modal')
+      });
+      clipboardModal.on('success', onCopySuccess);
+    }
+      var localhostRegex = new RegExp(/^(?:http|https):\/\/localhost\:?[0-9]*\//);
+      var mailtoRegex = new RegExp(/^mailto:/);
+        var filterRegex = new RegExp("https:\/\/jasonberger2002\.github\.io\/FTH_2026_soil_macrofauna\/");
+      var isInternal = (href) => {
+          return filterRegex.test(href) || localhostRegex.test(href) || mailtoRegex.test(href);
+      }
+      // Inspect non-navigation links and adorn them if external
+      window.quartoDecorateExternalLinks = function (root) {
+     var links = (root || window.document).querySelectorAll('a[href]:not(.nav-link):not(.navbar-brand):not(.toc-action):not(.sidebar-link):not(.sidebar-item-toggle):not(.pagination-link):not(.no-external):not([aria-hidden]):not(.dropdown-item):not(.quarto-navigation-tool):not(.about-link)');
+      for (var i=0; i<links.length; i++) {
+        const link = links[i];
+        if (!isInternal(link.href)) {
+          // undo the damage that might have been done by quarto-nav.js in the case of
+          // links that we want to consider external
+          if (link.dataset.originalHref !== undefined) {
+            link.href = link.dataset.originalHref;
+          }
+          if (!link.classList.contains('no-external-icon')) {
+          }
+        }
+      }
+      };
+      window.quartoDecorateExternalLinks(window.document);
+    // Esc closes the popup (WCAG 1.4.13) and focus leaving both trigger and
+    // popup closes it (WCAG 2.4.11); tippy handles neither for interactive popups.
+    const hideOnEscAndFocusOut = {
+      name: 'hideOnEscAndFocusOut',
+      defaultValue: true,
+      fn(instance) {
+        const dismiss = () => {
+          // A show scheduled by the trigger delay would otherwise reopen it
+          instance.clearDelayTimeouts();
+          instance.hide();
+        };
+        const onKeyDown = (event) => {
+          if (event.key !== 'Escape') {
+            return;
+          }
+          // Keep Esc from also reaching page handlers (e.g. reveal.js overview),
+          // except an open reveal.js slide menu, which Esc should close too.
+          // The menu handles keys only when its keyboard option is on.
+          const menuHandlesEsc = window.Reveal?.getPlugin?.('menu')?.isOpen() &&
+            window.Reveal.getConfig().menu?.keyboard !== false;
+          if (!menuHandlesEsc) {
+            event.stopPropagation();
+          }
+          if (instance.popper.contains(window.document.activeElement)) {
+            // Disabled while refocusing so the focus trigger does not reopen it
+            instance.disable();
+            instance.reference.focus();
+            instance.enable();
+          }
+          dismiss();
+        };
+        const onFocusOut = (event) => {
+          const target = event.relatedTarget;
+          if (target && !instance.reference.contains(target) &&
+              !instance.popper.contains(target)) {
+            dismiss();
+          }
+        };
+        // On the trigger too: a click trigger (code-annotations: select) has no
+        // blur handling. Attached for the instance's lifetime so leaving the
+        // trigger also cancels a show still pending on the trigger delay.
+        instance.reference.addEventListener('focusout', onFocusOut);
+        return {
+          onShow() {
+            window.document.addEventListener('keydown', onKeyDown, true);
+            instance.popper.addEventListener('focusout', onFocusOut);
+          },
+          onHide() {
+            window.document.removeEventListener('keydown', onKeyDown, true);
+            instance.popper.removeEventListener('focusout', onFocusOut);
+          },
+          onDestroy() {
+            instance.reference.removeEventListener('focusout', onFocusOut);
+          },
+        };
+      },
+    };
+    function tippyHover(el, contentFn, onTriggerFn, onUntriggerFn) {
+      const config = {
+        allowHTML: true,
+        maxWidth: 500,
+        delay: 100,
+        arrow: false,
+        appendTo: function(el) {
+            return el.parentElement;
+        },
+        interactive: true,
+        interactiveBorder: 10,
+        theme: 'quarto',
+        placement: 'bottom-start',
+        plugins: [hideOnEscAndFocusOut],
+      };
+      if (contentFn) {
+        config.content = contentFn;
+      }
+      if (onTriggerFn) {
+        config.onTrigger = onTriggerFn;
+      }
+      if (onUntriggerFn) {
+        config.onUntrigger = onUntriggerFn;
+      }
+      window.tippy(el, config); 
+    }
+    const noterefs = window.document.querySelectorAll('a[role="doc-noteref"]');
+    for (var i=0; i<noterefs.length; i++) {
+      const ref = noterefs[i];
+      tippyHover(ref, function() {
+        // use id or data attribute instead here
+        let href = ref.getAttribute('data-footnote-href') || ref.getAttribute('href');
+        try { href = new URL(href).hash; } catch {}
+        const id = href.replace(/^#\/?/, "");
+        const note = window.document.getElementById(id);
+        if (note) {
+          return note.innerHTML;
+        } else {
+          return "";
+        }
+      });
+    }
+    const xrefs = window.document.querySelectorAll('a.quarto-xref');
+    const processXRef = (id, note) => {
+      // Strip column container classes
+      const stripColumnClz = (el) => {
+        el.classList.remove("page-full", "page-columns");
+        if (el.children) {
+          for (const child of el.children) {
+            stripColumnClz(child);
+          }
+        }
+      }
+      stripColumnClz(note)
+      if (id === null || id.startsWith('sec-')) {
+        // Special case sections, only their first couple elements
+        const container = document.createElement("div");
+        if (note.children && note.children.length > 2) {
+          container.appendChild(note.children[0].cloneNode(true));
+          for (let i = 1; i < note.children.length; i++) {
+            const child = note.children[i];
+            if (child.tagName === "P" && child.innerText === "") {
+              continue;
+            } else {
+              container.appendChild(child.cloneNode(true));
+              break;
+            }
+          }
+          if (window.Quarto?.typesetMath) {
+            window.Quarto.typesetMath(container);
+          }
+          return container.innerHTML
+        } else {
+          if (window.Quarto?.typesetMath) {
+            window.Quarto.typesetMath(note);
+          }
+          return note.innerHTML;
+        }
+      } else {
+        // Remove any anchor links if they are present
+        const anchorLink = note.querySelector('a.anchorjs-link');
+        if (anchorLink) {
+          anchorLink.remove();
+        }
+        if (window.Quarto?.typesetMath) {
+          window.Quarto.typesetMath(note);
+        }
+        if (note.classList.contains("callout")) {
+          return note.outerHTML;
+        } else {
+          return note.innerHTML;
+        }
+      }
+    }
+    for (var i=0; i<xrefs.length; i++) {
+      const xref = xrefs[i];
+      tippyHover(xref, undefined, function(instance) {
+        instance.disable();
+        let url = xref.getAttribute('href');
+        let hash = undefined; 
+        if (url.startsWith('#')) {
+          hash = url;
+        } else {
+          try { hash = new URL(url).hash; } catch {}
+        }
+        if (hash) {
+          const id = hash.replace(/^#\/?/, "");
+          const note = window.document.getElementById(id);
+          if (note !== null) {
+            try {
+              const html = processXRef(id, note.cloneNode(true));
+              instance.setContent(html);
+            } finally {
+              instance.enable();
+              instance.show();
+            }
+          } else {
+            // See if we can fetch this
+            fetch(url.split('#')[0])
+            .then(res => res.text())
+            .then(html => {
+              const parser = new DOMParser();
+              const htmlDoc = parser.parseFromString(html, "text/html");
+              const note = htmlDoc.getElementById(id);
+              if (note !== null) {
+                const html = processXRef(id, note);
+                instance.setContent(html);
+              } 
+            }).finally(() => {
+              instance.enable();
+              instance.show();
+            });
+          }
+        } else {
+          // See if we can fetch a full url (with no hash to target)
+          // This is a special case and we should probably do some content thinning / targeting
+          fetch(url)
+          .then(res => res.text())
+          .then(html => {
+            const parser = new DOMParser();
+            const htmlDoc = parser.parseFromString(html, "text/html");
+            const note = htmlDoc.querySelector('main.content');
+            if (note !== null) {
+              // This should only happen for chapter cross references
+              // (since there is no id in the URL)
+              // remove the first header
+              if (note.children.length > 0 && note.children[0].tagName === "HEADER") {
+                note.children[0].remove();
+              }
+              const html = processXRef(null, note);
+              instance.setContent(html);
+            } 
+          }).finally(() => {
+            instance.enable();
+            instance.show();
+          });
+        }
+      }, function(instance) {
+      });
+    }
+        let selectedAnnoteEl;
+        const selectorForAnnotation = ( cell, annotation) => {
+          let cellAttr = 'data-code-cell="' + cell + '"';
+          let lineAttr = 'data-code-annotation="' +  annotation + '"';
+          const selector = 'span[' + cellAttr + '][' + lineAttr + ']';
+          return selector;
+        }
+        const selectCodeLines = (annoteEl) => {
+          const doc = window.document;
+          const targetCell = annoteEl.getAttribute("data-target-cell");
+          const targetAnnotation = annoteEl.getAttribute("data-target-annotation");
+          const annoteSpan = window.document.querySelector(selectorForAnnotation(targetCell, targetAnnotation));
+          const lines = annoteSpan.getAttribute("data-code-lines").split(",");
+          const lineIds = lines.map((line) => {
+            return targetCell + "-" + line;
+          })
+          // Each band is positioned against its own containing block, which is
+          // not the offsetParent of the lines, so place it from client rects.
+          const placeBand = (band, firstEl, lastEl, codeBlock) => {
+            const container = band.offsetParent;
+            if (container === null) {
+              return;
+            }
+            const containerRect = container.getBoundingClientRect();
+            // Reveal.js scales slides with a transform, so convert client
+            // pixels back to the CSS pixels of the container.
+            const scale = containerRect.height / container.offsetHeight || 1;
+            const firstRect = firstEl.getBoundingClientRect();
+            const lastRect = lastEl.getBoundingClientRect();
+            const top = (firstRect.top - containerRect.top) / scale - container.clientTop + container.scrollTop;
+            const height = (lastRect.bottom - firstRect.top) / scale;
+            band.style.top = top - 2 + "px";
+            band.style.height = height + 4 + "px";
+            if (codeBlock) {
+              // Without the copy button wrapper, the containing block is wider
+              // than the code block, so span the code block explicitly.
+              const blockRect = codeBlock.getBoundingClientRect();
+              band.style.left = (blockRect.left - containerRect.left) / scale - container.clientLeft + container.scrollLeft + "px";
+              band.style.width = blockRect.width / scale + "px";
+            }
+          };
+          if (lineIds.length > 0) {
+            const el = window.document.getElementById(lineIds[0]);
+            const lastEl = window.document.getElementById(lineIds[lineIds.length - 1]);
+            const parent = el.parentElement.parentElement;
+            // cook up a div (if necessary) and position it
+            let div = window.document.getElementById("code-annotation-line-highlight");
+            if (div === null) {
+              div = window.document.createElement("div");
+              div.setAttribute("id", "code-annotation-line-highlight");
+              div.style.position = 'absolute';
+              parent.appendChild(div);
+            }
+            placeBand(div, el, lastEl, parent.closest("div.sourceCode") || parent);
+            let gutterDiv = window.document.getElementById("code-annotation-line-highlight-gutter");
+            if (gutterDiv === null) {
+              gutterDiv = window.document.createElement("div");
+              gutterDiv.setAttribute("id", "code-annotation-line-highlight-gutter");
+              gutterDiv.style.position = 'absolute';
+              const codeCell = window.document.getElementById(targetCell);
+              const gutter = codeCell.querySelector('.code-annotation-gutter');
+              gutter.appendChild(gutterDiv);
+            }
+            placeBand(gutterDiv, el, lastEl);
+            selectedAnnoteEl = annoteEl;
+          }
+        };
+        const unselectCodeLines = () => {
+          const elementsIds = ["code-annotation-line-highlight", "code-annotation-line-highlight-gutter"];
+          elementsIds.forEach((elId) => {
+            const div = window.document.getElementById(elId);
+            if (div) {
+              div.remove();
+            }
+          });
+          selectedAnnoteEl = undefined;
+        };
+          // Handle positioning of the toggle
+      window.addEventListener(
+        "resize",
+        throttle(() => {
+          elRect = undefined;
+          if (selectedAnnoteEl) {
+            selectCodeLines(selectedAnnoteEl);
+          }
+        }, 10)
+      );
+      function throttle(fn, ms) {
+      let throttle = false;
+      let timer;
+        return (...args) => {
+          if(!throttle) { // first call gets through
+              fn.apply(this, args);
+              throttle = true;
+          } else { // all the others get throttled
+              if(timer) clearTimeout(timer); // cancel #2
+              timer = setTimeout(() => {
+                fn.apply(this, args);
+                timer = throttle = false;
+              }, ms);
+          }
+        };
+      }
+        // Attach click handler to the DT
+        const annoteDls = window.document.querySelectorAll('dt[data-target-cell]');
+        for (const annoteDlNode of annoteDls) {
+          annoteDlNode.addEventListener('click', (event) => {
+            const clickedEl = event.target;
+            if (clickedEl !== selectedAnnoteEl) {
+              unselectCodeLines();
+              const activeEl = window.document.querySelector('dt[data-target-cell].code-annotation-active');
+              if (activeEl) {
+                activeEl.classList.remove('code-annotation-active');
+              }
+              selectCodeLines(clickedEl);
+              clickedEl.classList.add('code-annotation-active');
+            } else {
+              // Unselect the line
+              unselectCodeLines();
+              clickedEl.classList.remove('code-annotation-active');
+            }
+          });
+        }
+    const findCites = (el) => {
+      const parentEl = el.parentElement;
+      if (parentEl) {
+        const cites = parentEl.dataset.cites;
+        if (cites) {
+          return {
+            el,
+            cites: cites.split(' ')
+          };
+        } else {
+          return findCites(el.parentElement)
+        }
+      } else {
+        return undefined;
+      }
+    };
+    var bibliorefs = window.document.querySelectorAll('a[role="doc-biblioref"]');
+    for (var i=0; i<bibliorefs.length; i++) {
+      const ref = bibliorefs[i];
+      const citeInfo = findCites(ref);
+      if (citeInfo) {
+        tippyHover(citeInfo.el, function() {
+          var popup = window.document.createElement('div');
+          citeInfo.cites.forEach(function(cite) {
+            var citeDiv = window.document.createElement('div');
+            citeDiv.classList.add('hanging-indent');
+            citeDiv.classList.add('csl-entry');
+            var biblioDiv = window.document.getElementById('ref-' + cite);
+            if (biblioDiv) {
+              citeDiv.innerHTML = biblioDiv.innerHTML;
+            }
+            popup.appendChild(citeDiv);
+          });
+          return popup.innerHTML;
+        });
+      }
+    }
+  });
+  </script>
+  <script type="application/javascript">
+  window.quartoScrollableRegionsLabels = {"code":"Scrollable code","output":"Scrollable output"};
+  </script>
+</div> <!-- /content -->
+
+
+
+
+</body></html>
