@@ -36,3 +36,6 @@ _freeze/
 
 # Template (copied from _extensions)
 /stylisharticle.cls
+
+/.quarto/
+**/*.quarto_ipynb
