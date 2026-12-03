@@ -1,0 +1,7 @@
+project:
+  type: website
+  render:
+    - article/index.qmd
+    - statistical_analysis/index.qmd
+  resources:
+    - index.html
