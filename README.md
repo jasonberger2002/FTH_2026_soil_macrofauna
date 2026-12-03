@@ -8,12 +8,12 @@
 ### Overview
 <pre>
 ├── .github/                             # for website publishing
-├── _site/                               # for website publishing
+├── _site/                               # &lt;-- <b>[RENDERED OUTPUTS LOCAL]</b>
 ├── article/
 │   ├── _extensions/                     # extensions for the stylisharticle-outline
 │   ├── images/                          # for images not generated in the qmd
 │   ├── colors.css                       # for adjusting html colors
-│   ├── <b>index.qmd</b>                        # &lt;-- <b>[MAIN ARTICLE]</b> file used to render the article (pdf/html
+│   ├── <b>index.qmd</b>                        # &lt;-- <b>[MAIN ARTICLE]</b> file used to render the article
 │   └── stylisharticle.cls               # main controlling file for stylisharticle formatting
 ├── citation_style/                      # files for automated citation style
 ├── data/
