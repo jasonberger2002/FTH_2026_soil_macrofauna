@@ -1,6 +1,9 @@
 ---
 title: "Effects of soil drainage types and vertical gradient on macrofaunal community composition and density in Paracou, French Guiana"
 # Output formats [find outputs in folder _site/article/]
+#DISCLAIMER: make sure to read 'Reproducing the article' in our Github README 
+# Link: https://github.com/jasonberger2002/FTH_2026_soil_macrofauna/
+
 format:
   stylisharticle-pdf:
     keep-tex: true
