@@ -8,7 +8,7 @@
 ### Overview
 <pre>
 ├── .github/                             # for website publishing
-├── _site/                               # &lt;-- <b>[RENDERED OUTPUTS]</b>
+├── _site/                               # &lt;-- <b>[RENDERED OUTPUTS LOCAL]</b>
 ├── article/
 │   ├── _extensions/                     # extensions for the stylisharticle-outline
 │   ├── images/                          # for images not generated in the qmd
