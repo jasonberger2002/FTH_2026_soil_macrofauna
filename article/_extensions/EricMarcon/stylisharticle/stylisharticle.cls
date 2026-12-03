@@ -50,7 +50,7 @@
 % Headers
 \lhead{}%
 \chead{}%
-\rhead{\small\sffamily\bfseries\@PaperTitle\  --- \thepage/\ifinappendix\appendixpages\else\mainpages\fi}	%JB201126: change ref_page
+\rhead{\small\sffamily\bfseries FTH project reports 2026\  --- \thepage/\ifinappendix\appendixpages\else\mainpages\fi}	%JB201126: change ref_page
 % Footers
 \lfoot{}%
 \cfoot{}%
