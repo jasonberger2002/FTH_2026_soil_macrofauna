@@ -60,3 +60,30 @@ apa.csl contains APA version 7 CSL style, obtained from the [Citation Style Lang
 
 #### [Rendered statistical analysis supplement](https://jasonberger2002.github.io/FTH_2026_soil_macrofauna/statistical_analysis/)
 *(click above to access the rendered HTML website of the supplementary statistical analysis)*
+
+
+
+## Reproducing the article
+
+**Requirements**
+
+- [Quarto](https://quarto.org/docs/get-started/) and R
+- LaTeX for the PDF: `quarto install tinytex`
+- R packages: the article installs missing ones on first render
+
+**Render (preferably from a terminal in the project root, not the RStudio Render button)**
+
+```bash
+# everything: article (PDF + HTML) and statistical analysis
+quarto render
+
+# or only the article
+quarto render article/index.qmd
+
+# or only the statistical supplement
+quarto render statistical_analysis/index.qmd
+```
+
+Outputs are written to `_site/`. Open `_site/article/` and `_site/statistical_analysis/`.
+
+**Note on RStudio:** the render button for the article's HTML version can fail in this project by trying to force stylisharticle on the supplement (due to the structure needed for publishing both qmd as websites). If it does, first render the statistical analysis and try again or , referably, use the commands above.
