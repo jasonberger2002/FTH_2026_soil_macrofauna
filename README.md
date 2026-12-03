@@ -24,7 +24,7 @@
 │   └── scripts/
 │       ├── <b>sampling_locations.R</b>         # &lt;-- <b>[HELPER SCRIPT]</b> for calculating sampling coordinates
 │       └── ...
-├── site_libs/                                  # for website publishing
+├── site_libs/                           # for website publishing
 ├── statistical_analysis/
 │   └── <b>index.qmd</b>                        # &lt;-- <b>[MAIN STATISTICAL ANALYSIS]</b> detailed script
 ├── .gitignore
