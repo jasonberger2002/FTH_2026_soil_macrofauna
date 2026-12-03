@@ -33,6 +33,7 @@ _freeze/
 .Rhistory
 .RData
 .Ruserdata
+.Renviron
 
 # Template (copied from _extensions)
 /stylisharticle.cls
