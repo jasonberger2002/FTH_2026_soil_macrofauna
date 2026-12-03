@@ -1196,7 +1196,7 @@ Future work should investigate other soil types and increase the number of repli
 
 # Conclusion
 
-At Paracou, no effect of soil drainage regime was detected on soil macrofauna, which was instead significantly structured by depth. Alt/DVD and SLD soils showed no difference in abundance or coarse-level taxonomic composition. Edaphic effects may be masked by coarse taxonomic resolution, small sample size, or differences in litter quality. By contrast, ants, termites, and earthworms account for the majority of all individuals and reach densities six to seven times higher in the 0-10 cm soil layer and seven times higher than in the litter or the 10-20 cm layer, likely reflecting topsoil organic resources and nesting strategies. Future studies should combine larger sample sizes with species-level identification as well as litter and quantity measurements.
+At Paracou, soil macrofauna structure was not affected by soil drainage regime, but was significantly affected by depth. Alt/DVD and SLD soils showed no difference in abundance or coarse-level taxonomic composition. Edaphic effects may be masked by coarse taxonomic resolution, small sample size, or differences in litter quality. Ants, termites, and earthworms accounted for the majority of all individuals and reach densities six to seven times higher in the 0-10 cm soil layer and seven times higher than in the litter or the 10-20 cm layer, likely reflecting topsoil organic resources and nesting strategies. Future studies should combine larger sample sizes with species-level identification as well as litter and quantity measurements.
 
 # Supplementary Material {#sec-supp}
 
