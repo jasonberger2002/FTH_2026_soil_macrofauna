@@ -95,8 +95,11 @@ knitr::opts_chunk$set(width = 65)
 set.seed(123)
 ```
 
+\newpage
+
 Code acknowledgement for the code above: The initial Quarto setup and package-management code were adapted from Eric Marcon's [TP-Biodiversity-2026 repository](https://github.com/EricMarcon/TP-Biodiversity-2026).
 The code was subsequently modified and extended for the following analysis.
+
 
 ------------------------------------------------------------------------
 
@@ -173,6 +176,12 @@ df_total <- df %>%
     layer = factor(layer, levels = c("L", "10", "20")),
     monolith_ID = factor(monolith_ID)
   )
+
+# calculate mean m² (per monolith); just as indicative value for comparing to typical densities with our methodology
+df_total %>%
+  group_by(monolith_ID) %>%
+  summarise(density_total = sum(density, na.rm = TRUE)) %>%
+  summarise(mean_dens = mean(density_total))
 ```
 
 ## Explorative Analysis
