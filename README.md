@@ -1,4 +1,4 @@
-# [FTH_2026_soil_macrofauna](https://jasonberger2002.github.io/FTH_2026_soil_macrofauna/)
+# [FTH_2026_soil_macrofauna](https://jasonberger2002.github.io/FTH_2026_soil_macrofauna/article/)
 *(click above to access the rendered HTML website of the article)*
 
 #### Students: Nelle KONCZAK; Juliette KIFFER; Nina FARAH; Jason BERGER
@@ -8,6 +8,7 @@
 ### Overview
 <pre>
 ├── .github/                             # for website publishing
+├── _site/                               # for website publishing
 ├── article/
 │   ├── _extensions/                     # extensions for the stylisharticle-outline
 │   ├── images/                          # for images not generated in the qmd
@@ -23,10 +24,13 @@
 │   └── scripts/
 │       ├── <b>sampling_locations.R</b>         # &lt;-- <b>[HELPER SCRIPT]</b> for calculating sampling coordinates
 │       └── ...
+├── site_libs/                                  # for website publishing
 ├── statistical_analysis/
 │   └── <b>index.qmd</b>                        # &lt;-- <b>[MAIN STATISTICAL ANALYSIS]</b> detailed script
 ├── .gitignore
 ├── FTH_2026_soil_macrofauna.Rproj
+├── _quarto.yaml                         # for rendering two sites in one repo
+├── index.html                           # for setting article as repo landing page
 ├── macrofauna_refs.bib                  # reference list
 ├── package_citations.txt                # complete citations for all R packages used
 └── README.md
@@ -54,4 +58,5 @@ A copy of the license is available at: <https://github.com/EricMarcon/memoiR/blo
 
 apa.csl contains APA version 7 CSL style, obtained from the [Citation Style Language (CSL) project](citationstyles.org); it was adapted in apa_adapted.csl to resolve a journal title capitalization issue.
 
-
+#### [Rendered statistical analysis supplement](https://jasonberger2002.github.io/FTH_2026_soil_macrofauna/statistical_analysis/)
+*(click above to access the rendered HTML website of the supplementary statistical analysis)*
