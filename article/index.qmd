@@ -1202,8 +1202,8 @@ At Paracou, no effect of soil drainage regime was detected on soil macrofauna, w
 
 # Supplementary Material {#sec-supp}
 
-Supplementary material, including detailed statistical analysis,
-scripts, data, QGIS layers, additional software attribution as well as
+Detailed statistical analysis is available as a [← website](https://jasonberger2002.github.io/FTH_2026_soil_macrofauna/statistical_analysis/).
+Supplementary material, including detailed statistical analysis as .qmd, scripts, data, QGIS layers, additional software attribution as well as
 the Quarto file used to produce this article, is available from
 <https://github.com/jasonberger2002/FTH_2026_soil_macrofauna>.
 

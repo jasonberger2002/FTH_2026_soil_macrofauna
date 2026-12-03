@@ -40,6 +40,16 @@ execute:
 #bibliography: references.bib
 ---
 
+### Disclaimer:
+
+This document is to be seen as supplementary material to our report ([← back to the article](https://jasonberger2002.github.io/FTH_2026_soil_macrofauna/article/)) and is also available as a [← website](https://jasonberger2002.github.io/FTH_2026_soil_macrofauna/statistical_analysis/).
+Final conclusions and interpretations are to be taken from the report. The present document supplies additional steps in our analysis, such as the model selection and diagnostics.
+The qmd can be rendered as PDF or HTML and all outputs and codes are retained.
+Make sure to run the code using the folder structure defined in our GitHub so the data file is correctly located.
+The factor level "alt" is to be seen as "Alt/DVD", and "dls" as "SLD".
+Make sure to read our article and the data Excel file's meta tab for information on our data.
+
+
 ```{r}
 #| label: Install and load packages, set seed
 #| include: true
@@ -89,16 +99,6 @@ Code acknowledgement for the code above: The initial Quarto setup and package-ma
 The code was subsequently modified and extended for the following analysis.
 
 ------------------------------------------------------------------------
-
-### Disclaimer:
-
-This document is to be seen as supplementary material to our report.
-Final conclusions and interpretations are to be taken from the report.
-The present document supplies additional steps in our analysis, such as the model selection and diagnostics.
-It can be rendered as PDF or HTML and all outputs and codes are retained.
-Make sure to run the code using the folder structure defined in our GitHub so the data file is correctly located.
-The factor level "alt" is to be seen as "Alt/DVD", and "dls" as "SLD".
-Make sure to read our article and the data Excel file's meta tab for information on our data.
 
 # Preparation
 
