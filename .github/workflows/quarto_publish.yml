@@ -24,12 +24,14 @@ jobs:
         run: |
           options(pkgType = "binary")
           options(install.packages.check.source = "no")
-          install.packages(c("rmarkdown", "knitr"))
+          install.packages(c("rmarkdown", "knitr", "tidyverse", "vegan", "permute",
+            "glmmTMB", "DHARMa", "car", "emmeans", "gt", "kableExtra", "patchwork",
+            "ggrepel", "readxl", "ggnewscale", "sf"))
         shell: Rscript {0}
       - name: Publish to GitHub Pages
         uses: quarto-dev/quarto-actions/publish@v2
         with:
-          path: article/index.qmd
+          path: .
           target: gh-pages
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
