@@ -377,11 +377,9 @@ df_total <- df %>%
 
 ## Macrofauna abundance
 
-The total taxonomic diversity was dominated by ants (46%), termites
-(39%) and earthworms (4%), making up 89% of all individuals. Because our
-abundance results mostly reflect these taxa, effects of soil type and
-layer were tested on global, then separately on these three taxa
-abundances. All retained models described below are listed in
+The total taxonomic diversity was dominated by the bio-engineer taxa ants (46%), termites
+(39%) and earthworms (4%), comprising 89% of all individuals. Effects of soil type and
+layer were tested on total, then separately on these three taxa abundances. All retained models described below are listed in
 @tbl-models.
 
 ### Global Abundance
@@ -779,13 +777,13 @@ oligochaetes, see [Appendix](#sec-appendix) @fig-density-taxa.
 
 ## Community composition
 
-Community composition varied visibly more among soil layers than between
+Even upon visual inspection, community composition varied more among soil layers than between
 soil types (@fig-comp). Lumbricina were absent from the litter in both
 soil types. The relative proportions of Isoptera and Formicidae appeared
 to differ between soil types: Isoptera were more abundant in Alt/DVD,
 whereas Formicidae represented a larger proportion in SLD. Two groups
 dominated the 0-10 cm layer in both soil types: Isoptera and Formicidae
-each made up for approximately half of the relative composition of both
+each made up for approximately half of the relative composition for both
 soil types. Earthworms (Lumbricina) represented a small part therein
 (\~2% and \~5%). In the 10-20 cm layer, Isoptera were nearly absent (0 %
 in Alt/DVD and 1% in SLD) and Formicidae dominated, representing about
@@ -992,9 +990,9 @@ print(permanova_layer)
 
 PERMANOVA revealed a significant effect of soil layer on macrofauna
 community composition (Bray–Curtis dissimilarity: F = 5.46, R² = 0.163, p
-= 0.0001). Soil layer explained around 16.3% of variation in the
+= 0.0001). Soil layer explained 16.3% of variation in the
 community composition, indicating that macrofauna community composition
-differed significantly among layers. Permutation was restricted within
+differed significantly among layers. Permutation was restricted within each
 monolith to account for spatial dependence of layers. Homogeneity of
 multivariate dispersion was assessed using a permutation test based on
 betadisper. No significant differences in dispersion were detected for
