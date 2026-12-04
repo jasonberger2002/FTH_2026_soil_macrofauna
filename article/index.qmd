@@ -1200,6 +1200,10 @@ At Paracou, soil macrofauna structure was not affected by soil drainage regime, 
 Detailed statistical analysis is available as a [← website](https://jasonberger2002.github.io/FTH_2026_soil_macrofauna/statistical_analysis/).
 All supplementary materials, including scripts, data, QGIS layers, additional software attribution, and the Quarto files, are available from <https://github.com/jasonberger2002/FTH_2026_soil_macrofauna>.
 
+# Acknowledgements
+
+We are to deeply grateful to Vincent Freycon for all his guidance in the field and during writing of this article. We also thank Raphaël Marichal, Victor Dias and Ariane Mirabel for their help in the project.
+
 \newpage
 
 # References {.unnumbered}
