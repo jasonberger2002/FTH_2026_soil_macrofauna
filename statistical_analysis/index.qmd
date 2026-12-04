@@ -177,7 +177,8 @@ df_total <- df %>%
     monolith_ID = factor(monolith_ID)
   )
 
-# calculate mean m² (per monolith); just as indicative value for comparing to typical densities with our methodology
+# calculate mean m² (per monolith); just as indicative value 
+# for comparing to typical densities with our methodology
 df_total %>%
   group_by(monolith_ID) %>%
   summarise(density_total = sum(density, na.rm = TRUE)) %>%
