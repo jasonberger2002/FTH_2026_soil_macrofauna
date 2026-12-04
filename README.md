@@ -86,4 +86,4 @@ quarto render statistical_analysis/index.qmd
 
 Outputs are written to `_site/`. Open `_site/article/` and `_site/statistical_analysis/`.
 
-**Note on RStudio:** the render button for the article's HTML version can fail in this project by trying to force stylisharticle on the supplement (due to the structure needed for publishing both qmd as websites). If it does, first render the statistical analysis and try again or , referably, use the commands above.
+**Note on RStudio:** the render button for the article's HTML version can fail in this project by trying to force stylisharticle on the supplement (due to the structure needed for publishing both qmd as websites). If it does, first render the statistical analysis and try again or, preferably, use the commands above.
