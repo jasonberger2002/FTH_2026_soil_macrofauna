@@ -1202,7 +1202,7 @@ All supplementary materials, including scripts, data, QGIS layers, additional so
 
 # Acknowledgements
 
-We are to deeply grateful to Vincent Freycon for all his guidance in the field and during the writing of this article. We also thank Raphaël Marichal, Victor Dias and Ariane Mirabel for their help in the project.
+We are to deeply grateful to Vincent Freycon for all his guidance in the field and during the writing of this article. We also want to thank Raphaël Marichal, Victor Dias and Ariane Mirabel for their help in the project.
 
 \newpage
 
