@@ -71,7 +71,7 @@ apa.csl contains APA version 7 CSL style, obtained from the [Citation Style Lang
 - LaTeX for the PDF: `quarto install tinytex`
 - R packages: the article installs missing ones on first render
 
-**Render (preferably from a terminal in the project root, not the RStudio Render button)**
+**Render (preferably from terminal in the project root, not the RStudio Render button)**
 
 ```bash
 # everything: article (PDF + HTML) and statistical analysis
